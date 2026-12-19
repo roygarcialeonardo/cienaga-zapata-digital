@@ -125,6 +125,81 @@ Método (supuestos marcados): bajo/alto no es el mismo proyecto con otro precio,
 
 **Coste y recurrente.** Equipos: multímetros, pinzas, baterías e inversores de repuesto y controladores compatibles; no paneles para hogares nuevos. Coste por unidad: USD 1.875–2.330 por sistema inventariado, diagnosticado y con plan de mantenimiento (80–150 sistemas, supuesto). Coste por hora de disponibilidad recuperada: calculable solo tras el inventario de fallas. Recurrente año 2+: USD 28.000–60.000/año (técnicos, repuestos, baterías); paga fondo comunitario con cuota por sistema + presupuesto institucional para sistemas públicos.
 
+### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+
+En la Ciénaga de Zapata ya hay paneles, baterías e inversores instalados en puestos de salud, escuelas, viviendas y nodos comunitarios; lo que decide si seguirán vivos dentro de tres años no es comprar vatios nuevos, sino inventariarlos, diagnosticarlos, repararlos a tiempo y reponer baterías antes de que el sistema muera en silencio. Este proyecto compra disponibilidad medida de sistemas existentes y tiempo de reparación reducido, con técnicos comunitarios y un fondo de reposición: mantenimiento verificable, no electrificación nueva prometida. La tabla siguiente detalla qué compra cada centavo y cómo se prueba.
+
+| Partida | Subpartida | Bajo (USD) | Alto (USD) | Evidencia del gasto |
+|---|---|---:|---:|---|
+| Personal | Coordinación y enlace con titulares, CAM y contraparte propuesta (no confirmada) | 13.652,10 | 23.604,00 | Contrato, nómina y acuerdos con titulares |
+| Personal | Técnico electricista/solar sénior: diagnóstico, compatibilidad y supervisión de reparaciones | 8.857,20 | 19.733,00 | Contrato y órdenes de trabajo firmadas |
+| Personal | Técnicos comunitarios de mantenimiento por zona (estipendio/salario según registro) | 6.114,90 | 15.722,00 | Registro de órdenes cerradas y prueba de pago |
+| Personal | Responsable de inventario GPS, tablero de disponibilidad y fondo de baterías | 4.375,80 | 10.941,00 | Inventario actualizado y saldo del fondo publicado |
+| Equipos / sensores | Baterías de repuesto compatibles con los sistemas censados (no paneles para hogares nuevos) | 13.168,80 | 44.276,40 | Factura, nº de serie, sistema destino y foto de instalación |
+| Equipos / sensores | Inversores y controladores de repuesto compatibles por modelo diagnosticado | 10.587,60 | 24.137,40 | Factura, nº de serie y orden de trabajo que lo instala |
+| Equipos / sensores | Instrumentos del taller: multímetros, pinzas amperimétricas, probadores de batería y herramientas | 7.261,20 | 17.561,60 | Inventario del taller con nº de serie |
+| Equipos / sensores | Equipos de seguridad eléctrica y protección contra salitre para instalaciones costeras | 4.982,40 | 12.024,60 | Factura y registro de entrega a técnicos |
+| Software / hosting | Inventario GPS de sistemas con estado, diagnóstico y plan por sistema | 5.058,00 | 13.031,55 | Base inventariada agregada y verificación muestral |
+| Software / hosting | Órdenes de trabajo offline con foto, repuesto registrado y tiempo de reparación | 4.228,50 | 8.454,60 | Registro de órdenes auditado mensualmente |
+| Software / hosting | Alertas SMS antes de fallo de batería y tablero público de disponibilidad agregado | 3.369,00 | 5.836,95 | Registro de alertas y tablero archivado |
+| Software / hosting | Hosting, copias de seguridad y soporte técnico del periodo | 2.344,50 | 4.176,90 | Facturas de hosting y registro de copias |
+| Campo / logística | Censo en territorio de sistemas existentes con consentimiento de titulares | 9.487,80 | 19.204,50 | Fichas de censo y consentimientos archivados |
+| Campo / logística | Rutas de mantenimiento preventivo y reparaciones en comunidades dispersas | 5.172,30 | 15.440,25 | Órdenes de ruta, combustible/transporte y fotos |
+| Campo / logística | Transporte y almacenamiento seguro de baterías y repuestos compatibles | 3.763,20 | 10.589,25 | Albaranes e inventario de almacén |
+| Campo / logística | Retirada y disposición segura de baterías al final de su vida útil | 2.576,70 | 7.266,00 | Registro de baterías retiradas y acta de disposición |
+| Formación | Formación y certificación de técnicos comunitarios con seguridad eléctrica | 4.964,40 | 8.261,40 | Programa, asistencia y registro de certificación |
+| Formación | Formación de titulares en uso, cuidado de batería y aviso temprano de fallas | 3.220,80 | 6.906,55 | Materiales entregados y registro por comunidad |
+| Formación | Manuales de mantenimiento preventivo por modelo en español | 2.223,60 | 5.502,70 | Manuales entregados al taller y a técnicos |
+| Formación | Formación del responsable del fondo de baterías y de cuotas por sistema | 1.591,20 | 3.829,35 | Reglas del fondo aprobadas y saldo publicado |
+| Comunidad | Consulta y acuerdos con titulares: viviendas, escuela, puesto de salud y nodos comunitarios | 4.389,60 | 11.069,10 | Actas y acuerdos firmados por comunidad |
+| Comunidad | Criterio público de prioridad: sistemas públicos y hogares vulnerables primero | 3.529,20 | 6.034,35 | Criterio publicado y lista agregada de prioridad |
+| Comunidad | Constitución del fondo comunitario de baterías con reglas y cuotas transparentes | 2.420,40 | 4.390,40 | Reglas aprobadas y saldo trimestral publicado |
+| Comunidad | Mecanismo de aviso de fallas y quejas accesible por SMS y fuera de línea | 1.660,80 | 3.006,15 | Registro de avisos y tiempos de respuesta |
+| MRV / evaluación | Verificación muestral independiente del inventario (propuesta, no confirmada) | 2.529,00 | 7.239,75 | Informe de verificación muestral publicado |
+| MRV / evaluación | Medición de disponibilidad y tiempo medio de reparación contra línea base | 2.114,25 | 4.697,00 | Tablero mensual archivado con método |
+| MRV / evaluación | Evaluación de coste por sistema y por hora de disponibilidad recuperada | 1.684,50 | 3.242,75 | Informe de evaluación con hoja de cálculo |
+| MRV / evaluación | Auditoría de órdenes de trabajo: foto, repuesto y tiempo en cada cierre | 1.172,25 | 2.320,50 | Informe de auditoría de órdenes |
+| Administración (PMC ejecutor) | Contabilidad del grant, libro de gastos por subpartida y conciliación | 3.388,50 | 6.401,50 | Libro de gastos y conciliaciones mensuales |
+| Administración (PMC ejecutor) | Compra consolidada de repuestos: cotizaciones, adjudicación y registro de activos/stock | 1.847,25 | 5.146,75 | Expediente de compra e inventario de stock |
+| Administración (PMC ejecutor) | Informes al financista y tablero público de disponibilidad y gasto | 1.344,00 | 3.529,75 | Informes fechados y tablero archivado |
+| Administración (PMC ejecutor) | Oficina, comunicaciones y gestión del fondo de baterías | 920,25 | 2.422,00 | Facturas y saldo del fondo conciliado |
+| Contingencia | Reserva para baterías/inversores adicionales si el censo supera el supuesto (aprobación escrita) | 3.144,60 | 5.982,20 | Censo cotejado, aprobación escrita y nº de serie |
+| Contingencia | Reserva para variación de precio/flete de repuestos compatibles | 1.701,60 | 4.785,20 | Aprobación escrita previa y factura final |
+| Contingencia | Reserva para reparaciones urgentes de sistemas públicos (salud, escuela, agua) | 1.153,80 | 3.232,60 | Orden urgente, foto y aprobación escrita |
+| **Total grant** | **Suma de todas las subpartidas** | **150.000,00** | **350.000,00** | **Cuadra con el total de la sección 11** |
+
+- **Supuesto marcado:** todas las cifras de esta tabla son *supuesto* de nota conceptual, no cotización cerrada; antes de desembolsar cada tramo se presenta la cotización final de las subpartidas que ese tramo financia y cualquier diferencia se concilia por escrito con el financista.
+- **Comisión de agencia fuera:** la comisión de la agencia acreditada/fiduciaria no está incluida en estos totales (ver método de la sección 11); si el financista la carga al mismo sobre, se suma encima y se muestra como línea separada, nunca escondida dentro de una subpartida.
+- **Contingencia controlada:** la contingencia solo se usa con aprobación escrita previa del financista, para la subpartida y el importe aprobados; lo no usado no se gasta por inercia.
+- **Saldo no gastado:** todo saldo no gastado se devuelve al financista o se reasigna solo con su aprobación escrita; ninguna reasignación entre partidas se hace por decisión unilateral del ejecutor.
+- **Registro de cada gasto:** cada gasto lleva código único y queda registrado con fecha, proveedor, factura/recibo, contrato u orden, prueba de pago, tipo de cambio si aplica (con la tasa declarada), nº de serie y ubicación de los activos comprados, y quién lo aprobó; ese registro es el libro que el financista puede revisar completo.
+- **Compras competitivas:** las compras se hacen con cotizaciones competitivas según el umbral que se acuerde por escrito con el financista antes del primer desembolso (propuesto: al menos tres ofertas cuando el mercado lo permita), con adjudicación registrada y conflictos de interés declarados.
+- **Contraparte y verificador propuestos, no confirmados:** ningún socio, contraparte o verificador citado en este documento está confirmado; cada nombre se confirma por escrito (carta/acuerdo) antes del tramo que lo necesita, y sin esa confirmación el tramo no se desembolsa.
+
+### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+
+El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales de este documento, y **sin hito verificado no hay siguiente tramo**. Cada tramo se libera solo cuando la evidencia de la tabla está entregada y cotejada; el porcentaje es el mismo en escenario bajo y alto, y los importes suman exactamente el total publicado.
+
+| Tramo | Hito verificable | Evidencia que lo prueba | % | Bajo (USD) | Alto (USD) |
+|---|---|---|---:|---:|---:|
+| Tramo 1 · Fase 0 — Censo y permisos (Meses 1–3) | Acuerdos con titulares y contraparte propuesta (no confirmada), consentimiento de datos, inventario piloto que verifica el supuesto de 80–150 sistemas y diagnóstico de compatibilidad; si el censo difiere, se reescala antes de comprar repuestos. | Acuerdos y consentimientos, informe de censo piloto y diagnóstico de compatibilidad por modelo. | 15 % | 22.500,00 | 52.500,00 |
+| Tramo 2 · Fase 1 — Sistema de mantenimiento (Meses 3–7) | Órdenes de trabajo offline, alertas SMS y tablero de disponibilidad en operación; compra consolidada de repuestos compatibles por vía autorizada, taller equipado y técnicos comunitarios en formación con seguridad eléctrica. | Tablero y registro de órdenes, expediente de compra con nº de serie, inventario del taller y registro de formación. | 35 % | 52.500,00 | 122.500,00 |
+| Tramo 3 · Fase 2 — Operación y reposición (Meses 7–10) | Mantenimiento preventivo programado y reparaciones registradas con foto y tiempo; fondo de baterías constituido con reglas de cuota y disposición segura de baterías retiradas consultada con la autoridad propuesta. | Órdenes cerradas con foto/repuesto, reglas y saldo del fondo publicados, registro de baterías retiradas. | 30 % | 45.000,00 | 105.000,00 |
+| Tramo 4 · Fase 3a — Medición (Meses 10–12) | Disponibilidad, tiempo de reparación, coste por sistema y por hora recuperada medidos contra la línea base del censo, con verificación muestral independiente propuesta (no confirmada). | Informe de medición y verificación muestral; tablero de disponibilidad archivado. | 12 % | 18.000,00 | 42.000,00 |
+| Tramo 5 · Cierre — Transferencia (Mes 12) | Taller y stock transferidos con inventario, técnicos certificados activos y decisión de escala solo con recurrente firmado. | Acta de transferencia e inventario, registro de certificación, auditoría de cierre propuesta y saldo conciliado. | 8 % | 12.000,00 | 28.000,00 |
+| **Total** | **Cinco tramos, cinco puertas de verificación** | **Evidencia cotejada antes de cada desembolso** | **100 %** | **150.000,00** | **350.000,00** |
+
+**Plan de seguimiento cercano** (contraparte y verificador siempre propuestos, no confirmados, hasta su confirmación escrita):
+
+- **Tablero público mensual:** presupuesto frente a ejecutado por subpartida (los mismos códigos de la tabla 11.1), semáforo de hitos por tramo, KPIs del proyecto (sistemas inventariados con diagnóstico y plan, disponibilidad comunitaria de sistemas, tiempo medio de reparación, órdenes cerradas con foto y repuesto registrado, técnicos comunitarios certificados activos y saldo del fondo de baterías) y documentos/fotos de evidencia, con privacidad y datos sensibles protegidos: ninguna ubicación exacta de vivienda ni dato de hogar se publica; el mapa público agrega por comunidad y tipo de sistema. El tablero se actualiza cada mes y queda archivado con fecha, para que cualquier cambio sea visible y no se reescriba la historia.
+- **Informe mensual breve al financista:** una o dos páginas con gasto del mes por subpartida, hito en curso, KPI del periodo, desviaciones y decisiones que necesitan su aprobación; sin relleno.
+- **Llamada trimestral** con el financista (y la contraparte propuesta, no confirmada, si ya está confirmada por escrito) para revisar semáforo, riesgos y el siguiente tramo, con acta breve.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas): el verificador/auditor se nombra por escrito antes del primer desembolso, tiene acceso al libro completo y su informe se publica en versión agregada.
+- **Visitas y recorrido virtual:** visita de medio término y visita de cierre propuestas (no confirmadas), más un recorrido virtual mensual grabado/archivado para que el financista vea el avance sin esperar al informe.
+- **Libro completo frente a agregados públicos:** el financista ve el libro completo de gastos por subpartida —con las redacciones de privacidad/seguridad que apliquen— y puede pedir la factura, el contrato o la foto detrás de cualquier código; el público ve los mismos totales agregados por subpartida, sin datos personales ni ubicaciones sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida frente a lo presupuestado, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, o cualquier incidente de salvaguardas/privacidad, que se avisa al financista en un máximo de 72 horas. Cada alerta lleva causa, impacto en coste/tiempo y propuesta de corrección.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso (sin hito verificado no hay siguiente tramo), plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige en el plazo acordado, cierre ordenado con devolución del saldo no gastado y entrega del archivo e inventario de activos.
+
 ## 12. Sostenibilidad e ingresos
 
 - Cuota por sistema a fondo de mantenimiento con reglas públicas, exenciones para hogares vulnerables y auditoría simple visible en la comunidad.

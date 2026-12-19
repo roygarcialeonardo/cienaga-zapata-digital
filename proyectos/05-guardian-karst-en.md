@@ -101,6 +101,86 @@ Verified sum: the nine lines add up exactly to the published range. USD 1,330–
 
 Co-financing: 25–35 % plausible in kind/CUP (already-employed staff, premises, vehicles/boats, existing data, community time valued with method), with no documented signed commitment. Do not promise counterpart foreign-currency cash without a letter.
 
+### 11.1 Every cent: budget by sub-line (low and high scenarios)
+
+Ciénaga de Zapata depends on a coastal karst aquifer where fresh water floats over salt water: when a source turns saline or a breakdown is learned of late, the damage has already reached the households, institutions and ecosystems that depend on that fresh water in a Ramsar Site and Biosphere Reserve. This project does not fund general promises, but a verifiable network of sources with a named owner, calibrated sentinel points and published response times. That is why every cent is set out here by sub-line with the evidence behind it: the funder does not have to take it on trust, but can verify it source by source, sensor by sensor and expense by expense.
+
+The table breaks the nine already-published lines down into concrete sub-lines of this project. The amounts, to the cent, add up exactly to each line and to the already-published low and high totals; not one cent is added to or taken from the budget in section 11.
+
+| Line | Sub-line | Low (USD) | High (USD) | Evidence of expenditure |
+|---|---|---:|---:|---|
+| Personnel | Project coordination and permit management (DL 16/2020 file, INRH/CAM liaison) | 17,623.20 | 33,497.10 | Contract, payroll and monthly milestone report |
+| Personnel | Hydrogeology and water-quality specialist (sentinel design, thresholds and sampling) | 15,579.20 | 30,899.70 | Contract, signed technical outputs and payroll |
+| Personnel | Field technicians for source-by-source inventory, installation and calibration | 14,201.60 | 34,608.60 | Contract, per-source route sheets and payroll |
+| Personnel | Data and municipal-dashboard manager (registry, roles and publication of response times) | 8,596.00 | 17,994.60 | Contract, publication log and payroll |
+| Equipment / sensors | Conductivity/salinity loggers for the sentinel points, with telemetry in the high scenario | 12,364.80 | 39,560.85 | Invoice, serial number, installation photo and handover record |
+| Equipment / sensors | Portable conductivity/pH/turbidity meters, GPS units and inventory tablets | 8,697.60 | 20,973.15 | Invoice, serial number and asset inventory |
+| Equipment / sensors | Confirmation-sampling kits: bottles, cold chain and calibration standards | 6,230.40 | 14,398.20 | Invoice, batch and calibration/custody log |
+| Equipment / sensors | Spares, batteries, protective housings and delivery of equipment to site | 4,707.20 | 10,567.80 | Purchase/freight invoice and receipt record |
+| Software / hosting | Live source registry and offline/SMS citizen reporting | 7,304.00 | 13,842.90 | Contract, acceptance record and deployed version |
+| Software / hosting | Public municipal dashboard of reports, owners and response times, with roles for sensitive coordinates | 5,874.00 | 11,599.20 | Contract, URL/version and publication log |
+| Software / hosting | Hosting, domain, backups and access security | 3,166.00 | 6,597.45 | Provider invoices and backup log |
+| Software / hosting | Support, maintenance and adjustments to the registry and dashboard during the project | 3,656.00 | 8,460.45 | Support contract and resolved-incident reports |
+| Fieldwork / logistics | Source-by-source inventory: transport, fuel and meals for the survey teams | 10,963.20 | 29,429.55 | Route sheets, per-source records and receipts |
+| Fieldwork / logistics | Sentinel installation and periodic calibration and reading visits | 7,865.60 | 20,127.15 | Signed calibration log and dated photos |
+| Fieldwork / logistics | Confirmation sampling: sample transport to the laboratory and contracted analyses | 8,940.80 | 18,252.90 | Chain of custody and laboratory report |
+| Fieldwork / logistics | Breakdown and saline-intrusion drill and field verification of reports | 4,230.40 | 8,690.40 | Drill report with measured times |
+| Training | Training of water technicians in calibration, sampling and chain of custody | 4,545.80 | 8,256.60 | Attendance list, syllabus and practical assessment |
+| Training | Training of community promoters in offline/SMS reporting and basic validation | 3,868.20 | 7,894.80 | Attendance list and register of active promoters |
+| Training | Training of municipal staff in dashboard use and the response protocol | 3,385.20 | 6,336.90 | Attendance list and signed protocol |
+| Training | Manuals, printed source records and training materials | 2,200.80 | 4,511.70 | Printing invoice and copies delivered |
+| Community | Stipends for community promoters per community covered | 7,097.60 | 16,747.20 | Stipend payroll and validated reports per promoter |
+| Community | Meetings to select sources and publicly report back salinity and response results | 3,435.20 | 7,336.80 | Minutes, attendance lists and consented photos |
+| Community | Grievance and complaint mechanism also offline, without reprisals | 2,854.40 | 5,857.20 | Complaint register and response times |
+| Community | Printed community boards with source status and response times | 2,612.80 | 6,058.80 | Invoice, photo of installed board and location |
+| MRV / evaluation | Baseline of salinity and response times (first 90 days) | 3,436.80 | 6,579.90 | Baseline report with reproducible method |
+| MRV / evaluation | Independent sample verification of the source inventory (proposed, not confirmed) | 2,901.60 | 7,163.10 | Verifier contract and sampling report |
+| MRV / evaluation | Mid-term evaluation as the decision gate for scaling to 150 sources | 2,816.40 | 6,523.20 | Evaluation report and decision record |
+| MRV / evaluation | Independent final evaluation and audit of dashboard data | 2,845.20 | 6,733.80 | Final report and data-audit letter |
+| Administration (executor PMC) | Accounting, payroll, contracts and filing of the expense ledger | 3,852.00 | 8,205.75 | Expense ledger and bank reconciliations |
+| Administration (executor PMC) | Project office, communications and bank charges | 2,436.00 | 5,305.50 | Invoices and bank statements |
+| Administration (executor PMC) | Procurement management, quotations and asset inventory with serial number and location | 2,147.00 | 5,094.00 | Procurement files and signed inventory |
+| Administration (executor PMC) | Funder reports, monitoring dashboard and evidence archive | 1,565.00 | 3,894.75 | Reports sent and publication log |
+| Contingency | Reserve for price or freight variation on loggers and meters | 2,757.60 | 6,530.40 | Only with the funder's prior written approval |
+| Contingency | Reserve to replace a damaged or lost sentinel sensor | 2,210.40 | 5,124.60 | Damage/loss record and written approval |
+| Contingency | Reserve for extra confirmation sampling after a salinity alert | 1,774.40 | 3,715.20 | Extra chain of custody and written approval |
+| Contingency | Reserve for access and weather: cut-off routes or repeated source visits | 1,257.60 | 2,629.80 | Route sheets and written approval |
+| **Total** |  | **200,000.00** | **450,000.00** |  |
+
+Expenditure-control notes:
+
+- Figures are concept-note *assumptions*, not a quotation: before each tranche is disbursed, the final quotation per sub-line is presented and, if it differs, scope is adjusted or written approval is requested; nothing is spent above what was approved without that approval.
+- The agency/fiduciary fee is outside these figures and is added on top according to the financing route agreed; it is not hidden in any sub-line.
+- Contingency is not a free pool: it is used only, sub-line by sub-line, with the funder's prior written approval and with the evidence shown in the table.
+- Any unspent balance at closure is returned to the funder or reallocated only with its written approval; it is not absorbed into running costs without a trace.
+- Every expense is recorded with a unique code, date, supplier, invoice or receipt, contract where applicable, proof of payment, exchange rate applied if the expense is in CUP, serial number and location of assets purchased, and the name of who approved it. That record is the complete expense ledger the funder can review.
+- Purchases are made with competitive quotations according to the threshold to be agreed with the funder before the first disbursement [threshold to be agreed]; above that threshold, the quotations received and the selection criterion are kept in the procurement file.
+- Counterpart, independent verifier and auditor are always cited as proposed, not confirmed: no partner or commitment is taken for granted in these figures.
+
+### 11.2 Milestone-based disbursements and close funder monitoring
+
+The money is not handed over at once or against promises: it is disbursed in five tranches tied to the project's real phases. The first tranche is released against the signed agreement and the approved Phase 0 plan; each subsequent tranche is released only when the previous phase's milestone is verified with the evidence in the table, and the last tranche is retained against verified closure. Without a verified milestone there is no next tranche.
+
+| Tranche | Verifiable milestone | Evidence that proves it | % | Low (USD) | High (USD) |
+|---|---|---|---:|---:|---:|
+| T1 — Phase 0 (months 1–3) | Permits and baseline: DL 16/2020 file submitted, INRH authorisation/data agreement or a documented decision gate if it does not proceed, pilot sources selected with CAM, and baseline of response times and laboratory capacity established. Without INRH authorisation no well is instrumented. | File and authorisation/agreement (or gate record), list of selected sources and baseline report | 12.46 % | 24,920.00 | 56,070.00 |
+| T2 — Phase 1 (months 3–7) | Inventory and pilot: first 50 sources on the dashboard with a named owner, 2 sentinel points installed and calibrated, and trained promoters reporting offline/SMS. | Verifiable source registry, calibration logs with serial numbers and promoter report register | 27.83 % | 55,660.00 | 125,235.00 |
+| T3 — Phase 2 (months 7–12) | Confirmation and response: confirmation sampling with chain of custody operating, internal alert thresholds agreed, public response-time dashboard updated, and breakdown/intrusion drill carried out and measured. | Laboratory reports with chain of custody, dashboard publication log and drill report | 30.17 % | 60,340.00 | 135,765.00 |
+| T4 — Phase 3 (months 12–15) | Conditional scale-up: the mid-term evaluation validates data and response and only then is scope extended (150 sources and 4–6 sentinels in the high scenario); if it does not validate, the pilot is maintained and the scale-up is not spent. | Mid-term evaluation report, scale-up decision record and expanded source/sentinel registry | 19.54 % | 39,080.00 | 87,930.00 |
+| T5 — Closure | Verified closure: independent final evaluation delivered, handover of registry, sensors and inventory signed, recurrent sampling/calibration commitment signed or documented orderly reduction, and unspent balance returned or reallocated only with written approval. | Final evaluation, handover record with inventory, recurrent commitment or reduction plan and final reconciliation | 10.00 % | 20,000.00 | 45,000.00 |
+| **Total** |  |  | **100.00 %** | **200,000.00** | **450,000.00** |
+
+Close funder-monitoring plan:
+
+- **Public monitoring dashboard, updated monthly:** budget versus actuals for every sub-line in section 11.1, a traffic light for the five tranche milestones, the project KPIs (sources inventoried with a named owner (50/150), sentinel points operating and calibrated (2/4–6), mean response time to a validated report (target ≤72 h), salinity alerts with analytical confirmation (100%) and weeks with the dashboard published (≥95%)) and evidence documents and photos, with privacy protected and sensitive data (sensitive source coordinates and personal data of people who file reports) kept off the public dashboard or aggregated.
+- **Brief monthly report to the funder:** the month's spending by sub-line, milestones advanced or delayed, period KPIs, risks and decisions needing its approval; without a report, the next tranche is not requested.
+- **Quarterly call** with the funder to review the dashboard, deviations and upcoming milestones, with a brief record of agreements.
+- **Six-monthly independent verification and closure audit/evaluation** (proposed, not confirmed; verifier and auditor separate from the executor and to be agreed with the funder), with full reports shared with the funder.
+- **Proposed mid-term and closure visits** (a visit to pilot sources and to a sentinel point with its calibration log), plus a **monthly virtual walkthrough** of the dashboard and the month's evidence for anyone who cannot travel.
+- **Complete expense ledger visible to the funder**, redacted only for privacy and security; the public sees sub-line aggregates on the dashboard, without personal or sensitive data.
+- **Deviation alerts with clear thresholds:** deviation greater than 10% in a sub-line, delay greater than 30 days on a milestone, KPI below 80% of the period target, and any safeguards or privacy incident notified to the funder within 72 hours. Each alert arrives with cause, impact and a proposed correction, not just the figure.
+- **If a milestone is not met:** automatic pause of the next disbursement, a correction plan presented within 15 days, reallocation of funds only with the funder's written approval and, if it is not corrected, orderly closure of the project with return of the unspent balance and handover of what has already been bought and documented.
+
 ## 12. Sustainability and income
 
 This is public infrastructure: recurrent costs (USD 25,000–50,000/year: sampling, calibration, replacement, dashboard) must be paid from municipal/provincial water budgets with the anchor institution, justified by timely repairs and less blind inspection, not cash income. Personal data are not sold and households are not charged to report. If no recurrent line exists, only the inventory and 2 manually read sentinels are maintained [Operational assumption].

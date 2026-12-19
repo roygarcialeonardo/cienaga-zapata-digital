@@ -101,6 +101,86 @@ Verified sum: the nine lines add up exactly to the published range. USD 8,330–
 
 Co-financing: 20–35 % plausible in kind/CUP (already-employed staff, premises, vehicles/boats, existing data, community time valued with method), with no documented signed commitment. Do not promise counterpart foreign-currency cash without a letter.
 
+### 11.1 Every cent: budget by sub-line (low and high scenarios)
+
+In Ciénaga de Zapata, honey, legal marabú charcoal and other authorised products are sold today without traceability: the producer captures little, the buyer cannot verify origin and a single closed-season batch or one without food-safety control destroys everyone's trust. This project funds the minimum verifiable chain of custody — authorised producer, batch with QR, a closed season that blocks, and a visible producer price — in a municipality whose production depends on a Ramsar wetland and Biosphere Reserve. Every cent is broken down here by sub-line with its evidence, so the funder can follow a batch from producer to buyer and an expense from invoice to payment, without having to take it on trust.
+
+The table breaks the nine already-published lines down into concrete sub-lines of this project. The amounts, to the cent, add up exactly to each line and to the already-published low and high totals; not one cent is added to or taken from the budget in section 11.
+
+| Line | Sub-line | Low (USD) | High (USD) | Evidence of expenditure |
+|---|---|---:|---:|---|
+| Personnel | Value-chain coordination and per-product authorisations | 17,855.50 | 33,831.60 | Contract, authorisations and monthly report |
+| Personnel | Food-safety and closed-season specialist (collection, rejection protocols and closed-season calendar) | 16,783.00 | 32,221.20 | Contract, signed protocols and payroll |
+| Personnel | Collection and quality technicians per route and collection point | 17,134.00 | 37,725.60 | Contract, collection reports and payroll |
+| Personnel | Buyers and contracts manager (visible producer price, commission and payment terms) | 13,227.50 | 28,221.60 | Contract, pilot contracts and payroll |
+| Equipment / sensors | Calibrated scales and QR labelling equipment per collection point | 9,792.00 | 23,307.90 | Invoice, calibration certificate and inventory |
+| Equipment / sensors | Food-safety kits and control analyses per authorised product | 7,854.00 | 18,888.10 | Invoice, batch and analysis reports |
+| Equipment / sensors | Insulated boxes and light cold chain only where legal and necessary | 7,041.00 | 21,436.80 | Invoice, serial number and handover record |
+| Equipment / sensors | Producer and collection QR tablets/readers, spares and delivery to site | 5,313.00 | 13,367.20 | Invoice, serial number and asset inventory |
+| Software / hosting | Catalogue of authorised producers/cooperatives and producer-batch-buyer QR | 12,082.00 | 23,008.70 | Contract, acceptance record and deployed version |
+| Software / hosting | Closed-season and food-safety rules that block a non-compliant batch before sale | 8,179.50 | 16,187.60 | Contract and register of blocked batches |
+| Software / hosting | Wholesale orders, contracts and visible producer price/commission | 8,690.50 | 18,082.35 | Contract and order/contract register |
+| Software / hosting | Hosting, security, aggregated price/volume dashboard and support | 6,048.00 | 14,221.35 | Provider invoices and publication log |
+| Fieldwork / logistics | Collection routes and batch transport from dispersed producers | 16,144.00 | 44,025.30 | Route sheets, receipts and per-route batch register |
+| Fieldwork / logistics | Collection, weighing, labelling and temporary storage per batch | 9,832.00 | 23,076.90 | Collection report with weight, QR and responsible person |
+| Fieldwork / logistics | Rejection and withdrawal of closed-season or uncontrolled batches | 6,776.00 | 15,701.40 | Rejection register with reason and batch destination |
+| Fieldwork / logistics | Producer/price baseline and visits to real buyers | 7,248.00 | 16,196.40 | Baseline report and visit records |
+| Training | Producer training in food safety, labelling and closed-season rules per product | 6,494.00 | 11,773.30 | Attendance list and practical assessment |
+| Training | Collection/quality training in scales, QR and non-compliant batch rejection | 5,326.00 | 10,487.40 | Syllabus, attendance and assessed collection report |
+| Training | Negotiation, contracts and producer price for producers/cooperatives | 4,436.00 | 9,035.95 | Attendance list and reviewed pilot contracts |
+| Training | Buyer training in QR use and origin/closed-season verification | 3,744.00 | 7,203.35 | Attendance list and verification register |
+| Community | Liaison stipends with producers and cooperatives per zone | 8,631.00 | 20,057.40 | Stipend payroll and liaison reports |
+| Community | Meetings on closed-season/food-safety rules and grievance mechanism also offline | 4,830.75 | 10,088.10 | Minutes, attendance lists and complaint register |
+| Community | Women's participation in production, quality and negotiation, with payment in their own name where the legal mechanism allows [Assumption to validate] | 4,914.00 | 10,033.65 | Participant register and aggregated traceable payments |
+| Community | Aggregated public report-back of producer prices and traceability results | 4,124.25 | 9,320.85 | Published aggregated report and report-back record |
+| MRV / evaluation | Baseline of producer price and current margins (first 90 days) | 3,996.00 | 7,712.10 | Baseline report with method |
+| MRV / evaluation | Independent traceability audit by batch sampling (proposed, not confirmed) | 4,527.00 | 10,404.90 | Auditor contract and per-sampled-batch report |
+| MRV / evaluation | Closed-season and rejection verification: no blocked batch sold in the system | 3,070.50 | 6,982.80 | Rejection register cross-checked with sales |
+| MRV / evaluation | Final evaluation of producer price, contracts and costed logistics | 3,406.50 | 7,900.20 | Final report with marked assumptions |
+| Administration (executor PMC) | Accounting, contracts, payroll and project expense ledger | 4,815.00 | 10,029.25 | Expense ledger and bank reconciliations |
+| Administration (executor PMC) | Project office, communications and bank charges | 3,045.00 | 6,484.50 | Invoices and bank statements |
+| Administration (executor PMC) | Procurement, quotations and inventory of scales, cold chain and readers with serial numbers | 2,683.75 | 6,226.00 | Procurement files and signed inventory |
+| Administration (executor PMC) | Funder reports, monitoring dashboard and evidence archive | 1,956.25 | 4,760.25 | Reports sent and publication log |
+| Contingency | Reserve for fuel and collection routes costlier than assumed | 3,647.00 | 8,421.60 | Route sheets and prior written approval |
+| Contingency | Reserve to replace a damaged scale, QR reader or insulated box | 2,563.00 | 5,383.40 | Damage record and written approval |
+| Contingency | Reserve for extra food-safety analysis of a doubtful batch | 2,118.00 | 4,540.80 | Analysis report and written approval |
+| Contingency | Reserve to replace a pilot buyer who does not pay on time | 1,672.00 | 3,654.20 | Contract, payment register and written approval |
+| **Total** |  | **250,000.00** | **550,000.00** |  |
+
+Expenditure-control notes:
+
+- Figures are concept-note *assumptions*, not a quotation: before each tranche is disbursed, the final quotation per sub-line is presented and, if it differs, scope is adjusted or written approval is requested; nothing is spent above what was approved without that approval.
+- The agency/fiduciary fee is outside these figures and is added on top according to the financing route agreed; it is not hidden in any sub-line.
+- Contingency is not a free pool: it is used only, sub-line by sub-line, with the funder's prior written approval and with the evidence shown in the table.
+- Any unspent balance at closure is returned to the funder or reallocated only with its written approval; it is not absorbed into running costs without a trace.
+- Every expense is recorded with a unique code, date, supplier, invoice or receipt, contract where applicable, proof of payment, exchange rate applied if the expense is in CUP, serial number and location of assets purchased, and the name of who approved it. That record is the complete expense ledger the funder can review.
+- Purchases are made with competitive quotations according to the threshold to be agreed with the funder before the first disbursement [threshold to be agreed]; above that threshold, the quotations received and the selection criterion are kept in the procurement file.
+- Counterpart, independent verifier and auditor are always cited as proposed, not confirmed: no partner or commitment is taken for granted in these figures.
+
+### 11.2 Milestone-based disbursements and close funder monitoring
+
+The money is not handed over at once or against promises: it is disbursed in five tranches tied to the project's real phases. The first tranche is released against the signed agreement and the approved Phase 0 plan; each subsequent tranche is released only when the previous phase's milestone is verified with the evidence in the table, and the last tranche is retained against verified closure. Without a verified milestone there is no next tranche.
+
+| Tranche | Verifiable milestone | Evidence that proves it | % | Low (USD) | High (USD) |
+|---|---|---|---:|---:|---:|
+| T1 — Phase 0 (months 1–3) | Legal product and baseline: per-product authorisations, health requirements and closed-season calendar documented, producer-price baseline and real buyers identified. A product without authorisation does not enter, even if there is demand. | Per-product authorisations, closed-season calendar, price-baseline report and buyer list | 12.74 % | 31,850.00 | 70,070.00 |
+| T2 — Phase 1 (months 3–8) | Honey/legal-charcoal pilot: 10 authorised producers with active QR, collection with scales and labelling operating, 2 pilot buyers under contract and first auditable batches from producer to buyer. Fisheries only if authorisation, closed season and cold chain are resolved. | Producer/QR register, pilot contracts and verifiable traced batches with rejection register | 29.36 % | 73,400.00 | 161,480.00 |
+| T3 — Phase 2 (months 8–14) | Contracts and logistics: wholesale orders and collection routes operating with known cost per batch, non-compliant batch rejection applied and sample traceability audit delivered. | Order/contract and payment register, logistics cost per batch and traceability-audit report | 33.58 % | 83,950.00 | 184,690.00 |
+| T4 — Phase 3 (months 14–18) | Conditional scale-up: only with buyers paying on time, a clean audit and costed logistics does it move to 30 producers in the high scenario; if not, the pilot is consolidated and the scale-up is not spent. | Scale-up decision record with payments and audit, and register of producers with active QR | 14.32 % | 35,800.00 | 78,760.00 |
+| T5 — Closure | Verified closure: final evaluation of producer price versus baseline delivered, catalogue, equipment and inventory handover signed, commission/declining-subsidy model documented and unspent balance returned or reallocated only with written approval. | Final evaluation, handover record with inventory and final reconciliation | 10.00 % | 25,000.00 | 55,000.00 |
+| **Total** |  |  | **100.00 %** | **250,000.00** | **550,000.00** |
+
+Close funder-monitoring plan:
+
+- **Public monitoring dashboard, updated monthly:** budget versus actuals for every sub-line in section 11.1, a traffic light for the five tranche milestones, the project KPIs (authorised producers with active QR (10/30), batches traced producer→buyer (100% of in-system sales), closed-season/uncontrolled batches blocked before sale (100%), producer price versus baseline (target +25% [not a result]) and buyers with contract and on-time payment (2 pilot)) and evidence documents and photos, with privacy protected and sensitive data (producers' personal data and sensitive commercial price and buyer data) kept off the public dashboard or aggregated.
+- **Brief monthly report to the funder:** the month's spending by sub-line, milestones advanced or delayed, period KPIs, risks and decisions needing its approval; without a report, the next tranche is not requested.
+- **Quarterly call** with the funder to review the dashboard, deviations and upcoming milestones, with a brief record of agreements.
+- **Six-monthly independent verification and closure audit/evaluation** (proposed, not confirmed; verifier and auditor separate from the executor and to be agreed with the funder), with full reports shared with the funder.
+- **Proposed mid-term and closure visits** (a visit to a collection point with scales, QR labelling and one batch traced end to end), plus a **monthly virtual walkthrough** of the dashboard and the month's evidence for anyone who cannot travel.
+- **Complete expense ledger visible to the funder**, redacted only for privacy and security; the public sees sub-line aggregates on the dashboard, without personal or sensitive data.
+- **Deviation alerts with clear thresholds:** deviation greater than 10% in a sub-line, delay greater than 30 days on a milestone, KPI below 80% of the period target, and any safeguards or privacy incident notified to the funder within 72 hours. Each alert arrives with cause, impact and a proposed correction, not just the figure.
+- **If a milestone is not met:** automatic pause of the next disbursement, a correction plan presented within 15 days, reallocation of funds only with the funder's written approval and, if it is not corrected, orderly closure of the project with return of the unspent balance and handover of what has already been bought and documented.
+
 ## 12. Sustainability and income
 
 Recurrent USD 35,000–75,000/year from an estimated 3–7% marketplace commission and wholesale contracts. At low volume commission does not cover costs: plan a 3-year declining subsidy or integration into an existing cooperative structure, declared from the start. Working capital/revolving fund only if the funder's instrument allows it; many grants do not.

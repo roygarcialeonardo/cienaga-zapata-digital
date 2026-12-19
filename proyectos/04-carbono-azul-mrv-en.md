@@ -135,6 +135,80 @@ Direct beneficiaries: communities participating in sampling and training and —
 
 Budgeting method (assumptions flagged). The low/high range **is not the same project at two prices: it is different scope** — fewer sites, fewer units of equipment, less coverage — with fixed costs spread over fewer units, so the low scenario is usually more expensive per unit of impact, and that is stated openly. Staff at intermediate project scales (*estimate*, to be validated with the agency and counterpart): coordinator USD 1,200–2,000/month, specialist USD 900–1,500, field technician USD 400–800, community stipend USD 100–300, international consultant USD 500–900/day only where local capacity does not exist. Equipment with a **delivered-on-site factor of +35–70%** over list price (*estimate*): freight, insurance, customs, internal transport to dispersed communities, installation in a saline environment, calibration and 10–15% spares. Administration 5–7% and contingency 4–6%. Agency fees are **not included** (GEF 9.5%; GEF Small Grants 4%; Adaptation Fund 8.5% + 9.5%) and are added on top according to the route. Plausible Cuban co-financing is in kind and in CUP (time of already-employed staff, premises, boats, existing data); it must be valued at each institution's real salary scale, declare the exchange rate used — at the official rate it is worth roughly 4.4 times more in USD than at the reported informal rate — and be headlined on the conservative basis. **None of that co-financing is on record as committed**: these are ranges to negotiate, not signed letters.
 
+### 11.1 Every cent: budget by sub-line (low and high scenarios)
+
+The Ciénaga's mangrove and peat store carbon of climatic importance, but today there is no registry-grade baseline on record, no clarified rights and no issued credits: financing 'credits' in that state would be buying a promise. This project finances the opposite, and the verifiable —measurement, reporting and verification (MRV): permanent plots, soil and peat cores with chain of custody, a calibrated satellite model, a legal rights and benefit-sharing study, and independent pre-verification. Every cent in the table below buys a piece of that proof; if additionality or economics do not close at the end, the funder keeps a scientific and management baseline, and will know it from the milestones, not at the end.
+
+| Budget line | Sub-line | Low (USD) | High (USD) | Evidence of expenditure |
+|---|---|---:|---:|---|
+| Staff | MRV coordination and design of strata (mangrove, peat, grassland) and permanent plots | 31,416.00 | 65,973.60 | Contract, payroll and signed sampling design |
+| Staff | Mangrove and peat specialists who establish and remeasure the 30–50 permanent plots | 37,524.00 | 78,800.40 | Georeferenced plot sheets and logged remeasurement |
+| Staff | Rights and benefit-sharing lawyer: ownership and authorisation under CITMA Resolution 106/2025, additionality and double counting with the NDC | 22,032.00 | 46,267.20 | Legal opinion and official correspondence on record |
+| Staff | GIS/satellite biomass-model analyst, calibrated with plots and defensible before a registry | 29,028.00 | 60,958.80 | Versioned model with validation and per-stratum uncertainties |
+| Equipment / sensors | Plot GPS units, tapes, clinometers and permanent plot markers | 11,620.80 | 28,325.70 | Asset inventory with serial numbers and custodian |
+| Equipment / sensors | Augers and soil/peat core-extraction gear, coolers and chain of custody | 14,966.40 | 36,480.60 | Core registry with unique codes and signed chain of custody |
+| Equipment / sensors | Laboratory consumables and minor equipment for soil carbon, bulk density and moisture | 10,732.80 | 26,161.20 | Invoices and per-core analysis log |
+| Equipment / sensors | Offline field tablets, calibration satellite imagery and spares (10–15%) | 10,680.00 | 26,032.50 | Image licences, serial numbers and spares inventory |
+| Software / hosting | Offline field app for plots and cores, with capture-time quality controls | 10,940.80 | 21,539.70 | Delivered releases and corrected capture-error log |
+| Software / hosting | MRV database linked to the Living Geoportal (01): plots, cores, model and auditable metadata | 9,046.40 | 17,810.10 | Exportable database with metadata and change log |
+| Software / hosting | Image processing and biomass/stock model with per-stratum uncertainty | 7,795.20 | 15,346.80 | Model report with intervals and cross-validation |
+| Software / hosting | Hosting, backups and role-based access control for exact coordinates | 4,217.60 | 8,303.40 | Provider invoices and access log |
+| Fieldwork / logistics | Establishment and remeasurement of permanent plots over ~1,000–2,000 pilot ha (low) or 2,000 ha at higher density (high) | 26,085.60 | 65,214.00 | Plot sheets and restricted georeferenced photos |
+| Fieldwork / logistics | Soil/peat core extraction by stratum, with replicates and control blanks | 17,409.60 | 43,524.00 | Core registry and complete chain of custody |
+| Fieldwork / logistics | Boat, internal transport and sample transfer to the identified laboratory | 12,499.20 | 31,248.00 | Boat logbook and sample-delivery receipts |
+| Fieldwork / logistics | Laboratory core analysis: carbon, density and moisture, with control re-analysis | 16,005.60 | 40,014.00 | Laboratory reports per core batch |
+| Training | Training local technicians in permanent-plot establishment and remeasurement | 7,642.00 | 17,194.50 | Practical plot assessment per technician |
+| Training | Training in chain of custody, labelling and transport of soil/peat cores | 4,836.00 | 10,881.00 | Audited custody exercise with no breaks |
+| Training | Community training in safeguards, rights and benefit-sharing before any income | 4,272.00 | 9,612.00 | Minutes per community and materials delivered |
+| Training | Training the proposed counterpart team in the MRV model and reading uncertainties | 3,250.00 | 7,312.50 | Logged model-reproduction exercise |
+| Community | Community consultations on rights, land use and benefit-sharing | 9,010.40 | 20,273.40 | Signed minutes per community and recorded agreements |
+| Community | Community representation on the safeguards and benefit-sharing committee | 6,795.60 | 15,290.10 | Committee minutes with recorded votes |
+| Community | Stipends for local guides and field support in plots and core extraction | 7,940.80 | 17,866.80 | Workday log and signed payments |
+| Community | Grievance mechanism accessible on paper and digitally, without reprisals | 4,253.20 | 9,569.70 | Grievance and response log (no personal data made public) |
+| MRV / evaluation | Sampling design, stratification and stock-uncertainty calculation by stratum | 10,643.60 | 23,948.10 | Design report with justified sample sizes |
+| MRV / evaluation | Plot and core data audit: field-to-laboratory-to-model traceability | 9,798.80 | 22,047.30 | Data-audit report with closed findings |
+| MRV / evaluation | Independent design pre-verification: documentary in low, on-site in high (proposed, not confirmed) | 15,998.40 | 35,996.40 | Proposed independent verifier's report with public findings |
+| MRV / evaluation | Decision evaluation: register, seek results-based payment or not pursue the market route | 7,559.20 | 17,008.20 | Reasoned recommendation and decision record |
+| Administration | Grant management and accounting: complete expense ledger by sub-line with unique codes | 8,236.00 | 18,531.00 | Expense ledger reconciled with bank and invoices |
+| Administration | Contracting laboratory, lawyer and verifier with competitive quotes under the agreed threshold | 5,258.00 | 11,830.50 | Contracting files with compared quotes |
+| Administration | Project office, communications, permits and bank charges | 3,472.00 | 7,812.00 | Invoices, permits and bank statements |
+| Administration | Funder reports and updated due-diligence data room | 3,034.00 | 6,826.50 | Delivered reports and data-room access log |
+| Contingency | Reserve for sample re-analysis if a laboratory batch fails quality control | 6,753.60 | 15,195.60 | Quality-control report and prior written approval |
+| Contingency | Reserve to replace field equipment and augers damaged in mangrove/peatland | 5,308.80 | 11,944.80 | Damage record, retired and replacement serial numbers; prior written approval |
+| Contingency | Reserve to extend the sampling season if flooding or weather interrupts plot work | 3,937.60 | 8,859.60 | Report justifying the extension and prior written approval |
+| **Total** |  | **400,000.00** | **900,000.00** |  |
+
+- The figures in this table are a concept-note *assumption*, shown to the cent so the sums can be checked, not quotations: before each tranche is disbursed, the final quotation for the sub-lines that tranche finances is presented, and any difference is explained in writing.
+- The fiduciary agency's fee, if the route requires one, sits outside this budget and is declared separately; it is not deducted from any sub-line without the funder's written approval.
+- Contingency is used only with the funder's prior written approval, sub-line by sub-line, with the evidence stated in the table. Any unspent balance is returned to the funder or reallocated only with their written approval; it is never absorbed silently.
+- Every expense is recorded in a single ledger with a unique code, date, supplier, invoice or receipt, contract or order, proof of payment, exchange rate applied if the expense is in CUP or another currency, serial number and location of purchased assets, and the name of who approved it. Without that complete record, the expense is not recognised as executed.
+- Procurement uses competitive quotes under a threshold agreed in writing with the funder before the first disbursement (number of quotes by amount, justified exceptions and publication of awards on the dashboard).
+- The counterpart, independent verifier and auditor cited in this document are always 'proposed, not confirmed' until a signed agreement exists; no partner or commitment is taken for granted in this table.
+
+### 11.2 Milestone-based disbursements and close funder follow-up
+
+The money is not handed over in advance or against promises: it is disbursed in five tranches, each released only when the previous milestone is verified with the stated evidence. No verified milestone, no next tranche.
+
+| Tranche | Verifiable milestone | Evidence that proves it | % | Low (USD) | High (USD) |
+|---|---|---|---:|---:|---:|
+| Tranche 1 — Phase 0 (Months 1–4) | Rights and permits first: formal consultation with CITMA as National Designated Authority (Resolution 106/2025) on record; access/sampling licence processed; strata and plot design approved; data and benefit-sharing agreement with communities. | Official correspondence, licence/application on record and signed sampling design | 15 % | 60,000.00 | 135,000.00 |
+| Tranche 2 — Phase 1 (Months 4–12) | Field baseline: permanent plots established, soil/peat cores extracted with chain of custody and laboratory analysis under way; field app operating; local technicians trained. | Plot/core registry, chain of custody and per-batch laboratory reports | 35 % | 140,000.00 | 315,000.00 |
+| Tranche 3 — Phase 2 (Months 10–18) | Calibrated satellite model and stock estimate with per-stratum uncertainty; additional-activities and safeguards design; complete legal rights and benefit-sharing study. | Baseline report with intervals, legal opinion and safeguards design | 30 % | 120,000.00 | 270,000.00 |
+| Tranche 4 — Phase 3 (Months 18–24) | Independent pre-verification completed (documentary in low, on-site in high; proposed, not confirmed) with public findings; reasoned financial-instrument recommendation. | Proposed independent verifier's report and documented recommendation | 10 % | 40,000.00 | 90,000.00 |
+| Tranche 5 — Closure | Costed recurrent monitoring plan, phase-2 gate decided in writing and reconciled expense audit. No credit is promised or issued in this project. | Costed recurrent plan, phase-2 gate record and final expense ledger | 10 % | 40,000.00 | 90,000.00 |
+| **Total** |  |  | **100 %** | **400,000.00** | **900,000.00** |
+
+**Close follow-up plan.**
+
+- **Monthly public dashboard:** budget versus executed by sub-line (aggregates), traffic-light status of the five tranche milestones, project KPIs (pilot hectares with a measured baseline; permanent plots established and remeasured; stock-estimate uncertainty by stratum; legal study and authorisation route; and independent pre-verification) and progress documents/photographs, with privacy and sensitive data protected: exact plot and core coordinates remain role-restricted; the public sees aggregates by stratum and the declared uncertainties.
+- **Brief monthly report to the funder** (maximum two pages plus the month's expense ledger): what was spent by sub-line, which milestone advanced, what deviated and what decision is needed. **Quarterly review call** with minutes and agreements.
+- **Semi-annual independent verification and closing audit/evaluation** (proposed, not confirmed): the proposed, not confirmed, verifier/auditor checks milestones, KPIs and a sample of expenses against invoices, assets and field results, and their report goes to the funder and is published in aggregate form.
+- **Proposed mid-term and closing visits** for the funder or their proposed verifier, plus a **monthly virtual tour** (live or date-stamped recorded video) of the financed sites and equipment, to see progress without relying only on reports.
+- **Full ledger visible:** the funder sees the complete expense ledger with its evidence, with only the necessary privacy and security redactions (personal data, sensitive coordinates); the public sees the same amounts aggregated by sub-line on the monthly dashboard. There is not one accounting for the funder and another for the public: there is a single ledger, at two levels of detail.
+
+- **Deviation alerts, with clear thresholds and notice without waiting for the monthly report:** deviation above 10% in a sub-line against the period budget; delay above 30 days on a milestone; KPI below 80% of the period target; and any safeguards or privacy incident, notified to the funder within a maximum of 72 hours of detection.
+- **If a milestone is not met:** the next disbursement pauses automatically —no verified milestone, no next tranche—; within 15 days a correction plan is presented with cause, cost and new date; any reallocation between sub-lines or tranches requires the funder's prior written approval; and if the plan does not correct the failure, an orderly closure follows: assets and data already created are protected, spending is audited and the unspent balance is returned.
+
 ## 12. Sustainability and income
 
 Before any income, recurrent monitoring is *estimated* at USD 45,000–95,000/year (plot remeasurement, satellite data, periodic audit) and is paid by a phase-2 readiness grant or the institutional budget. Only after registration, verification and authorised sale could credit income — with published benefit-sharing — sustain the MRV, and this document does not budget it as a source because neither registration, buyer nor authorisation is currently on record. If there is no phase 2, the MRV remains a scientific and management baseline: a real asset, albeit not a commercial one, and the funder must accept that possibility when signing, not discover it afterwards.

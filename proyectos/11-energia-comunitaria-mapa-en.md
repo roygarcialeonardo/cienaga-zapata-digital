@@ -125,6 +125,81 @@ Method (marked assumptions): low/high is not the same project at another price, 
 
 **Cost and recurrent.** Equipment: multimeters, clamp meters, spare batteries and inverters, and compatible controllers; not panels for new homes. Unit cost: USD 1,875–2,330 per system inventoried, diagnosed and with a maintenance plan (80–150 systems, assumption). Cost per recovered availability hour: calculable only after the fault inventory. Recurrent year 2+: USD 28,000–60,000/year (technicians, spares, batteries); paid by a community fund with per-system fee + institutional budget for public systems.
 
+### 11.1 Every cent: budget by sub-line (low and high scenarios)
+
+The Ciénaga de Zapata already has panels, batteries and inverters installed in health posts, schools, homes and community nodes; what decides whether they are still alive in three years is not buying new watts, but inventorying them, diagnosing faults, repairing them in time and replacing batteries before the system dies in silence. This project buys measured availability of existing systems and reduced repair time, with community technicians and a replacement fund: verifiable maintenance, not promised new electrification. The table below details what each cent buys and how it is proven.
+
+| Line item | Sub-line | Low (USD) | High (USD) | Evidence of spend |
+|---|---|---:|---:|---|
+| Personnel | Coordination and liaison with owners, municipal government and the proposed counterpart (not confirmed) | 13,652.10 | 23,604.00 | Contract, payroll and owner agreements |
+| Personnel | Senior electrician/solar technician: diagnosis, compatibility and repair supervision | 8,857.20 | 19,733.00 | Contract and signed work orders |
+| Personnel | Community maintenance technicians by zone (stipend/salary against records) | 6,114.90 | 15,722.00 | Closed work-order log and proof of payment |
+| Personnel | GPS inventory, availability dashboard and battery-fund officer | 4,375.80 | 10,941.00 | Updated inventory and published fund balance |
+| Equipment / sensors | Compatible spare batteries for censused systems (not panels for new homes) | 13,168.80 | 44,276.40 | Invoice, serial number, destination system and installation photo |
+| Equipment / sensors | Compatible spare inverters and controllers by diagnosed model | 10,587.60 | 24,137.40 | Invoice, serial number and installing work order |
+| Equipment / sensors | Workshop instruments: multimeters, clamp meters, battery testers and tools | 7,261.20 | 17,561.60 | Workshop inventory with serial numbers |
+| Equipment / sensors | Electrical safety gear and salt-air protection for coastal installations | 4,982.40 | 12,024.60 | Invoice and delivery log to technicians |
+| Software / hosting | GPS system inventory with status, diagnosis and plan per system | 5,058.00 | 13,031.55 | Aggregated inventory database and sample verification |
+| Software / hosting | Offline work orders with photo, recorded spare and repair time | 4,228.50 | 8,454.60 | Monthly audited work-order log |
+| Software / hosting | SMS alerts before battery failure and aggregated public availability dashboard | 3,369.00 | 5,836.95 | Alert log and archived dashboard |
+| Software / hosting | Hosting, backups and period technical support | 2,344.50 | 4,176.90 | Hosting invoices and backup log |
+| Fieldwork / logistics | Field census of existing systems with owner consent | 9,487.80 | 19,204.50 | Census forms and archived consents |
+| Fieldwork / logistics | Preventive-maintenance and repair routes in dispersed communities | 5,172.30 | 15,440.25 | Route orders, fuel/transport and photos |
+| Fieldwork / logistics | Transport and safe storage of batteries and compatible spares | 3,763.20 | 10,589.25 | Delivery notes and warehouse inventory |
+| Fieldwork / logistics | Removal and safe disposal of end-of-life batteries | 2,576.70 | 7,266.00 | Retired-battery log and disposal record |
+| Training | Community technician training and certification with electrical safety | 4,964.40 | 8,261.40 | Syllabus, attendance and certification registry |
+| Training | Owner training in use, battery care and early fault reporting | 3,220.80 | 6,906.55 | Delivered materials and per-community log |
+| Training | Spanish preventive-maintenance manuals by model | 2,223.60 | 5,502.70 | Manuals delivered to workshop and technicians |
+| Training | Training of the battery-fund and per-system fee officer | 1,591.20 | 3,829.35 | Approved fund rules and published balance |
+| Community | Consultation and agreements with owners: homes, school, health post and community nodes | 4,389.60 | 11,069.10 | Minutes and signed agreements per community |
+| Community | Public priority criteria: public systems and vulnerable households first | 3,529.20 | 6,034.35 | Published criteria and aggregated priority list |
+| Community | Constitution of the community battery fund with transparent rules and fees | 2,420.40 | 4,390.40 | Approved rules and published quarterly balance |
+| Community | Fault-reporting and complaint mechanism accessible by SMS and offline | 1,660.80 | 3,006.15 | Report log and response times |
+| MRV / evaluation | Independent sample verification of the inventory (proposed, not confirmed) | 2,529.00 | 7,239.75 | Published sample-verification report |
+| MRV / evaluation | Availability and mean-repair-time measurement against baseline | 2,114.25 | 4,697.00 | Archived monthly dashboard with method |
+| MRV / evaluation | Cost-per-system and per-recovered-availability-hour evaluation | 1,684.50 | 3,242.75 | Evaluation report with spreadsheet |
+| MRV / evaluation | Work-order audit: photo, spare and time at each closure | 1,172.25 | 2,320.50 | Work-order audit report |
+| Administration (executor PMC) | Grant accounting, sub-line expense ledger and reconciliation | 3,388.50 | 6,401.50 | Expense ledger and monthly reconciliations |
+| Administration (executor PMC) | Consolidated spare procurement: quotes, award and asset/stock registry | 1,847.25 | 5,146.75 | Procurement file and stock inventory |
+| Administration (executor PMC) | Funder reports and public availability/spending dashboard | 1,344.00 | 3,529.75 | Dated reports and archived dashboard |
+| Administration (executor PMC) | Office, communications and battery-fund administration | 920.25 | 2,422.00 | Invoices and reconciled fund balance |
+| Contingency | Reserve for extra batteries/inverters if the census exceeds the assumption (written approval) | 3,144.60 | 5,982.20 | Cross-checked census, written approval and serial number |
+| Contingency | Reserve for price/freight variation on compatible spares | 1,701.60 | 4,785.20 | Prior written approval and final invoice |
+| Contingency | Reserve for urgent repairs to public systems (health, school, water) | 1,153.80 | 3,232.60 | Urgent work order, photo and written approval |
+| **Total grant** | **Sum of all sub-lines** | **150,000.00** | **350,000.00** | **Matches the section 11 total** |
+
+- **Marked assumption:** every figure in this table is an *assumption* for a concept note, not a closed quote; before each tranche is disbursed, the final quote for the sub-lines that tranche funds is presented and any difference is reconciled in writing with the funder.
+- **Agency fee excluded:** the accredited/fiduciary agency fee is not included in these totals (see the method in section 11); if the funder charges it to the same envelope, it is added on top and shown as a separate line, never hidden inside a sub-line.
+- **Controlled contingency:** contingency is used only with the funder's prior written approval, for the approved sub-line and amount; what is not used is not spent by inertia.
+- **Unspent balance:** any unspent balance is returned to the funder or reallocated only with its written approval; no reallocation between line items is made by unilateral executor decision.
+- **Record of every expense:** each expense carries a unique code and is recorded with date, supplier, invoice/receipt, contract or order, proof of payment, exchange rate if applicable (with the declared rate), serial number and location of purchased assets, and who approved it; that record is the ledger the funder can review in full.
+- **Competitive procurement:** purchases are made with competitive quotes under the threshold agreed in writing with the funder before the first disbursement (proposed: at least three offers where the market allows), with the award recorded and conflicts of interest declared.
+- **Proposed counterpart and verifier, not confirmed:** no partner, counterpart or verifier named in this document is confirmed; each name is confirmed in writing (letter/agreement) before the tranche that needs it, and without that confirmation the tranche is not disbursed.
+
+### 11.2 Milestone-based disbursements and close funder follow-up
+
+Money is not handed over at once or against promises: it is disbursed in five tranches tied to the real phases of this document, and **no verified milestone means no next tranche**. Each tranche is released only when the evidence in the table is delivered and cross-checked; the percentage is the same in the low and high scenarios, and the amounts sum exactly to the published total.
+
+| Tranche | Verifiable milestone | Evidence that proves it | % | Low (USD) | High (USD) |
+|---|---|---|---:|---:|---:|
+| Tranche 1 · Phase 0 — Census and permits (Months 1–3) | Agreements with owners and the proposed counterpart (not confirmed), data consent, pilot inventory verifying the 80–150-system assumption and compatibility diagnosis; if the census differs, scope is rescaled before buying spares. | Agreements and consents, pilot census report and compatibility diagnosis by model. | 15 % | 22,500.00 | 52,500.00 |
+| Tranche 2 · Phase 1 — Maintenance system (Months 3–7) | Offline work orders, SMS alerts and availability dashboard operating; consolidated purchase of compatible spares through an authorised channel, equipped workshop and community technicians in training with electrical safety. | Dashboard and work-order log, procurement file with serial numbers, workshop inventory and training log. | 35 % | 52,500.00 | 122,500.00 |
+| Tranche 3 · Phase 2 — Operation and replacement (Months 7–10) | Scheduled preventive maintenance and repairs recorded with photo and time; battery fund constituted with fee rules and safe disposal of retired batteries consulted with the proposed authority. | Work orders closed with photo/spare, published fund rules and balance, retired-battery log. | 30 % | 45,000.00 | 105,000.00 |
+| Tranche 4 · Phase 3a — Measurement (Months 10–12) | Availability, repair time, cost per system and per recovered hour measured against the census baseline, with proposed independent sample verification (not confirmed). | Measurement report and sample verification; archived availability dashboard. | 12 % | 18,000.00 | 42,000.00 |
+| Tranche 5 · Close-out — Transfer (Month 12) | Workshop and stock transferred with inventory, active certified technicians and a scale decision only with signed recurrent funding. | Transfer record and inventory, certification registry, proposed closing audit and reconciled balance. | 8 % | 12,000.00 | 28,000.00 |
+| **Total** | **Five tranches, five verification gates** | **Evidence cross-checked before each disbursement** | **100 %** | **150,000.00** | **350,000.00** |
+
+**Close follow-up plan** (counterpart and verifier always proposed, not confirmed, until confirmed in writing):
+
+- **Monthly public dashboard:** budget versus executed by sub-line (the same codes as table 11.1), milestone traffic light per tranche, project KPIs (systems inventoried with diagnosis and plan, community system availability, mean repair time, work orders closed with photo and recorded spare, active certified community technicians and battery-fund balance) and evidence documents/photos, with privacy and sensitive data protected: no exact household location or home data are published; the public map aggregates by community and system type. The dashboard is updated monthly and archived with its date, so any change is visible and history is not rewritten.
+- **Brief monthly report to the funder:** one or two pages with the month's spending by sub-line, milestone in progress, period KPIs, deviations and decisions needing its approval; no filler.
+- **Quarterly call** with the funder (and the proposed counterpart, not confirmed, once confirmed in writing) to review the traffic light, risks and the next tranche, with brief minutes.
+- **Semi-annual independent verification and closing audit/evaluation** (proposed, not confirmed): the verifier/auditor is named in writing before the first disbursement, has access to the full ledger and its report is published in aggregated form.
+- **Visits and virtual tour:** proposed mid-term and closing visits (not confirmed), plus a monthly recorded/archived virtual tour so the funder sees progress without waiting for the report.
+- **Full ledger versus public aggregates:** the funder sees the complete expense ledger by sub-line —with applicable privacy/security redactions— and can request the invoice, contract or photo behind any code; the public sees the same totals aggregated by sub-line, with no personal data or sensitive locations.
+- **Deviation alerts with clear thresholds:** deviation greater than 10% in a sub-line versus budget, delay greater than 30 days on a milestone, KPI below 80% of the period target, or any safeguards/privacy incident, notified to the funder within 72 hours at most. Each alert carries cause, cost/time impact and a corrective proposal.
+- **If a milestone is not met:** automatic pause of the next disbursement (no verified milestone, no next tranche), corrective plan presented within 15 days, fund reallocation only with the funder's written approval and, if not corrected within the agreed period, orderly closure with return of the unspent balance and handover of the archive and asset inventory.
+
 ## 12. Sustainability and income
 
 - Per-system fee to a maintenance fund with public rules, exemptions for vulnerable households and simple community-visible auditing.

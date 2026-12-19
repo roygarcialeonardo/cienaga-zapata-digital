@@ -135,6 +135,80 @@ Direct beneficiaries: participating communities receiving actionable warnings �
 
 Budgeting method (assumptions flagged). The low/high range **is not the same project at two prices: it is different scope** — fewer sites, fewer units of equipment, less coverage — with fixed costs spread over fewer units, so the low scenario is usually more expensive per unit of impact, and that is stated openly. Staff at intermediate project scales (*estimate*, to be validated with the agency and counterpart): coordinator USD 1,200–2,000/month, specialist USD 900–1,500, field technician USD 400–800, community stipend USD 100–300, international consultant USD 500–900/day only where local capacity does not exist. Equipment with a **delivered-on-site factor of +35–70%** over list price (*estimate*): freight, insurance, customs, internal transport to dispersed communities, installation in a saline environment, calibration and 10–15% spares. Administration 5–7% and contingency 4–6%. Agency fees are **not included** (GEF 9.5%; GEF Small Grants 4%; Adaptation Fund 8.5% + 9.5%) and are added on top according to the route. Plausible Cuban co-financing is in kind and in CUP (time of already-employed staff, premises, boats, existing data); it must be valued at each institution's real salary scale, declare the exchange rate used — at the official rate it is worth roughly 4.4 times more in USD than at the reported informal rate — and be headlined on the conservative basis. **None of that co-financing is on record as committed**: these are ranges to negotiate, not signed letters.
 
+### 11.1 Every cent: budget by sub-line (low and high scenarios)
+
+In the Ciénaga, water and fire decide the season: salinised wells, a flood that cuts roads, or a fire in grassland and peatland advancing for hours before anyone sees it affect communities, the Ramsar wetland and the municipality's livelihoods. This project does not buy 'an alerts app': it installs the complete, verifiable chain —calibrated sensors, thresholds signed with the proposed competent authorities, and SMS, radio and geoportal dissemination inside the official system. The table below details what every cent of that chain buys and what evidence will prove it works, station by station and warning by warning.
+
+| Budget line | Sub-line | Low (USD) | High (USD) | Evidence of expenditure |
+|---|---|---:|---:|---|
+| Staff | Coordination of the warning protocol with the proposed competent authorities (who issues which warning, through which channel) | 24,733.80 | 45,662.40 | Signed protocol and coordination minutes |
+| Staff | Sensor and hydrology technicians: station installation, quarterly calibration and maintenance | 31,176.60 | 57,556.80 | Signed calibration sheets by station and date |
+| Staff | Development and operation of the thresholds and SMS/radio/geoportal dissemination platform | 20,356.70 | 37,581.60 | Delivered releases and signal-to-warning log |
+| Staff | Duty operators who verify signals and satellite hotspots before warnings are disseminated | 14,732.90 | 27,199.20 | Duty roster and per-event verification log |
+| Equipment / sensors | Water-level and salinity stations: probes, dataloggers, observation wells and salinity protection (5 in low; 15-station telemetric network in high) | 34,633.20 | 77,924.70 | Invoices, serial numbers, installation photos and first calibration per station |
+| Equipment / sensors | Rain/weather stations: rainfall, wind and threshold-support variables | 16,102.80 | 36,231.30 | Per-station inventory and received data series |
+| Equipment / sensors | Telemetry: modems and, where permitted, LoRa repeaters; solar power, batteries and sealed enclosures | 20,462.40 | 46,040.40 | Spectrum permits if applicable, serial numbers and availability log |
+| Equipment / sensors | Community sirens/panels in the high scenario and probe/calibration spares (10–15%) | 12,801.60 | 28,803.60 | Community installation records and spares inventory |
+| Software / hosting | Thresholds platform: agreed rules, hysteresis and an auditable log of every trigger | 12,666.50 | 22,799.70 | Versioned threshold configuration and trigger log |
+| Software / hosting | Satellite fire-hotspot integration with local verification before warning | 8,498.00 | 15,296.40 | Hotspot-to-verification-to-warning log per event |
+| Software / hosting | SMS, radio and geoportal dissemination linked to the Living Geoportal (01), without depending on the internet | 8,876.00 | 15,976.80 | Dissemination log with time and channel per warning |
+| Software / hosting | Hosting, station-availability monitoring and backups | 4,959.50 | 8,927.10 | Provider invoices and per-station availability series |
+| Fieldwork / logistics | Station installation by boat, minor works and protection in a saline environment | 18,722.90 | 40,120.50 | Installation record and georeferenced photo per station |
+| Fieldwork / logistics | Quarterly calibrations, biofouling cleaning and scheduled maintenance visits | 14,376.60 | 30,807.00 | Calibration and maintenance sheets per station |
+| Fieldwork / logistics | Corrective maintenance after storms, floods or telemetry failures | 8,952.30 | 19,183.50 | Failure report, restoration time and cost per event |
+| Fieldwork / logistics | Community and brigade drills, measuring signal-to-warning time | 6,948.20 | 14,889.00 | Drill records with measured times and attendees |
+| Training | Training local network technicians: installation, calibration and fault diagnosis | 8,030.40 | 13,384.00 | Practical assessment per technician and assigned station |
+| Training | Training brigades in the response protocol by warning type | 5,707.80 | 9,513.00 | Attendance lists and assessed response exercise |
+| Training | Community training in reading warnings, SMS/radio channels and action routes | 4,485.60 | 7,476.00 | Minutes per community and associated drill |
+| Training | Training dissemination operators and hotspot-verification duty staff | 2,776.20 | 4,627.00 | Registry of trained duty staff and exercise errors |
+| Community | Community representation in defining thresholds and warning channels | 5,106.50 | 10,213.00 | Threshold-agreement minutes per community |
+| Community | Accessible warning materials (posters, local radio, offline formats) in priority communities | 4,784.50 | 9,569.00 | Installed copies with photo and location |
+| Community | Stipends for local observers who confirm water level, perceived salinity and smoke/fire | 4,936.75 | 9,873.50 | Confirmation log and signed payments |
+| Community | Feedback and grievance channel, including false-alarm reporting | 2,672.25 | 5,344.50 | Grievance/false-alarm log and responses |
+| MRV / evaluation | Baseline of current detection and warning times before sensors are installed | 5,079.90 | 10,159.80 | Baseline report with declared method |
+| MRV / evaluation | Public registry of availability, calibrations, failures and false alarms per station | 5,745.60 | 11,491.20 | Published registry and monthly per-station series |
+| MRV / evaluation | Event report: warnings issued, response times and avoided losses estimated with a declared method | 4,678.80 | 9,357.60 | Per-event report and seasonal consolidation |
+| MRV / evaluation | Independent evaluation before scaling coverage (proposed, not confirmed) | 5,495.70 | 10,991.40 | Report by the proposed independent evaluator |
+| Administration | Grant management and accounting: complete expense ledger by sub-line with unique codes | 7,206.50 | 14,413.00 | Expense ledger reconciled with bank and invoices |
+| Administration | Contracting and sensor procurement with competitive quotes under the agreed threshold | 4,425.75 | 8,851.50 | Procurement files with compared quotes |
+| Administration | Project office, communications, permits and bank charges | 3,213.00 | 6,426.00 | Invoices, permits and bank statements |
+| Administration | Funder reports and updated due-diligence data room | 2,654.75 | 5,309.50 | Delivered reports and data-room access log |
+| Contingency | Reserve to replace a probe or station damaged by storm, flood or salinity | 6,749.40 | 13,498.80 | Damage record, retired and replacement serial numbers; prior written approval |
+| Contingency | Reserve for freight and import of critical telemetry spares | 4,085.20 | 8,170.40 | Compared quotes and prior written approval |
+| Contingency | Reserve for extraordinary corrective visits if a critical station goes out of service | 3,165.40 | 6,330.80 | Failure report and prior written approval |
+| **Total** |  | **350,000.00** | **700,000.00** |  |
+
+- The figures in this table are a concept-note *assumption*, shown to the cent so the sums can be checked, not quotations: before each tranche is disbursed, the final quotation for the sub-lines that tranche finances is presented, and any difference is explained in writing.
+- The fiduciary agency's fee, if the route requires one, sits outside this budget and is declared separately; it is not deducted from any sub-line without the funder's written approval.
+- Contingency is used only with the funder's prior written approval, sub-line by sub-line, with the evidence stated in the table. Any unspent balance is returned to the funder or reallocated only with their written approval; it is never absorbed silently.
+- Every expense is recorded in a single ledger with a unique code, date, supplier, invoice or receipt, contract or order, proof of payment, exchange rate applied if the expense is in CUP or another currency, serial number and location of purchased assets, and the name of who approved it. Without that complete record, the expense is not recognised as executed.
+- Procurement uses competitive quotes under a threshold agreed in writing with the funder before the first disbursement (number of quotes by amount, justified exceptions and publication of awards on the dashboard).
+- The counterpart, independent verifier and auditor cited in this document are always 'proposed, not confirmed' until a signed agreement exists; no partner or commitment is taken for granted in this table.
+
+### 11.2 Milestone-based disbursements and close funder follow-up
+
+The money is not handed over in advance or against promises: it is disbursed in five tranches, each released only when the previous milestone is verified with the stated evidence. No verified milestone, no next tranche.
+
+| Tranche | Verifiable milestone | Evidence that proves it | % | Low (USD) | High (USD) |
+|---|---|---|---:|---:|---:|
+| Tranche 1 — Phase 0 (Months 1–3) | Protocol before sensors: points, thresholds and responsibilities agreed with the proposed authorities; sensor/well and spectrum authorisations processed; detection-time baseline measured. | Signed protocol, authorisations on record and baseline report | 15 % | 52,500.00 | 105,000.00 |
+| Tranche 2 — Phase 1 (Months 3–8) | Pilot installed and calibrated (5 water-level/salinity + 5 rain/weather stations in low); thresholds platform and SMS/radio dissemination operating; first community drill held. | Per-station installation/calibration records, signal-to-warning log and drill record | 35 % | 122,500.00 | 245,000.00 |
+| Tranche 3 — Phase 2 (Months 8–14) | Continuous operation with quarterly calibrations and biofouling cleaning; thresholds adjusted with real data; hits and false alarms published. | Availability series, calibration sheets and public false-alarm registry | 30 % | 105,000.00 | 210,000.00 |
+| Tranche 4 — Phase 3 (Months 14–18) | Independent evaluation delivered (proposed, not confirmed); scale to 15 stations only with signed recurrent funding and a working protocol, or consolidation of the maintainable pilot. | Evaluation report, signed recurrent funding or pilot-consolidation record | 10 % | 35,000.00 | 70,000.00 |
+| Tranche 5 — Closure | Final event report, handover of stations and spares with inventory, and reconciled expense audit. | Event/audit report, handover record and final expense ledger | 10 % | 35,000.00 | 70,000.00 |
+| **Total** |  |  | **100 %** | **350,000.00** | **700,000.00** |
+
+**Close follow-up plan.**
+
+- **Monthly public dashboard:** budget versus executed by sub-line (aggregates), traffic-light status of the five tranche milestones, project KPIs (stations operating at ≥90% availability; signal-to-warning dissemination time; fire detection time versus baseline; false alarms / total warnings; and community drills held) and progress documents/photographs, with privacy and sensitive data protected: well, infrastructure and sensitive-location data are published only in aggregate; operational detail remains restricted to authorised authorities and roles.
+- **Brief monthly report to the funder** (maximum two pages plus the month's expense ledger): what was spent by sub-line, which milestone advanced, what deviated and what decision is needed. **Quarterly review call** with minutes and agreements.
+- **Semi-annual independent verification and closing audit/evaluation** (proposed, not confirmed): the proposed, not confirmed, verifier/auditor checks milestones, KPIs and a sample of expenses against invoices, assets and field results, and their report goes to the funder and is published in aggregate form.
+- **Proposed mid-term and closing visits** for the funder or their proposed verifier, plus a **monthly virtual tour** (live or date-stamped recorded video) of the financed sites and equipment, to see progress without relying only on reports.
+- **Full ledger visible:** the funder sees the complete expense ledger with its evidence, with only the necessary privacy and security redactions (personal data, sensitive coordinates); the public sees the same amounts aggregated by sub-line on the monthly dashboard. There is not one accounting for the funder and another for the public: there is a single ledger, at two levels of detail.
+
+- **Deviation alerts, with clear thresholds and notice without waiting for the monthly report:** deviation above 10% in a sub-line against the period budget; delay above 30 days on a milestone; KPI below 80% of the period target; and any safeguards or privacy incident, notified to the funder within a maximum of 72 hours of detection.
+- **If a milestone is not met:** the next disbursement pauses automatically —no verified milestone, no next tranche—; within 15 days a correction plan is presented with cause, cost and new date; any reallocation between sub-lines or tranches requires the funder's prior written approval; and if the plan does not correct the failure, an orderly closure follows: assets and data already created are protected, spending is audited and the unspent balance is returned.
+
 ## 12. Sustainability and income
 
 This is public risk-management infrastructure: the institutional budget pays for it, not annual donations. The *estimated* recurrent cost of USD 55,000–110,000/year covers a network technician, calibration, batteries, SIM/data, 10% annual sensor replacement and the SMS gateway. Economic return is expressed as avoided losses measured in the event report — hectares not burned, response hours gained — with a declared method, not as cash income. Proposed non-negotiable rule: without a recurrent line signed by the anchor institution, the network does not exceed 5 stations, and the grant then funds the complete, evaluated pilot instead of wider coverage doomed to switch off.

@@ -135,6 +135,79 @@ Beneficiarios directos: 25–40 centinelas con estipendio, formación y equipami
 
 Método presupuestario (supuestos marcados). El rango bajo/alto **no es el mismo proyecto con dos precios: es alcance distinto** —menos sitios, menos equipos, menos cobertura— con costes fijos repartidos entre menos unidades, por lo que el escenario bajo suele ser más caro por unidad de impacto y así se declara. Personal a escala intermedia de proyecto (*estimación* a validar con la agencia y la contraparte): coordinador USD 1.200–2.000/mes, especialista USD 900–1.500, técnico de campo USD 400–800, estipendio comunitario USD 100–300, consultor internacional USD 500–900/día solo donde no haya capacidad local. Equipos con **factor de puesta en sitio de +35–70 %** sobre precio de lista (*estimación*): flete, seguro, despacho, transporte interno a comunidades dispersas, instalación en ambiente salino, calibración y 10–15 % de repuestos. Administración 5–7 % y contingencia 4–6 %. **No están incluidas** las comisiones de agencia (GEF 9,5 %; GEF Small Grants 4 %; Adaptation Fund 8,5 % + 9,5 %), que se añaden encima según la ruta. El cofinanciamiento cubano plausible es en especie y en CUP (tiempo de personal ya empleado, locales, embarcaciones, datos existentes); debe valorarse con la escala salarial real de cada institución, declarar el tipo de cambio usado —al oficial vale unas 4,4 veces más en USD que al informal reportado— y titularse con el criterio conservador. **Nada de ese cofinanciamiento consta comprometido**: son rangos para negociar, no cartas firmadas.
 
+### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+
+La Ciénaga alberga una biodiversidad de importancia mundial —aves endémicas y en torno al 86 % de la población silvestre mundial del cocodrilo cubano, según la candidatura UNESCO de 2024 citada en este documento—, pero sin registros comparables año a año nadie puede demostrar si esas poblaciones mejoran o empeoran. Centinelas financia exactamente esa prueba: una red comunitaria formada y equipada, con verificación experta de cada registro y sitios sensibles protegidos. Cada importe de la tabla siguiente compra una pieza concreta de esa cadena de evidencia, y cada gasto dejará la prueba indicada para que el financista lo siga de cerca.
+
+| Partida | Subpartida | Bajo (USD) | Alto (USD) | Evidencia del gasto |
+|---|---|---:|---:|---|
+| Personal | Coordinación de la red de centinelas y del protocolo de monitoreo de especies guía | 7.764,12 | 15.926,40 | Contrato, nóminas y protocolo firmado |
+| Personal | Verificadores expertos de aves y cocodrilo cubano: revisión de cada registro foto/audio | 7.317,18 | 15.009,60 | Registro de verificación con aceptados, corregidos y rechazados |
+| Personal | Técnico de datos: base de registros verificados, coordenadas difusas y enlace con el Geoportal Vivo (01) | 4.530,24 | 9.292,80 | Base exportable y registro de publicaciones agregadas |
+| Personal | Coordinadores locales en Laguna del Tesoro y Las Salinas que sostienen rutas y asistencia | 3.788,46 | 7.771,20 | Informes mensuales por sitio y registro de asistencia |
+| Equipos / sensores | Teléfonos/tabletas offline con cámara y GPS para los 25 centinelas (bajo) o 40 (alto), con fundas y baterías | 5.542,02 | 13.684,00 | Facturas, nº de serie y acta de entrega por centinela |
+| Equipos / sensores | Prismáticos, guías de campo, linternas y material de observación para rutas de aves y cocodrilo | 3.429,54 | 8.468,00 | Inventario de activos con responsable por ruta |
+| Equipos / sensores | Cámaras trampa con tarjetas, cerraduras y baterías (red ampliada en escenario alto: 20 unidades) | 3.946,32 | 9.744,00 | Fotos de instalación con coordenadas restringidas y nº de serie |
+| Equipos / sensores | Grabadoras acústicas tipo AudioMoth y grabadoras de referencia con micrófonos (30 + 4 en escenario alto; despliegue menor en el bajo) | 3.282,12 | 8.104,00 | Inventario, registro de despliegue y archivos de audio verificados |
+| Software / hosting | Aplicación offline de registro foto/audio con coordenadas difusas para sitios sensibles | 3.797,10 | 7.594,20 | Versiones entregadas y pruebas de uso sin conexión |
+| Software / hosting | Flujo de verificación experta: cola de revisión, correcciones y trazabilidad de cada registro | 2.460,60 | 4.921,20 | Registro de verificación exportable por especie y mes |
+| Software / hosting | Hosting, copias de seguridad y publicación de agregados seguros en el geoportal | 1.555,20 | 3.110,40 | Facturas del proveedor y URL de agregados publicados |
+| Software / hosting | Apoyo de identificación asistida de foto/audio, siempre con validación humana experta | 1.187,10 | 2.374,20 | Informe de aciertos/errores frente a la verificación experta |
+| Campo / logística | Rutas sistemáticas de registro en Laguna del Tesoro, Las Salinas y sitios acordados | 4.818,24 | 11.472,00 | Rutas GPS restringidas e informe mensual por sitio |
+| Campo / logística | Embarcación y combustible para monitoreo de cocodrilo y aves acuáticas | 3.298,68 | 7.854,00 | Recibos de combustible y bitácora de embarcación |
+| Campo / logística | Dietas de centinelas y verificadores en jornadas de campo y temporada completa | 2.566,62 | 6.111,00 | Liquidaciones con asistentes, fechas y rutas |
+| Campo / logística | Despliegue y reposición de cámaras trampa y grabadoras: tarjetas, baterías y visitas de revisión | 1.916,46 | 4.563,00 | Registro de despliegue/revisión por equipo |
+| Formación | Formación en identificación de las 10 especies guía (bajo) o 15 (alto), en campo y con audio | 3.615,30 | 7.230,60 | Evaluación práctica de identificación por centinela |
+| Formación | Protocolo de registro foto/audio, seguridad de campo y protección de sitios sensibles | 2.186,10 | 4.372,20 | Protocolo firmado por cada centinela formado |
+| Formación | Formación de escolares y guías en ciencia ciudadana y uso de la aplicación offline | 1.832,40 | 3.664,80 | Listas de asistencia y registros piloto verificados |
+| Formación | Reciclaje de verificadores y calibración de criterios de aceptación/corrección | 1.366,20 | 2.732,40 | Acta de calibración y tasa de acuerdo entre verificadores |
+| Comunidad | Estipendios puntuales de los centinelas activos, ligados a rutas completadas y verificadas | 3.328,56 | 7.396,80 | Registro de rutas verificadas y pagos firmados |
+| Comunidad | Reconocimiento y materiales de la red escolar y de guías participantes | 1.380,96 | 3.068,80 | Actas de entrega y registro de participantes |
+| Comunidad | Reuniones con comunidades para acordar sitios, especies y reglas de datos sensibles | 1.469,52 | 3.265,60 | Actas firmadas por comunidad |
+| Comunidad | Mecanismo de quejas accesible en papel y digital, sin represalias | 1.020,96 | 2.268,80 | Registro de quejas y respuestas (sin datos personales públicos) |
+| MRV / evaluación | Control de calidad: tasa de registros rechazados/corregidos y auditoría de una muestra | 1.125,72 | 3.127,00 | Informe de calidad por trimestre |
+| MRV / evaluación | Análisis de la serie con detectabilidad, sesgos y límites declarados | 1.194,84 | 3.319,00 | Informe de línea base y primer año de serie |
+| MRV / evaluación | Evaluación independiente de calidad de datos y recomendación de escala, ajuste o cierre (propuesta, no confirmada) | 1.279,44 | 3.554,00 | Informe del evaluador independiente propuesto |
+| Administración | Gestión del grant y contabilidad: libro completo de gastos por subpartida con código único | 1.988,10 | 4.418,00 | Libro de gastos conciliado con banco y facturas |
+| Administración | Contratación y compras de equipos con cotizaciones competitivas según el umbral acordado | 1.093,95 | 2.431,00 | Expedientes de compra con cotizaciones comparadas |
+| Administración | Oficina, comunicaciones y costes bancarios del proyecto | 775,80 | 1.724,00 | Facturas y extractos bancarios |
+| Administración | Informes al financista y data room de diligencia actualizado | 642,15 | 1.427,00 | Informes entregados y registro de acceso al data room |
+| Contingencia | Reserva de reposición de cámaras trampa/grabadoras dañadas, robadas o afectadas por salinidad | 2.124,45 | 4.721,00 | Acta de daño/pérdida, nº de serie retirado y del sustituto; aprobación escrita previa |
+| Contingencia | Reserva para extender una temporada de registro si el clima interrumpe la serie mensual | 1.403,10 | 3.118,00 | Informe que justifica la extensión y aprobación escrita previa |
+| Contingencia | Reserva para variación de precios de transporte y combustible de rutas | 972,45 | 2.161,00 | Cotizaciones comparadas y aprobación escrita previa |
+| **Total** |  | **90.000,00** | **200.000,00** |  |
+
+- Las cifras de esta tabla son *supuesto* de nota conceptual, al centavo para que la suma sea comprobable, no cotizaciones: antes de desembolsar cada tramo se presenta la cotización final de las subpartidas que ese tramo financia, y cualquier diferencia se explica por escrito.
+- La comisión de la agencia fiduciaria, si la ruta la exige, va fuera de este presupuesto y se declara aparte; no se descuenta de ninguna subpartida sin aprobación escrita del financista.
+- La contingencia solo se usa con aprobación escrita previa del financista, subpartida a subpartida, con la evidencia indicada en la tabla. El saldo no gastado se devuelve al financista o se reasigna solo con su aprobación escrita; nunca se absorbe en silencio.
+- Cada gasto se registra en un libro único con código único, fecha, proveedor, factura o recibo, contrato u orden, prueba de pago, tipo de cambio aplicado si el gasto es en CUP u otra moneda, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Sin ese registro completo, el gasto no se reconoce como ejecutado.
+- Las compras se hacen con cotizaciones competitivas según un umbral que se acuerda por escrito con el financista antes del primer desembolso (número de cotizaciones por importe, excepciones justificadas y publicación de adjudicaciones en el tablero).
+- La contraparte, el verificador independiente y el auditor citados en este documento son siempre «propuesto, no confirmado» hasta que exista acuerdo firmado; ningún socio ni compromiso se da por hecho en esta tabla.
+
+### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+
+El dinero no se entrega por adelantado ni contra promesas: se desembolsa en cinco tramos, cada uno liberado solo cuando el hito anterior está verificado con la evidencia indicada. Sin hito verificado no hay siguiente tramo.
+
+| Tramo | Hito verificable | Evidencia que lo prueba | % | Bajo (USD) | Alto (USD) |
+|---|---|---|---:|---:|---:|
+| Tramo 1 — Fase 0 (Mes 1) | Especies guía, sitios y protocolo acordados con la contraparte técnica propuesta; licencia de acceso para monitoreo tramitada; protocolo de datos sensibles y seguridad de campo firmado. | Protocolo firmado, licencia/solicitud registrada y acuerdos de sitios en el data room | 10 % | 9.000,00 | 20.000,00 |
+| Tramo 2 — Fase 1 (Meses 2–4) | Centinelas reclutados y formados con las comunidades; aplicación offline desplegada; primeros registros verificados con ajuste del protocolo según errores reales. | Registro de centinelas formados, primeros registros verificados y acta de ajuste del protocolo | 25 % | 22.500,00 | 50.000,00 |
+| Tramo 3 — Fase 2 (Meses 4–10) | Serie sistemática por temporada en marcha; en escenario alto, cámaras trampa y acústica desplegadas; agregados seguros publicados trimestralmente; estipendios puntuales. | Serie mensual por especie, agregados publicados y registro de estipendios | 40 % | 36.000,00 | 80.000,00 |
+| Tramo 4 — Fase 3 (Meses 10–12) | Análisis de la serie con límites declarados e informe público de estado de especies guía entregados. | Informe público con métodos, detectabilidad y sesgos declarados | 15 % | 13.500,00 | 30.000,00 |
+| Tramo 5 — Cierre | Evaluación independiente de calidad de datos (propuesta, no confirmada), acuerdo de continuidad y recurrente para el año 2, y auditoría de gastos conciliada. | Informe de evaluación/auditoría y libro de gastos final conciliado | 10 % | 9.000,00 | 20.000,00 |
+| **Total** |  |  | **100 %** | **90.000,00** | **200.000,00** |
+
+**Plan de seguimiento cercano.**
+
+- **Tablero público mensual:** presupuesto frente a ejecutado por subpartida (agregados), semáforo de hitos de los cinco tramos, KPIs del proyecto (registros verificados por experto; centinelas activos al mes 12; especies guía con serie mensual completa; tasa de registros rechazados/corregidos en verificación; e incidentes de exposición de sitios sensibles (meta: cero)) y documentos/fotografías de avance, con la privacidad y los datos sensibles protegidos: las coordenadas de nidos, refugios y sitios sensibles se difuminan antes de cualquier publicación y nunca aparecen en el tablero público.
+- **Informe mensual breve al financista** (máximo dos páginas más el libro de gastos del mes): qué se gastó por subpartida, qué hito avanzó, qué se desvió y qué decisión se necesita. **Llamada trimestral** de revisión con acta y acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas): el verificador/auditor propuesto, no confirmado, contrasta hitos, KPIs y una muestra de gastos contra facturas, activos y resultados en campo, y su informe se entrega al financista y se publica en versión agregada.
+- **Visita de medio término y visita de cierre propuestas** para el financista o su verificador propuesto, más un **recorrido virtual mensual** (vídeo en directo o grabado con fecha) por los sitios y equipos financiados, para ver el avance sin depender solo de informes.
+- **Libro completo visible:** el financista ve el libro completo de gastos con sus evidencias, con las únicas redacciones de privacidad y seguridad necesarias (datos personales, coordenadas sensibles); el público ve los mismos importes agregados por subpartida en el tablero mensual. No hay una contabilidad para el financista y otra para el público: hay un solo libro, con dos niveles de detalle.
+
+- **Alertas de desviación, con umbrales claros y aviso sin esperar al informe mensual:** desviación superior al 10 % en una subpartida frente a lo presupuestado para el periodo; retraso superior a 30 días en un hito; KPI por debajo del 80 % de la meta del periodo; y cualquier incidente de salvaguardas o privacidad, avisado al financista en un máximo de 72 horas desde su detección.
+- **Si un hito no se cumple:** el siguiente desembolso se pausa automáticamente —sin hito verificado no hay siguiente tramo—; en 15 días se presenta un plan de corrección con causa, coste y nueva fecha; cualquier reasignación entre subpartidas o tramos exige aprobación escrita previa del financista; y si el plan no corrige el incumplimiento, se procede a un cierre ordenado: se protegen los activos y datos ya creados, se audita lo gastado y se devuelve el saldo no gastado.
+
 ## 12. Sostenibilidad e ingresos
 
 El recurrente *estimado* de USD 18.000–38.000/año cubre verificación experta, baterías y tarjetas, reposición de un 15 % anual de cámaras y estipendios. La fuente propuesta es mixta y honesta: un fondo de conservación alimentado por operadores de birdwatching que usan los datos para sus rutas —siguiendo la lección de Sian Ka'an, donde un porcentaje de los ingresos se destina a conservación— más la institución ancla; las microdonaciones se tratan como complemento, nunca como base, porque una serie de monitoreo que depende de donaciones volátiles deja de ser serie. Si el recurrente no se firma, la red se reduce a los sitios que la contraparte pueda verificar con su personal, y se declara la reducción en vez de fingir cobertura.

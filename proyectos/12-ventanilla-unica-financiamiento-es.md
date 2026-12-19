@@ -126,6 +126,75 @@ Método (supuestos marcados): bajo/alto no es el mismo proyecto con otro precio,
 
 **Coste y recurrente.** Personal domina: especialista en financiamiento climático, economista/presupuestista, traductor-editor ES/EN y desarrollador del tablero. MRV/evaluación: revisión externa de fichas antes de presentar, barata comparada con una nota rechazada. Coste por unidad: USD 7.500–15.000 por ficha maestra lista para diligencia (12 en alto) y USD 22.500–45.000 por nota presentada (4 en alto). Recurrente año 2+: USD 20.000–45.000/año (0,5 ETP + tablero); paga readiness/enabling fase 2 o porcentaje pequeño y transparente sobre fondos captados si el instrumento lo permite; si no capta, se apaga.
 
+### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+
+La Ciénaga de Zapata no carece de proyectos dignos de financiamiento; carece de carpetas que un financista pueda diligenciar sin rehacerlas cada vez, con cada cifra con fuente, cada socio con carta y cada bloqueante declarado en portada. Esta ventanilla no es un fondo ni recibe dinero de proyectos: es la máquina pequeña que convierte la cartera en notas presentables en español e inglés y protege su credibilidad. Se mide por notas presentadas y fondos captados, no por documentos producidos, y si no capta, se cierra. La tabla siguiente muestra qué compra cada centavo de esa máquina.
+
+| Partida | Subpartida | Bajo (USD) | Alto (USD) | Evidencia del gasto |
+|---|---|---:|---:|---|
+| Personal | Especialista en financiamiento climático: formato por financiador y secuencia de presentación | 15.637,86 | 24.278,40 | Contrato, nómina y registro de notas presentadas |
+| Personal | Economista/presupuestista: presupuestos por partidas que suman y método de cofinanciamiento | 10.145,52 | 20.296,80 | Hojas de presupuesto versionadas y cotejadas |
+| Personal | Traductor-editor ES/EN: fichas y notas equivalentes en ambos idiomas | 7.004,34 | 16.171,20 | Fichas ES/EN versionadas con control de cambios |
+| Personal | Desarrollador del tablero público y del data room con control de versiones | 5.012,28 | 11.253,60 | Tablero/data room en línea y registro de versiones |
+| Equipos / sensores | Portátiles de trabajo para fichas, presupuestos y data room (con respaldo) | 2.307,42 | 6.093,36 | Factura y nº de serie por equipo |
+| Equipos / sensores | Respaldo eléctrico y almacenamiento externo cifrado del archivo de evidencias | 1.845,72 | 3.965,22 | Factura y registro de copias verificadas |
+| Equipos / sensores | Conectividad para tablero, data room y respuestas a diligencia | 1.246,86 | 2.541,42 | Contrato/facturas de conectividad |
+| Software / hosting | Tablero público ES/EN: estado, monto pedido, contraparte propuesta y ejecución cuando exista | 4.248,72 | 10.425,24 | Tablero en línea archivado mensualmente |
+| Software / hosting | Data room con control de versiones, permisos por financiador y registro de accesos | 3.551,94 | 6.763,68 | Registro de accesos y versiones por documento |
+| Software / hosting | Generador de notas por formato de financiador desde la ficha maestra única | 2.829,96 | 4.669,56 | Notas generadas cotejadas contra la ficha |
+| Software / hosting | Hosting, dominio/certificados, copias de seguridad y soporte del periodo | 1.969,38 | 3.341,52 | Facturas de hosting y registro de copias |
+| Campo / logística | Verificación en territorio de evidencias, línea base y bloqueantes por proyecto insignia | 2.611,44 | 6.603,66 | Informes de verificación con fecha y fuente |
+| Campo / logística | Reuniones con contraparte propuesta (no confirmada) y comunidades de los insignia | 1.699,38 | 3.573,36 | Actas y listas de asistencia |
+| Campo / logística | Gestión documental de cartas, permisos y acuses de presentación | 1.089,18 | 2.422,98 | Registro de cartas/permisos/acuses |
+| Formación | Formación de 2 personas locales en mantenimiento de fichas y data room | 3.076,56 | 6.963,84 | Programa, asistencia y evaluación práctica |
+| Formación | Formación en reglas editoriales: fuente por cifra, supuesto marcado, socio solo con carta | 2.460,96 | 4.531,68 | Reglas publicadas y ejercicios cotejados |
+| Formación | Guías y plantillas ES/EN de ficha maestra, nota y respuesta a diligencia | 1.662,48 | 2.904,48 | Guías/plantillas versionadas entregadas |
+| Comunidad | Consulta a comunidades de los proyectos insignia sobre problema y bloqueantes | 2.830,14 | 4.614,84 | Actas de consulta por proyecto |
+| Comunidad | Devolución pública de fichas y tablero en formato accesible también fuera de línea | 1.531,44 | 3.691,44 | Material de devolución y registro de entrega |
+| Comunidad | Mecanismo de corrección pública de errores de cifra o socio detectados | 1.038,42 | 2.493,72 | Registro de correcciones publicado |
+| MRV / evaluación | Revisión externa de fichas antes de presentar (propuesta, no confirmada) | 3.481,92 | 7.547,04 | Informe de revisión y correcciones aplicadas |
+| MRV / evaluación | Auditoría editorial: presupuesto que suma y fuente/fecha por cifra en el 100 % de fichas | 2.265,84 | 4.083,84 | Informe de auditoría editorial por ficha |
+| MRV / evaluación | Evaluación externa de notas, tiempo de diligencia, errores y coste por nota | 1.452,24 | 2.769,12 | Informe de evaluación publicado |
+| Administración (PMC ejecutor) | Contabilidad del grant, libro de gastos por subpartida y conciliación | 2.307,42 | 5.222,88 | Libro de gastos y conciliaciones mensuales |
+| Administración (PMC ejecutor) | Contratos y compras: cotizaciones, adjudicaciones y registro de activos | 1.845,72 | 3.398,76 | Expediente de compra e inventario |
+| Administración (PMC ejecutor) | Informes al financista y publicación del tablero de gasto de la ventanilla | 1.246,86 | 2.178,36 | Informes fechados y tablero archivado |
+| Contingencia | Reserva para nota adicional o reformulación exigida por un financiador (aprobación escrita) | 1.886,76 | 3.076,56 | Requerimiento del financiador y aprobación escrita |
+| Contingencia | Reserva para verificación de campo adicional de un bloqueante crítico | 1.020,96 | 2.460,96 | Informe de verificación y aprobación escrita |
+| Contingencia | Reserva para traducción/edición urgente ES/EN en ventana de presentación | 692,28 | 1.662,48 | Nota presentada y aprobación escrita |
+| **Total grant** | **Suma de todas las subpartidas** | **90.000,00** | **180.000,00** | **Cuadra con el total de la sección 11** |
+
+- **Supuesto marcado:** todas las cifras de esta tabla son *supuesto* de nota conceptual, no cotización cerrada; antes de desembolsar cada tramo se presenta la cotización final de las subpartidas que ese tramo financia y cualquier diferencia se concilia por escrito con el financista.
+- **Comisión de agencia fuera:** la comisión de la agencia acreditada/fiduciaria no está incluida en estos totales (ver método de la sección 11); si el financista la carga al mismo sobre, se suma encima y se muestra como línea separada, nunca escondida dentro de una subpartida.
+- **Contingencia controlada:** la contingencia solo se usa con aprobación escrita previa del financista, para la subpartida y el importe aprobados; lo no usado no se gasta por inercia.
+- **Saldo no gastado:** todo saldo no gastado se devuelve al financista o se reasigna solo con su aprobación escrita; ninguna reasignación entre partidas se hace por decisión unilateral del ejecutor.
+- **Registro de cada gasto:** cada gasto lleva código único y queda registrado con fecha, proveedor, factura/recibo, contrato u orden, prueba de pago, tipo de cambio si aplica (con la tasa declarada), nº de serie y ubicación de los activos comprados, y quién lo aprobó; ese registro es el libro que el financista puede revisar completo.
+- **Compras competitivas:** las compras se hacen con cotizaciones competitivas según el umbral que se acuerde por escrito con el financista antes del primer desembolso (propuesto: al menos tres ofertas cuando el mercado lo permita), con adjudicación registrada y conflictos de interés declarados.
+- **Contraparte y verificador propuestos, no confirmados:** ningún socio, contraparte o verificador citado en este documento está confirmado; cada nombre se confirma por escrito (carta/acuerdo) antes del tramo que lo necesita, y sin esa confirmación el tramo no se desembolsa.
+
+### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+
+El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales de este documento, y **sin hito verificado no hay siguiente tramo**. Cada tramo se libera solo cuando la evidencia de la tabla está entregada y cotejada; el porcentaje es el mismo en escenario bajo y alto, y los importes suman exactamente el total publicado.
+
+| Tramo | Hito verificable | Evidencia que lo prueba | % | Bajo (USD) | Alto (USD) |
+|---|---|---|---:|---:|---:|
+| Tramo 1 · Fase 0 — Reglas y verdad de partida (Mes 1) | Reglas editoriales publicadas (fuente/fecha por cifra, supuesto marcado, socio solo con carta, bloqueante en portada), inventario de evidencias y huecos, y selección de 3 insignia con la contraparte propuesta (no confirmada). | Reglas publicadas, inventario de evidencias y acta de selección de insignia. | 20 % | 18.000,00 | 36.000,00 |
+| Tramo 2 · Fase 1 — Fichas insignia y tablero (Meses 1–3) | Fichas maestras 01/03/12 ES/EN con presupuesto que suma y escenarios, tablero público y data room v1, revisión externa previa y primeras 2 notas presentadas como meta con acuse registrado. | Fichas versionadas, tablero/data room en línea, informe de revisión externa y acuses de presentación. | 35 % | 31.500,00 | 63.000,00 |
+| Tramo 3 · Fase 2 — Cartera completa o consolidación (Meses 3–5) | En alto: fichas de los 12 proyectos, generador completo y 2 notas adicionales; en bajo: respuestas a diligencia de las 2 notas, cartas y permisos de los insignia; 2 personas locales formadas en fichas/data room. | Fichas ES/EN versionadas, registro Q&A de diligencia y registro de formación de las 2 personas. | 25 % | 22.500,00 | 45.000,00 |
+| Tramo 4 · Fase 3a — Evaluación (Mes 6) | Evaluación externa propuesta (no confirmada): notas presentadas, tiempo de diligencia, errores detectados y coste por nota, publicados sin maquillaje. | Informe de evaluación externa y tablero de KPIs archivado. | 12 % | 10.800,00 | 21.600,00 |
+| Tramo 5 · Cierre — Traspaso o cierre ordenado (Mes 6) | Decisión de continuidad solo con recurrente identificado; si no, cierre con archivo completo entregado a la contraparte propuesta y conocimiento documentado sin dependencia de una sola persona. | Acta de traspaso/cierre, inventario del archivo, auditoría de cierre propuesta y saldo conciliado. | 8 % | 7.200,00 | 14.400,00 |
+| **Total** | **Cinco tramos, cinco puertas de verificación** | **Evidencia cotejada antes de cada desembolso** | **100 %** | **90.000,00** | **180.000,00** |
+
+**Plan de seguimiento cercano** (contraparte y verificador siempre propuestos, no confirmados, hasta su confirmación escrita):
+
+- **Tablero público mensual:** presupuesto frente a ejecutado por subpartida (los mismos códigos de la tabla 11.1), semáforo de hitos por tramo, KPIs del proyecto (fichas maestras listas para diligencia ES/EN, notas presentadas con acuse registrado, fichas con presupuesto que suma y fuente por cifra, tiempo de respuesta a diligencia, apalancamiento a 24 meses y errores de cifra/socio tras presentar) y documentos/fotos de evidencia, con privacidad y datos sensibles protegidos: ningún documento interno, dato personal ni negociación en curso se publica; el tablero muestra estado, monto pedido y contraparte propuesta, sin logos ni socios inventados. El tablero se actualiza cada mes y queda archivado con fecha, para que cualquier cambio sea visible y no se reescriba la historia.
+- **Informe mensual breve al financista:** una o dos páginas con gasto del mes por subpartida, hito en curso, KPI del periodo, desviaciones y decisiones que necesitan su aprobación; sin relleno.
+- **Llamada trimestral** con el financista (y la contraparte propuesta, no confirmada, si ya está confirmada por escrito) para revisar semáforo, riesgos y el siguiente tramo, con acta breve.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas): el verificador/auditor se nombra por escrito antes del primer desembolso, tiene acceso al libro completo y su informe se publica en versión agregada.
+- **Visitas y recorrido virtual:** visita de medio término y visita de cierre propuestas (no confirmadas), más un recorrido virtual mensual grabado/archivado para que el financista vea el avance sin esperar al informe.
+- **Libro completo frente a agregados públicos:** el financista ve el libro completo de gastos por subpartida —con las redacciones de privacidad/seguridad que apliquen— y puede pedir la factura, el contrato o la foto detrás de cualquier código; el público ve los mismos totales agregados por subpartida, sin datos personales ni ubicaciones sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida frente a lo presupuestado, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, o cualquier incidente de salvaguardas/privacidad, que se avisa al financista en un máximo de 72 horas. Cada alerta lleva causa, impacto en coste/tiempo y propuesta de corrección.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso (sin hito verificado no hay siguiente tramo), plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige en el plazo acordado, cierre ordenado con devolución del saldo no gastado y entrega del archivo e inventario de activos.
+
 ## 12. Sostenibilidad e ingresos
 
 - Readiness/enabling de fase 2 o porcentaje transparente sobre fondos captados solo si el instrumento lo permite y se publica.

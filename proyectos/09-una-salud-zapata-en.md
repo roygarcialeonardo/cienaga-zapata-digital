@@ -127,6 +127,81 @@ Method (marked assumptions): low/high is not the same project at another price, 
 
 **Cost and recurrent.** Equipment: tablets, solar backup per post and connected devices only under protocol. Software: clinical privacy (roles, encryption, audit) is not a cuttable extra. Personnel: epidemiologist/public health, veterinarian, developer and trainer. Unit cost: USD 25,000–56,250 per post connected and operating for 18 months in the high scenario (8 posts); the 2-post pilot costs ~USD 100,000/post all-in due to platform fixed costs, stated plainly so as not to sell false efficiency. Recurrent year 2+: USD 30,000–60,000/year (support, connectivity, replacement, supervision); paid by the public-health budget/anchor institution. Without specialists with allocated time, asynchronous telemedicine does not work.
 
+### 11.1 Every cent: budget by sub-line (low and high scenarios)
+
+In the Ciénaga de Zapata, the largest wetland in the insular Caribbean, people, animals and water share the same dispersed territory: a human, animal or environmental signal that today reaches a health post late can become an outbreak or an avoidable transfer. This project does not buy an app and does not replace the National Health System; it buys earlier detection, protocol-based asynchronous consultations and posts that keep operating through blackouts, with clinical privacy as a non-negotiable condition. The table below lets any funder verify, sub-line by sub-line, exactly what each cent buys before committing it.
+
+| Line item | Sub-line | Low (USD) | High (USD) | Evidence of spend |
+|---|---|---:|---:|---|
+| Personnel | Project coordination and liaison with the proposed health authority (not confirmed) | 24,822.00 | 42,487.20 | Contract, payroll and committee minutes |
+| Personnel | Public-health/epidemiology specialist: protocol, signal supervision and response | 16,104.00 | 35,519.40 | Contract, aggregated supervision reports |
+| Personnel | Veterinary/animal-health and environmental determinants (part-time, aggregated signals only) | 11,118.00 | 28,299.60 | Contract and aggregated signal log |
+| Personnel | Field technician: installation, post support and technical backup-power log | 7,956.00 | 19,693.80 | Contract, visit orders and technical log |
+| Equipment / sensors | Rugged tablets with case and charger for the offline record at each post (2 low, up to 8 high) | 11,705.60 | 36,595.80 | Invoice, serial number and delivery record per post |
+| Equipment / sensors | Solar backup per post: panel, battery, inverter/controller and salt-air protection | 9,411.20 | 19,950.30 | Invoice, installation photo and autonomy test |
+| Equipment / sensors | Connectivity per post: router/antenna, SIM/data and protected cabling | 6,454.40 | 14,515.20 | Invoice, data contract and link test |
+| Equipment / sensors | Connected devices only as authorised by the health protocol, calibration and 10–15% spares | 4,428.80 | 9,938.70 | Authorising protocol, invoice and calibration log |
+| Software / hosting | Offline community record and aggregated human–animal–environment dashboard | 9,441.60 | 24,201.45 | Contract, repository/version and acceptance record |
+| Software / hosting | Asynchronous post-to-specialist channel with queue, response times and logging | 7,893.20 | 15,701.40 | Use tests and aggregated response-time log |
+| Software / hosting | Clinical security: role-based access, encryption, access audit and security testing | 6,288.80 | 10,840.05 | Test report and audited access log |
+| Software / hosting | Hosting, backups, domain/certificates and period technical support | 4,376.40 | 7,757.10 | Hosting invoices and restored-backup log |
+| Fieldwork / logistics | Field baseline: transfers, times, population per post, real electricity and connectivity | 10,843.20 | 21,399.30 | Baseline report with method and date |
+| Fieldwork / logistics | Epidemiological and technical supervision visits to dispersed posts | 5,911.20 | 17,204.85 | Visit orders, fuel/transport and record per post |
+| Fieldwork / logistics | Transport and installation of solar/connectivity backup at each post | 4,300.80 | 11,799.45 | Delivery note, photo and commissioning record |
+| Fieldwork / logistics | Outbreak simulations and blackout-continuity exercises | 2,944.80 | 8,096.40 | Simulation report with measured times |
+| Training | Post staff training: offline record, protocol and data privacy | 6,619.20 | 12,139.20 | Syllabus, attendance and practical assessment |
+| Training | Community promoter training in human–animal–environment signals | 4,294.40 | 10,148.40 | Syllabus, disaggregated attendance and materials |
+| Training | Specialist training in asynchronous response and agreed times | 2,964.80 | 8,085.60 | Syllabus and aggregated response log |
+| Training | Spanish manuals, quick guides per post and local successor training | 2,121.60 | 5,626.80 | Delivered manuals and receipt record |
+| Community | Documented community consultation and written communication of scope (no clinic, no medicines) | 4,389.60 | 12,198.60 | Minutes, attendance and communicated text |
+| Community | Community promoter stipends against activity records | 3,529.20 | 6,650.10 | Activity record and proof of payment |
+| Community | Water/vector prevention materials agreed with the proposed health authority | 2,420.40 | 4,838.40 | Printed/digital material and distribution record |
+| Community | Complaint mechanism also accessible offline, without reprisals | 1,660.80 | 3,312.90 | Complaint log and response times (aggregated) |
+| MRV / evaluation | Independent mid-term evaluation (proposed, not confirmed) | 3,372.00 | 9,308.25 | Published report and scale decision |
+| MRV / evaluation | Final evaluation: detection, transfers, real use and cost per post | 2,819.00 | 6,039.00 | Final report with method and aggregated data |
+| MRV / evaluation | Privacy and access audit under Law 149/2022 | 2,246.00 | 4,169.25 | Audit report and corrective plan |
+| MRV / evaluation | KPI measurement and publication against baseline (aggregates only) | 1,563.00 | 2,983.50 | Dated archived monthly dashboard |
+| Administration (executor PMC) | Grant accounting, sub-line expense ledger and bank reconciliation | 4,518.00 | 8,230.50 | Expense ledger and monthly reconciliations |
+| Administration (executor PMC) | Procurement and contracts: quotes, awards and asset registry | 2,463.00 | 6,617.25 | Procurement file and asset registry |
+| Administration (executor PMC) | Funder reports, public spending dashboard and evidence archive | 1,792.00 | 4,538.25 | Dated reports and archived dashboard |
+| Administration (executor PMC) | Office, communications and project-team payroll administration | 1,227.00 | 3,114.00 | Invoices and reconciled payroll |
+| Contingency | Reserve for price/freight variation on tablets and solar backup (written approval only) | 4,192.80 | 7,691.40 | Prior written approval and final invoice |
+| Contingency | Reserve for early replacement of batteries or authorised devices | 2,268.80 | 6,152.40 | Failure report, written approval and new serial number |
+| Contingency | Reserve for extra visits due to outbreak or connectivity failure | 1,538.40 | 4,156.20 | Visit order and written approval |
+| **Total grant** | **Sum of all sub-lines** | **200,000.00** | **450,000.00** | **Matches the section 11 total** |
+
+- **Marked assumption:** every figure in this table is an *assumption* for a concept note, not a closed quote; before each tranche is disbursed, the final quote for the sub-lines that tranche funds is presented and any difference is reconciled in writing with the funder.
+- **Agency fee excluded:** the accredited/fiduciary agency fee is not included in these totals (see the method in section 11); if the funder charges it to the same envelope, it is added on top and shown as a separate line, never hidden inside a sub-line.
+- **Controlled contingency:** contingency is used only with the funder's prior written approval, for the approved sub-line and amount; what is not used is not spent by inertia.
+- **Unspent balance:** any unspent balance is returned to the funder or reallocated only with its written approval; no reallocation between line items is made by unilateral executor decision.
+- **Record of every expense:** each expense carries a unique code and is recorded with date, supplier, invoice/receipt, contract or order, proof of payment, exchange rate if applicable (with the declared rate), serial number and location of purchased assets, and who approved it; that record is the ledger the funder can review in full.
+- **Competitive procurement:** purchases are made with competitive quotes under the threshold agreed in writing with the funder before the first disbursement (proposed: at least three offers where the market allows), with the award recorded and conflicts of interest declared.
+- **Proposed counterpart and verifier, not confirmed:** no partner, counterpart or verifier named in this document is confirmed; each name is confirmed in writing (letter/agreement) before the tranche that needs it, and without that confirmation the tranche is not disbursed.
+
+### 11.2 Milestone-based disbursements and close funder follow-up
+
+Money is not handed over at once or against promises: it is disbursed in five tranches tied to the real phases of this document, and **no verified milestone means no next tranche**. Each tranche is released only when the evidence in the table is delivered and cross-checked; the percentage is the same in the low and high scenarios, and the amounts sum exactly to the published total.
+
+| Tranche | Verifiable milestone | Evidence that proves it | % | Low (USD) | High (USD) |
+|---|---|---|---:|---:|---:|
+| Tranche 1 · Phase 0 — Preconditions (Months 1–3) | Health protocol signed by the proposed counterpart (not confirmed), data-impact assessment (Law 149/2022), documented community consultation and baseline of transfers, times, population, electricity and connectivity per post; without a protocol no equipment is bought and no health data are recorded. | Protocol and decision-gate minutes, baseline report, consultation record and data assessment, published in aggregated form. | 10 % | 20,000.00 | 45,000.00 |
+| Tranche 2 · Phase 1 — 2-post pilot (Months 3–9) | Offline record, aggregated dashboard and asynchronous channel operating in 2 posts, with solar/connectivity backup installed, staff and promoters trained and epidemiological supervision active. | System logs (aggregated), installation records with serial numbers and photos without identifiable people, training lists and incident/complaint log. | 30 % | 60,000.00 | 135,000.00 |
+| Tranche 3 · Phase 2a — Mid-term evaluation (Months 9–12) | Independent evaluation (proposed, not confirmed) of detection, transfers, real use, privacy and cost per post, with a written scale / no-scale decision. | Evaluation report and published scale decision; without a favourable evaluation and committed recurrent funding there is no extension. | 30 % | 60,000.00 | 135,000.00 |
+| Tranche 4 · Phase 2b — Conditional scale (Months 12–15) | Only if Tranche 3 sustains it: extension to up to 8 posts in the high scenario (or consolidation of the 2 in the low), outbreak protocols rehearsed in simulation and environmental signals integrated without duplicating sensors. | Installation records per post, simulation report, aggregated dashboard and audited access log. | 20 % | 40,000.00 | 90,000.00 |
+| Tranche 5 · Phase 3 and close-out — Transfer (Months 15–18) | Operation transferred with Spanish manuals, spares and local support; final evaluation and public decision to scale, maintain or close, with explicit recurrent costs. | Transfer record and asset inventory, final evaluation, proposed closing audit and reconciled final balance. | 10 % | 20,000.00 | 45,000.00 |
+| **Total** | **Five tranches, five verification gates** | **Evidence cross-checked before each disbursement** | **100 %** | **200,000.00** | **450,000.00** |
+
+**Close follow-up plan** (counterpart and verifier always proposed, not confirmed, until confirmed in writing):
+
+- **Monthly public dashboard:** budget versus executed by sub-line (the same codes as table 11.1), milestone traffic light per tranche, project KPIs (posts operating with the offline record and aggregated dashboard, signal-to-health-response time, avoidable transfers under protocol, asynchronous consultations answered within the agreed time, privacy incidents and backup-power hours per post) and evidence documents/photos, with privacy and sensitive data protected: no identifiable clinical data, household location or sensitive signal is published; the public dashboard shows only aggregates by post and period. The dashboard is updated monthly and archived with its date, so any change is visible and history is not rewritten.
+- **Brief monthly report to the funder:** one or two pages with the month's spending by sub-line, milestone in progress, period KPIs, deviations and decisions needing its approval; no filler.
+- **Quarterly call** with the funder (and the proposed counterpart, not confirmed, once confirmed in writing) to review the traffic light, risks and the next tranche, with brief minutes.
+- **Semi-annual independent verification and closing audit/evaluation** (proposed, not confirmed): the verifier/auditor is named in writing before the first disbursement, has access to the full ledger and its report is published in aggregated form.
+- **Visits and virtual tour:** proposed mid-term and closing visits (not confirmed), plus a monthly recorded/archived virtual tour so the funder sees progress without waiting for the report.
+- **Full ledger versus public aggregates:** the funder sees the complete expense ledger by sub-line —with applicable privacy/security redactions— and can request the invoice, contract or photo behind any code; the public sees the same totals aggregated by sub-line, with no personal data or sensitive locations.
+- **Deviation alerts with clear thresholds:** deviation greater than 10% in a sub-line versus budget, delay greater than 30 days on a milestone, KPI below 80% of the period target, or any safeguards/privacy incident, notified to the funder within 72 hours at most. Each alert carries cause, cost/time impact and a corrective proposal.
+- **If a milestone is not met:** automatic pause of the next disbursement (no verified milestone, no next tranche), corrective plan presented within 15 days, fund reallocation only with the funder's written approval and, if not corrected within the agreed period, orderly closure with return of the unspent balance and handover of the archive and asset inventory.
+
 ## 12. Sustainability and income
 
 - Institutional recurrent funding signed before scaling; without a signature, the project stays an evaluated pilot and transfers what is useful.

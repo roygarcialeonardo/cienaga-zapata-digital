@@ -135,6 +135,79 @@ Direct beneficiaries: 25–40 sentinels with stipends, training and equipment; r
 
 Budgeting method (assumptions flagged). The low/high range **is not the same project at two prices: it is different scope** — fewer sites, fewer units of equipment, less coverage — with fixed costs spread over fewer units, so the low scenario is usually more expensive per unit of impact, and that is stated openly. Staff at intermediate project scales (*estimate*, to be validated with the agency and counterpart): coordinator USD 1,200–2,000/month, specialist USD 900–1,500, field technician USD 400–800, community stipend USD 100–300, international consultant USD 500–900/day only where local capacity does not exist. Equipment with a **delivered-on-site factor of +35–70%** over list price (*estimate*): freight, insurance, customs, internal transport to dispersed communities, installation in a saline environment, calibration and 10–15% spares. Administration 5–7% and contingency 4–6%. Agency fees are **not included** (GEF 9.5%; GEF Small Grants 4%; Adaptation Fund 8.5% + 9.5%) and are added on top according to the route. Plausible Cuban co-financing is in kind and in CUP (time of already-employed staff, premises, boats, existing data); it must be valued at each institution's real salary scale, declare the exchange rate used — at the official rate it is worth roughly 4.4 times more in USD than at the reported informal rate — and be headlined on the conservative basis. **None of that co-financing is on record as committed**: these are ranges to negotiate, not signed letters.
 
+### 11.1 Every cent: budget by sub-line (low and high scenarios)
+
+The Ciénaga holds biodiversity of global importance —endemic birds and around 86% of the world's wild Cuban crocodile population, according to the 2024 UNESCO nomination cited in this document— yet without comparable year-on-year records no one can prove whether those populations are improving or declining. Sentinels finances exactly that proof: a trained, equipped community network, with expert verification of every record and sensitive sites protected. Every amount in the table below buys a concrete link in that evidence chain, and every expense will leave the stated proof so the funder can follow it closely.
+
+| Budget line | Sub-line | Low (USD) | High (USD) | Evidence of expenditure |
+|---|---|---:|---:|---|
+| Staff | Coordination of the sentinel network and the flagship-species monitoring protocol | 7,764.12 | 15,926.40 | Contract, payroll and signed protocol |
+| Staff | Expert verifiers for birds and Cuban crocodile: review of every photo/audio record | 7,317.18 | 15,009.60 | Verification log with accepted, corrected and rejected records |
+| Staff | Data technician: verified-records database, blurred coordinates and link to the Living Geoportal (01) | 4,530.24 | 9,292.80 | Exportable database and aggregate-publication log |
+| Staff | Local coordinators in Laguna del Tesoro and Las Salinas who sustain routes and attendance | 3,788.46 | 7,771.20 | Monthly site reports and attendance log |
+| Equipment / sensors | Offline phones/tablets with camera and GPS for the 25 sentinels (low) or 40 (high), with cases and batteries | 5,542.02 | 13,684.00 | Invoices, serial numbers and handover record per sentinel |
+| Equipment / sensors | Binoculars, field guides, torches and observation gear for bird and crocodile routes | 3,429.54 | 8,468.00 | Asset inventory with custodian per route |
+| Equipment / sensors | Camera traps with cards, locks and batteries (expanded network in the high scenario: 20 units) | 3,946.32 | 9,744.00 | Installation photos with restricted coordinates and serial numbers |
+| Equipment / sensors | AudioMoth-type acoustic recorders and reference recorders with microphones (30 + 4 in the high scenario; smaller deployment in the low) | 3,282.12 | 8,104.00 | Inventory, deployment log and verified audio files |
+| Software / hosting | Offline photo/audio recording app with blurred coordinates for sensitive sites | 3,797.10 | 7,594.20 | Delivered releases and offline-use tests |
+| Software / hosting | Expert-verification workflow: review queue, corrections and traceability of every record | 2,460.60 | 4,921.20 | Exportable verification log by species and month |
+| Software / hosting | Hosting, backups and publication of safe aggregates in the geoportal | 1,555.20 | 3,110.40 | Provider invoices and published-aggregates URL |
+| Software / hosting | Assisted photo/audio identification support, always with expert human validation | 1,187.10 | 2,374.20 | Accuracy/error report against expert verification |
+| Fieldwork / logistics | Systematic recording routes in Laguna del Tesoro, Las Salinas and agreed sites | 4,818.24 | 11,472.00 | Restricted GPS tracks and monthly site report |
+| Fieldwork / logistics | Boat and fuel for crocodile and waterbird monitoring | 3,298.68 | 7,854.00 | Fuel receipts and boat logbook |
+| Fieldwork / logistics | Per diems for sentinels and verifiers on field days and the full season | 2,566.62 | 6,111.00 | Settlements with attendees, dates and routes |
+| Fieldwork / logistics | Camera-trap and recorder deployment and replacement: cards, batteries and check visits | 1,916.46 | 4,563.00 | Deployment/check log per device |
+| Training | Training in identification of the 10 flagship species (low) or 15 (high), in the field and by sound | 3,615.30 | 7,230.60 | Practical identification assessment per sentinel |
+| Training | Photo/audio recording protocol, field safety and sensitive-site protection | 2,186.10 | 4,372.20 | Protocol signed by each trained sentinel |
+| Training | Training schoolchildren and guides in citizen science and use of the offline app | 1,832.40 | 3,664.80 | Attendance lists and verified pilot records |
+| Training | Verifier refresher training and calibration of acceptance/correction criteria | 1,366.20 | 2,732.40 | Calibration record and inter-verifier agreement rate |
+| Community | On-time stipends for active sentinels, tied to completed, verified routes | 3,328.56 | 7,396.80 | Verified-route log and signed payments |
+| Community | Recognition and materials for the school and guide network | 1,380.96 | 3,068.80 | Handover records and participant registry |
+| Community | Community meetings to agree sites, species and sensitive-data rules | 1,469.52 | 3,265.60 | Signed minutes per community |
+| Community | Grievance mechanism accessible on paper and digitally, without reprisals | 1,020.96 | 2,268.80 | Grievance and response log (no personal data made public) |
+| MRV / evaluation | Quality control: rejected/corrected-record rate and audit of a sample | 1,125.72 | 3,127.00 | Quarterly quality report |
+| MRV / evaluation | Series analysis with detectability, biases and declared limits | 1,194.84 | 3,319.00 | Baseline and first-year series report |
+| MRV / evaluation | Independent data-quality evaluation and scale/adjust/close recommendation (proposed, not confirmed) | 1,279.44 | 3,554.00 | Report by the proposed independent evaluator |
+| Administration | Grant management and accounting: complete expense ledger by sub-line with unique codes | 1,988.10 | 4,418.00 | Expense ledger reconciled with bank and invoices |
+| Administration | Contracting and equipment procurement with competitive quotes under the agreed threshold | 1,093.95 | 2,431.00 | Procurement files with compared quotes |
+| Administration | Project office, communications and bank charges | 775.80 | 1,724.00 | Invoices and bank statements |
+| Administration | Funder reports and updated due-diligence data room | 642.15 | 1,427.00 | Delivered reports and data-room access log |
+| Contingency | Reserve to replace camera traps/recorders damaged, stolen or affected by salinity | 2,124.45 | 4,721.00 | Damage/loss record, retired and replacement serial numbers; prior written approval |
+| Contingency | Reserve to extend a recording season if weather interrupts the monthly series | 1,403.10 | 3,118.00 | Report justifying the extension and prior written approval |
+| Contingency | Reserve for price variation in route transport and fuel | 972.45 | 2,161.00 | Compared quotes and prior written approval |
+| **Total** |  | **90,000.00** | **200,000.00** |  |
+
+- The figures in this table are a concept-note *assumption*, shown to the cent so the sums can be checked, not quotations: before each tranche is disbursed, the final quotation for the sub-lines that tranche finances is presented, and any difference is explained in writing.
+- The fiduciary agency's fee, if the route requires one, sits outside this budget and is declared separately; it is not deducted from any sub-line without the funder's written approval.
+- Contingency is used only with the funder's prior written approval, sub-line by sub-line, with the evidence stated in the table. Any unspent balance is returned to the funder or reallocated only with their written approval; it is never absorbed silently.
+- Every expense is recorded in a single ledger with a unique code, date, supplier, invoice or receipt, contract or order, proof of payment, exchange rate applied if the expense is in CUP or another currency, serial number and location of purchased assets, and the name of who approved it. Without that complete record, the expense is not recognised as executed.
+- Procurement uses competitive quotes under a threshold agreed in writing with the funder before the first disbursement (number of quotes by amount, justified exceptions and publication of awards on the dashboard).
+- The counterpart, independent verifier and auditor cited in this document are always 'proposed, not confirmed' until a signed agreement exists; no partner or commitment is taken for granted in this table.
+
+### 11.2 Milestone-based disbursements and close funder follow-up
+
+The money is not handed over in advance or against promises: it is disbursed in five tranches, each released only when the previous milestone is verified with the stated evidence. No verified milestone, no next tranche.
+
+| Tranche | Verifiable milestone | Evidence that proves it | % | Low (USD) | High (USD) |
+|---|---|---|---:|---:|---:|
+| Tranche 1 — Phase 0 (Month 1) | Flagship species, sites and protocol agreed with the proposed technical counterpart; monitoring access licence processed; sensitive-data and field-safety protocol signed. | Signed protocol, licence/application on record and site agreements in the data room | 10 % | 9,000.00 | 20,000.00 |
+| Tranche 2 — Phase 1 (Months 2–4) | Sentinels recruited and trained with the communities; offline app deployed; first verified records with protocol adjusted to real errors. | Registry of trained sentinels, first verified records and protocol-adjustment record | 25 % | 22,500.00 | 50,000.00 |
+| Tranche 3 — Phase 2 (Months 4–10) | Systematic seasonal series under way; in the high scenario, camera traps and acoustics deployed; safe aggregates published quarterly; stipends on time. | Monthly series by species, published aggregates and stipend log | 40 % | 36,000.00 | 80,000.00 |
+| Tranche 4 — Phase 3 (Months 10–12) | Series analysis with declared limits and public flagship-species status report delivered. | Public report with declared methods, detectability and biases | 15 % | 13,500.00 | 30,000.00 |
+| Tranche 5 — Closure | Independent data-quality evaluation (proposed, not confirmed), continuity and year-2 recurrent-cost agreement, and reconciled expense audit. | Evaluation/audit report and final reconciled expense ledger | 10 % | 9,000.00 | 20,000.00 |
+| **Total** |  |  | **100 %** | **90,000.00** | **200,000.00** |
+
+**Close follow-up plan.**
+
+- **Monthly public dashboard:** budget versus executed by sub-line (aggregates), traffic-light status of the five tranche milestones, project KPIs (expert-verified records; active sentinels at month 12; flagship species with a complete monthly series; share of records rejected/corrected in verification; and sensitive-site exposure incidents (target: zero)) and progress documents/photographs, with privacy and sensitive data protected: coordinates of nests, refuges and sensitive sites are blurred before any publication and never appear on the public dashboard.
+- **Brief monthly report to the funder** (maximum two pages plus the month's expense ledger): what was spent by sub-line, which milestone advanced, what deviated and what decision is needed. **Quarterly review call** with minutes and agreements.
+- **Semi-annual independent verification and closing audit/evaluation** (proposed, not confirmed): the proposed, not confirmed, verifier/auditor checks milestones, KPIs and a sample of expenses against invoices, assets and field results, and their report goes to the funder and is published in aggregate form.
+- **Proposed mid-term and closing visits** for the funder or their proposed verifier, plus a **monthly virtual tour** (live or date-stamped recorded video) of the financed sites and equipment, to see progress without relying only on reports.
+- **Full ledger visible:** the funder sees the complete expense ledger with its evidence, with only the necessary privacy and security redactions (personal data, sensitive coordinates); the public sees the same amounts aggregated by sub-line on the monthly dashboard. There is not one accounting for the funder and another for the public: there is a single ledger, at two levels of detail.
+
+- **Deviation alerts, with clear thresholds and notice without waiting for the monthly report:** deviation above 10% in a sub-line against the period budget; delay above 30 days on a milestone; KPI below 80% of the period target; and any safeguards or privacy incident, notified to the funder within a maximum of 72 hours of detection.
+- **If a milestone is not met:** the next disbursement pauses automatically —no verified milestone, no next tranche—; within 15 days a correction plan is presented with cause, cost and new date; any reallocation between sub-lines or tranches requires the funder's prior written approval; and if the plan does not correct the failure, an orderly closure follows: assets and data already created are protected, spending is audited and the unspent balance is returned.
+
 ## 12. Sustainability and income
 
 The *estimated* recurrent cost of USD 18,000–38,000/year covers expert verification, batteries and cards, 15% annual camera replacement and stipends. The proposed source is mixed and honest: a conservation fund fed by birdwatching operators who use the data for their routes — following the Sian Ka'an lesson, where a share of income goes to conservation — plus the anchor institution; micro-donations are treated as a complement, never the base, because a monitoring series that depends on volatile donations stops being a series. If recurrent funding is not signed, the network shrinks to the sites the counterpart can verify with its own staff, and the reduction is declared rather than coverage faked.

@@ -125,6 +125,81 @@ Método (supuestos marcados): bajo/alto no es el mismo proyecto con otro precio,
 
 **Coste y recurrente.** Personal/formación es el grueso: formadores, diseño curricular en español y certificación. Equipos: aula, servidor LMS offline, respaldo solar y kits de práctica. Comunidad: becas de transporte/alimentación. Coste por unidad: USD 600–1.500 por egresado (200 en alto) y USD 1.000–2.500 por inserción laboral local si se cumple la meta del 60 %; publicar inserción a 6 meses, no solo egresados. Recurrente: USD 25.000–55.000/año por cohorte; pagan cuotas de operadores que contratan, servicios de formación a otros proyectos y cooperación fase 2. Cuotas a estudiantes locales: no contar con ellas.
 
+### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+
+La Ciénaga de Zapata necesita oficios locales que sostengan su conservación y su economía: guías habilitados, técnicos que mantengan sensores y sistemas solares, personas que levanten datos/GIS con calidad y emprendedores que sepan costear un servicio. Sin esa capacidad local, cada proyecto de la cartera importa mano de obra o se apaga al terminar el grant. Esta academia no vende cursos ni diplomas: compra inserción laboral local verificable, con certificación de quien certifica de verdad y medición a los seis meses. La tabla siguiente muestra qué compra cada centavo y con qué evidencia se comprueba.
+
+| Partida | Subpartida | Bajo (USD) | Alto (USD) | Evidencia del gasto |
+|---|---|---:|---:|---|
+| Personal | Coordinación académica y enlace con empleadores y entidad certificadora propuesta (no confirmada) | 14.893,20 | 28.324,80 | Contrato, nómina y actas con empleadores |
+| Personal | Formadores de guías, sensores/solar, datos/GIS y emprendimiento según itinerario | 9.662,40 | 23.679,60 | Contratos, programas y registro de sesiones |
+| Personal | Diseñador curricular en español y responsable de certificación/selección | 6.670,80 | 18.866,40 | Currículos publicados y criterios de selección |
+| Personal | Mentor de inserción laboral y seguimiento a 6 meses | 4.773,60 | 13.129,20 | Registro de mentorías y seguimiento agregado |
+| Equipos / sensores | Aula: mobiliario, pizarra/pantalla, iluminación eficiente y respaldo solar del aula | 6.145,44 | 20.331,00 | Factura, foto y acta de instalación con nº de serie |
+| Equipos / sensores | Servidor LMS offline, red local del aula y tabletas/portátiles de práctica | 4.940,88 | 11.083,50 | Factura, nº de serie y prueba de LMS sin internet |
+| Equipos / sensores | Kits de práctica de sensores y solar: multímetros, pinzas, controladores y baterías de banco | 3.388,56 | 8.064,00 | Inventario de kits y registro de uso por cohorte |
+| Equipos / sensores | Kits GIS/campo: GPS, brújulas, binoculares de práctica y equipos de seguridad | 2.325,12 | 5.521,50 | Inventario con nº de serie y registro de salidas |
+| Software / hosting | LMS offline en español: instalación, contenidos por itinerario y copias de seguridad | 4.046,40 | 11.169,90 | Contrato, versión instalada y acta de aceptación |
+| Software / hosting | Registro de estudiantes, asistencia, becas y certificación con acceso por rol | 3.382,80 | 7.246,80 | Registro agregado y auditoría de accesos |
+| Software / hosting | Bolsa de trabajo y seguimiento de inserción a 6 meses | 2.695,20 | 5.003,10 | Bolsa publicada e informe agregado de inserción |
+| Software / hosting | Hosting del tablero público de cohortes y soporte técnico del periodo | 1.875,60 | 3.580,20 | Facturas de hosting y tablero archivado |
+| Campo / logística | Práctica de campo autorizada en humedal/área protegida: transporte y permisos | 5.421,60 | 12.071,40 | Permiso, lista de participantes y registro de práctica |
+| Campo / logística | Visitas a empleadores y supervisión de prácticas en puesto de trabajo | 2.955,60 | 9.705,30 | Actas de visita y evaluación del empleador |
+| Campo / logística | Levantamiento de demanda laboral: operadores, instituciones y proyectos de cartera | 2.150,40 | 6.656,10 | Informe de demanda y cartas de empleadores |
+| Campo / logística | Transporte de kits y materiales entre aula y sitios de práctica | 1.472,40 | 4.567,20 | Albaranes y registro de inventario en tránsito |
+| Formación | Impartición de itinerarios (2 en bajo, 4 en alto) con práctica evaluada | 7.943,04 | 16.185,60 | Programas, asistencia y evaluaciones prácticas |
+| Formación | Formación de formadores locales para que la academia no dependa de externos | 5.153,28 | 13.531,20 | Programa y evaluación de formadores |
+| Formación | Tasas y proceso de certificación ante la entidad competente propuesta (no confirmada) | 3.557,76 | 10.780,80 | Recibos de certificación y registro de egresados |
+| Formación | Materiales en español, guías de oficio y exámenes prácticos por itinerario | 2.545,92 | 7.502,40 | Materiales entregados y actas de examen |
+| Comunidad | Becas de transporte para mujeres y jóvenes de comunidades alejadas | 3.072,72 | 9.487,80 | Registro de becas por cohorte y prueba de pago |
+| Comunidad | Becas de alimentación durante jornadas de aula y práctica | 2.470,44 | 5.172,30 | Registro por jornada y recibos |
+| Comunidad | Convocatoria y selección con criterios de equidad publicados | 1.694,28 | 3.763,20 | Convocatoria, criterios y lista agregada de selección |
+| Comunidad | Salvaguardas: consentimiento, protección de menores si aplica y mecanismo de quejas | 1.162,56 | 2.576,70 | Protocolos firmados y registro agregado de quejas |
+| MRV / evaluación | Evaluación independiente propuesta (no confirmada): inserción, no solo egresados | 1.618,56 | 6.205,50 | Informe publicado con método |
+| MRV / evaluación | Seguimiento de inserción y permanencia en el territorio a 6 meses | 1.353,12 | 4.026,00 | Informe agregado a 6 meses |
+| MRV / evaluación | Cálculo y publicación de coste por egresado y por inserción | 1.078,08 | 2.779,50 | Hoja de cálculo auditada y tablero |
+| MRV / evaluación | Verificación de plazas de práctica comprometidas antes de matricular | 750,24 | 1.989,00 | Cartas de empleadores cotejadas |
+| Administración (PMC ejecutor) | Contabilidad del grant, libro de gastos por subpartida y conciliación | 2.710,80 | 5.487,00 | Libro de gastos y conciliaciones mensuales |
+| Administración (PMC ejecutor) | Compras de aula/kits: cotizaciones, adjudicaciones y registro de activos | 1.477,80 | 4.411,50 | Expediente de compra e inventario |
+| Administración (PMC ejecutor) | Informes al financista y tablero público de cohortes y gasto | 1.075,20 | 3.025,50 | Informes fechados y tablero archivado |
+| Administración (PMC ejecutor) | Oficina, comunicaciones y gestión de nómina/becas | 736,20 | 2.076,00 | Facturas y nómina/becas conciliadas |
+| Contingencia | Reserva para variación de precio/flete de kits y respaldo solar del aula (aprobación escrita) | 2.515,68 | 5.127,60 | Aprobación escrita previa y factura final |
+| Contingencia | Reserva para cohorte corta adicional solo si la demanda escrita lo sostiene | 1.361,28 | 4.101,60 | Cartas de demanda y aprobación escrita |
+| Contingencia | Reserva para reposición de kits de práctica dañados en campo | 923,04 | 2.770,80 | Informe de daño, aprobación escrita y nº de serie |
+| **Total grant** | **Suma de todas las subpartidas** | **120.000,00** | **300.000,00** | **Cuadra con el total de la sección 11** |
+
+- **Supuesto marcado:** todas las cifras de esta tabla son *supuesto* de nota conceptual, no cotización cerrada; antes de desembolsar cada tramo se presenta la cotización final de las subpartidas que ese tramo financia y cualquier diferencia se concilia por escrito con el financista.
+- **Comisión de agencia fuera:** la comisión de la agencia acreditada/fiduciaria no está incluida en estos totales (ver método de la sección 11); si el financista la carga al mismo sobre, se suma encima y se muestra como línea separada, nunca escondida dentro de una subpartida.
+- **Contingencia controlada:** la contingencia solo se usa con aprobación escrita previa del financista, para la subpartida y el importe aprobados; lo no usado no se gasta por inercia.
+- **Saldo no gastado:** todo saldo no gastado se devuelve al financista o se reasigna solo con su aprobación escrita; ninguna reasignación entre partidas se hace por decisión unilateral del ejecutor.
+- **Registro de cada gasto:** cada gasto lleva código único y queda registrado con fecha, proveedor, factura/recibo, contrato u orden, prueba de pago, tipo de cambio si aplica (con la tasa declarada), nº de serie y ubicación de los activos comprados, y quién lo aprobó; ese registro es el libro que el financista puede revisar completo.
+- **Compras competitivas:** las compras se hacen con cotizaciones competitivas según el umbral que se acuerde por escrito con el financista antes del primer desembolso (propuesto: al menos tres ofertas cuando el mercado lo permita), con adjudicación registrada y conflictos de interés declarados.
+- **Contraparte y verificador propuestos, no confirmados:** ningún socio, contraparte o verificador citado en este documento está confirmado; cada nombre se confirma por escrito (carta/acuerdo) antes del tramo que lo necesita, y sin esa confirmación el tramo no se desembolsa.
+
+### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+
+El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales de este documento, y **sin hito verificado no hay siguiente tramo**. Cada tramo se libera solo cuando la evidencia de la tabla está entregada y cotejada; el porcentaje es el mismo en escenario bajo y alto, y los importes suman exactamente el total publicado.
+
+| Tramo | Hito verificable | Evidencia que lo prueba | % | Bajo (USD) | Alto (USD) |
+|---|---|---|---:|---:|---:|
+| Tramo 1 · Fase 0 — Demanda y certificación (Meses 1–3) | Cartas de empleadores con prácticas y perfiles para ≥70 % de la cohorte, acuerdo con la entidad certificadora propuesta (no confirmada), currículos y criterios de selección publicados; ningún curso abre sin demanda y certificador. | Cartas de empleadores, acuerdo de certificación propuesto, currículos y criterios publicados. | 15 % | 18.000,00 | 45.000,00 |
+| Tramo 2 · Fase 1 — Aula y primera cohorte (Meses 3–7) | Aula offline con LMS y kits instalada, formadores formados, primeros 2 itinerarios impartidos con práctica de campo autorizada y becas de transporte/alimentación operando con asistencia registrada. | Actas de instalación con nº de serie, registro de asistencia desagregado, registro de becas y evaluaciones prácticas. | 35 % | 42.000,00 | 105.000,00 |
+| Tramo 3 · Fase 2 — Prácticas e inserción (Meses 7–10) | Prácticas con empleadores completadas, bolsa de trabajo y mentoría de emprendimiento en marcha; en alto, itinerarios 3 y 4; en bajo, consolidación o segunda cohorte corta si la demanda lo sostiene. | Convenios y registros de práctica, bolsa de trabajo y registro de mentorías. | 30 % | 36.000,00 | 90.000,00 |
+| Tramo 4 · Fase 3a — Certificación y medición (Meses 10–12) | Egresados certificados por la entidad competente (meta 100 en bajo / 200 en alto, ≥30 % mujeres) e instrumento de seguimiento de inserción a 6 meses con responsable nombrado, aunque cierre el grant. | Registro de certificación desagregado e instrumento de seguimiento con responsable. | 12 % | 14.400,00 | 36.000,00 |
+| Tramo 5 · Cierre — Evaluación y transferencia (Mes 12) | Evaluación independiente propuesta (no confirmada), coste por egresado y por inserción publicado, y decisión de cohorte siguiente solo con recurrente identificado. | Informe de evaluación, auditoría de cierre propuesta, inventario de aula/kits y saldo conciliado. | 8 % | 9.600,00 | 24.000,00 |
+| **Total** | **Cinco tramos, cinco puertas de verificación** | **Evidencia cotejada antes de cada desembolso** | **100 %** | **120.000,00** | **300.000,00** |
+
+**Plan de seguimiento cercano** (contraparte y verificador siempre propuestos, no confirmados, hasta su confirmación escrita):
+
+- **Tablero público mensual:** presupuesto frente a ejecutado por subpartida (los mismos códigos de la tabla 11.1), semáforo de hitos por tramo, KPIs del proyecto (egresados certificados por entidad competente, mujeres entre egresados, inserción laboral local a 6 meses, plazas de práctica comprometidas antes de matricular, coste por egresado/por inserción y permanencia en el territorio) y documentos/fotos de evidencia, con privacidad y datos sensibles protegidos: ningún dato personal de estudiantes se publica; el tablero muestra cohortes agregadas y la inserción solo en porcentajes. El tablero se actualiza cada mes y queda archivado con fecha, para que cualquier cambio sea visible y no se reescriba la historia.
+- **Informe mensual breve al financista:** una o dos páginas con gasto del mes por subpartida, hito en curso, KPI del periodo, desviaciones y decisiones que necesitan su aprobación; sin relleno.
+- **Llamada trimestral** con el financista (y la contraparte propuesta, no confirmada, si ya está confirmada por escrito) para revisar semáforo, riesgos y el siguiente tramo, con acta breve.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas): el verificador/auditor se nombra por escrito antes del primer desembolso, tiene acceso al libro completo y su informe se publica en versión agregada.
+- **Visitas y recorrido virtual:** visita de medio término y visita de cierre propuestas (no confirmadas), más un recorrido virtual mensual grabado/archivado para que el financista vea el avance sin esperar al informe.
+- **Libro completo frente a agregados públicos:** el financista ve el libro completo de gastos por subpartida —con las redacciones de privacidad/seguridad que apliquen— y puede pedir la factura, el contrato o la foto detrás de cualquier código; el público ve los mismos totales agregados por subpartida, sin datos personales ni ubicaciones sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida frente a lo presupuestado, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, o cualquier incidente de salvaguardas/privacidad, que se avisa al financista en un máximo de 72 horas. Cada alerta lleva causa, impacto en coste/tiempo y propuesta de corrección.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso (sin hito verificado no hay siguiente tramo), plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige en el plazo acordado, cierre ordenado con devolución del saldo no gastado y entrega del archivo e inventario de activos.
+
 ## 12. Sostenibilidad e ingresos
 
 - Ingresos por formación a operadores/proyectos que contratan egresados, con precios publicados y exención para estudiantes locales.

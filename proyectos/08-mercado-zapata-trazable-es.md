@@ -101,6 +101,86 @@ Suma verificada: las nueve partidas suman exactamente el rango publicado. USD 8.
 
 Cofinanciamiento: 20–35 % plausible en especie/CUP (personal ya empleado, locales, vehículos/embarcaciones, datos existentes, tiempo comunitario valorado con método), sin compromiso firmado que conste. No prometer efectivo en divisas de la contraparte sin carta.
 
+### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+
+En la Ciénaga de Zapata, la miel, el carbón de marabú legal y otros productos autorizados se venden hoy sin trazabilidad: el productor captura poco, el comprador no puede verificar el origen y un solo lote en veda o sin control de inocuidad destruye la confianza de todos. Este proyecto financia la cadena de custodia mínima y comprobable —productor autorizado, lote con QR, veda que bloquea y precio al productor visible— en un municipio cuya producción depende de un humedal Ramsar y Reserva de la Biosfera. Cada centavo se desglosa aquí por subpartida con su evidencia, para que el financista pueda seguir un lote del productor al comprador y un gasto de la factura al pago, sin tener que creerlo de palabra.
+
+La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de este proyecto. Los importes, al centavo, suman exactamente cada partida y el total bajo y alto ya publicados; no se añade ni se quita un centavo del presupuesto aprobado en la sección 11.
+
+| Partida | Subpartida | Bajo (USD) | Alto (USD) | Evidencia del gasto |
+|---|---|---:|---:|---|
+| Personal | Coordinación de cadena de valor y autorizaciones por producto | 17.855,50 | 33.831,60 | Contrato, autorizaciones e informe mensual |
+| Personal | Especialista en inocuidad y veda (protocolos de acopio, rechazo y calendario de veda) | 16.783,00 | 32.221,20 | Contrato, protocolos firmados y nómina |
+| Personal | Técnicos de acopio y calidad por ruta y punto de acopio | 17.134,00 | 37.725,60 | Contrato, partes de acopio y nómina |
+| Personal | Gestor de compradores y contratos (precio al productor, comisión y plazos visibles) | 13.227,50 | 28.221,60 | Contrato, contratos piloto y nómina |
+| Equipos / sensores | Básculas calibradas y equipo de etiquetado QR por punto de acopio | 9.792,00 | 23.307,90 | Factura, certificado de calibración e inventario |
+| Equipos / sensores | Kits de inocuidad y análisis de control por producto autorizado | 7.854,00 | 18.888,10 | Factura, lote e informes de análisis |
+| Equipos / sensores | Cajas isotérmicas y cadena de frío ligera solo donde sea legal y necesaria | 7.041,00 | 21.436,80 | Factura, n.º de serie y acta de entrega |
+| Equipos / sensores | Tabletas/lectores QR de productores y acopio, repuestos y puesta en sitio | 5.313,00 | 13.367,20 | Factura, n.º de serie e inventario de activos |
+| Software / hosting | Catálogo de productores/cooperativas autorizados y QR productor-lote-comprador | 12.082,00 | 23.008,70 | Contrato, acta de aceptación y versión desplegada |
+| Software / hosting | Reglas de veda e inocuidad que bloquean el lote no conforme antes de la venta | 8.179,50 | 16.187,60 | Contrato y registro de lotes bloqueados |
+| Software / hosting | Pedidos mayoristas, contratos y precio al productor/comisión visibles | 8.690,50 | 18.082,35 | Contrato y registro de pedidos/contratos |
+| Software / hosting | Hosting, seguridad, tablero agregado de precios/volúmenes y soporte | 6.048,00 | 14.221,35 | Facturas del proveedor y registro de publicación |
+| Campo / logística | Rutas de acopio y transporte de lotes desde productores dispersos | 16.144,00 | 44.025,30 | Hojas de ruta, recibos y registro de lotes por ruta |
+| Campo / logística | Acopio, pesaje, etiquetado y almacenamiento temporal por lote | 9.832,00 | 23.076,90 | Parte de acopio con peso, QR y responsable |
+| Campo / logística | Rechazo y retirada de lotes en veda o sin control de inocuidad | 6.776,00 | 15.701,40 | Registro de rechazos con motivo y destino del lote |
+| Campo / logística | Línea base de productores/precios y visitas a compradores reales | 7.248,00 | 16.196,40 | Informe de línea base y actas de visita |
+| Formación | Formación de productores en inocuidad, etiquetado y reglas de veda por producto | 6.494,00 | 11.773,30 | Lista de asistencia y evaluación práctica |
+| Formación | Formación de acopio/calidad en báscula, QR y rechazo de lote no conforme | 5.326,00 | 10.487,40 | Temario, asistencia y parte de acopio evaluado |
+| Formación | Negociación, contratos y precio al productor para productores/cooperativas | 4.436,00 | 9.035,95 | Lista de asistencia y contratos piloto revisados |
+| Formación | Formación de compradores en uso del QR y verificación de origen/veda | 3.744,00 | 7.203,35 | Lista de asistencia y registro de verificaciones |
+| Comunidad | Estipendios de enlace con productores y cooperativas por zona | 8.631,00 | 20.057,40 | Nómina de estipendios e informes de enlace |
+| Comunidad | Reuniones de reglas de veda/inocuidad y mecanismo de quejas también fuera de línea | 4.830,75 | 10.088,10 | Actas, listas de asistencia y registro de quejas |
+| Comunidad | Participación de mujeres en producción, calidad y negociación, con pago a nombre propio cuando el mecanismo legal lo permita [Supuesto a validar] | 4.914,00 | 10.033,65 | Registro de participantes y pagos trazables agregados |
+| Comunidad | Devolución pública agregada de precios al productor y resultados de trazabilidad | 4.124,25 | 9.320,85 | Informe agregado publicado y acta de devolución |
+| MRV / evaluación | Línea base de precio al productor y márgenes actuales (primeros 90 días) | 3.996,00 | 7.712,10 | Informe de línea base con método |
+| MRV / evaluación | Auditoría independiente de trazabilidad por muestreo de lotes (propuesta, no confirmada) | 4.527,00 | 10.404,90 | Contrato del auditor e informe por lote muestreado |
+| MRV / evaluación | Verificación de veda y rechazos: ningún lote bloqueado vendido en el sistema | 3.070,50 | 6.982,80 | Registro de rechazos cruzado con ventas |
+| MRV / evaluación | Evaluación final de precio al productor, contratos y logística costeada | 3.406,50 | 7.900,20 | Informe final con supuestos marcados |
+| Administración (PMC ejecutor) | Contabilidad, contratos, nómina y libro de gastos del proyecto | 4.815,00 | 10.029,25 | Libro de gastos y conciliaciones bancarias |
+| Administración (PMC ejecutor) | Oficina, comunicaciones y gastos bancarios del proyecto | 3.045,00 | 6.484,50 | Facturas y estados bancarios |
+| Administración (PMC ejecutor) | Compras, cotizaciones e inventario de básculas, frío y lectores con n.º de serie | 2.683,75 | 6.226,00 | Expedientes de compra e inventario firmado |
+| Administración (PMC ejecutor) | Informes al financista, tablero de seguimiento y archivo de evidencias | 1.956,25 | 4.760,25 | Informes enviados y registro de publicación |
+| Contingencia | Reserva para combustible y rutas de acopio más caras de lo supuesto | 3.647,00 | 8.421,60 | Hojas de ruta y aprobación escrita previa |
+| Contingencia | Reserva para reposición de báscula, lector QR o caja isotérmica dañada | 2.563,00 | 5.383,40 | Acta de daño y aprobación escrita |
+| Contingencia | Reserva para análisis de inocuidad extra ante un lote dudoso | 2.118,00 | 4.540,80 | Informe de análisis y aprobación escrita |
+| Contingencia | Reserva para sustitución de un comprador piloto que no pague a tiempo | 1.672,00 | 3.654,20 | Contrato y registro de pagos y aprobación escrita |
+| **Total** |  | **250.000,00** | **550.000,00** |  |
+
+Notas de control del gasto:
+
+- Cifras *supuesto* de nota conceptual, no cotización: antes de desembolsar cada tramo se presenta la cotización final por subpartida y, si difiere, se ajusta el alcance o se pide aprobación escrita; nunca se gasta por encima de lo aprobado sin esa aprobación.
+- La comisión de agencia/fiduciaria queda fuera de estas cifras y se añade encima según la ruta de financiamiento que se acuerde; no está escondida en ninguna subpartida.
+- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del financista y con la evidencia indicada en la tabla.
+- El saldo no gastado al cierre se devuelve al financista o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
+- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el financista puede revisar.
+- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el financista antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
+- Contraparte, verificador independiente y auditor se citan siempre como propuestos, no confirmados: ningún socio ni compromiso se da por hecho en estas cifras.
+
+### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+
+El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales del proyecto. El primer tramo se libera contra el acuerdo firmado y el plan de la Fase 0 aprobado; cada tramo siguiente solo se libera cuando el hito de la fase anterior está verificado con la evidencia de la tabla, y el último tramo queda retenido contra el cierre verificado. Sin hito verificado no hay siguiente tramo.
+
+| Tramo | Hito verificable | Evidencia que lo prueba | % | Bajo (USD) | Alto (USD) |
+|---|---|---|---:|---:|---:|
+| Tramo 1 — Fase 0 (meses 1–3) | Producto legal y línea base: autorizaciones por producto, sanidad y calendario de veda documentados, línea base de precios al productor y compradores reales identificados. Producto sin autorización no entra, aunque tenga demanda. | Autorizaciones por producto, calendario de veda, informe de línea base de precios y lista de compradores | 12,74 % | 31.850,00 | 70.070,00 |
+| Tramo 2 — Fase 1 (meses 3–8) | Piloto miel/carbón legal: 10 productores autorizados con QR activo, acopio con báscula y etiquetado operando, 2 compradores piloto con contrato y primeros lotes auditables de productor a comprador. Pesca solo si autorización, veda y frío están resueltos. | Registro de productores/QR, contratos piloto y lotes trazados verificables con registro de rechazos | 29,36 % | 73.400,00 | 161.480,00 |
+| Tramo 3 — Fase 2 (meses 8–14) | Contratos y logística: pedidos mayoristas y rutas de acopio operando con coste por lote conocido, rechazo de lotes no conformes aplicado y auditoría de trazabilidad por muestreo entregada. | Registro de pedidos/contratos y pagos, coste logístico por lote e informe de auditoría de trazabilidad | 33,58 % | 83.950,00 | 184.690,00 |
+| Tramo 4 — Fase 3 (meses 14–18) | Escala condicionada: solo con compradores que pagan a tiempo, auditoría limpia y logística costeada se pasa a 30 productores en el escenario alto; si no, se consolida el piloto y no se gasta la escala. | Acta de decisión de escala con pagos y auditoría, y registro de productores con QR activo | 14,32 % | 35.800,00 | 78.760,00 |
+| Tramo 5 — Cierre | Cierre verificado: evaluación final de precio al productor frente a línea base entregada, traspaso de catálogo, equipos e inventario firmados, modelo de comisión/subsidio decreciente documentado y saldo no gastado devuelto o reasignado solo con aprobación escrita. | Evaluación final, acta de traspaso con inventario y conciliación final | 10,00 % | 25.000,00 | 55.000,00 |
+| **Total** |  |  | **100,00 %** | **250.000,00** | **550.000,00** |
+
+Plan de seguimiento cercano del financista:
+
+- **Tablero público de seguimiento, actualizado mensualmente:** presupuesto frente a ejecutado por cada subpartida de la sección 11.1, semáforo de hitos de los cinco tramos, KPIs del proyecto (productores autorizados con QR activo (10/30), lotes trazados productor→comprador (100 % de ventas en sistema), lotes en veda/sin control bloqueados antes de la venta (100 %), precio al productor frente a línea base (meta +25 % [no resultado]) y compradores con contrato y pago a tiempo (2 piloto)) y documentos y fotos de evidencia, con la privacidad protegida y los datos sensibles (datos personales de productores y datos comerciales sensibles de precios y compradores) fuera del tablero público o agregados.
+- **Informe mensual breve al financista:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
+- **Llamada trimestral** con el financista para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el financista), con informes compartidos íntegros con el financista.
+- **Visita de medio término y visita de cierre propuestas** (una visita a un punto de acopio con báscula, etiquetado QR y un lote trazado de principio a fin), más un **recorrido virtual mensual** por el tablero y la evidencia del mes para quien no pueda viajar.
+- **Libro completo de gastos visible para el financista**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al financista en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
+
 ## 12. Sostenibilidad e ingresos
 
 Recurrente USD 35.000–75.000/año por comisión marketplace est. 3–7 % y contratos mayoristas. Con volumen bajo la comisión no cubre: prever subsidio decreciente de 3 años o integración en estructura cooperativa existente, declarado desde el inicio. Capital de trabajo/fondo rotatorio solo si el instrumento del financista lo permite; muchos grants no lo permiten.

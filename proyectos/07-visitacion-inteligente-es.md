@@ -101,6 +101,86 @@ Suma verificada: las nueve partidas suman exactamente el rango publicado. USD 90
 
 Cofinanciamiento: 15–30 % plausible en especie/CUP (personal ya empleado, locales, vehículos/embarcaciones, datos existentes, tiempo comunitario valorado con método), sin compromiso firmado que conste. No prometer efectivo en divisas de la contraparte sin carta.
 
+### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+
+La Ciénaga de Zapata es un humedal Ramsar y Reserva de la Biosfera que recibe visitantes sin cupos finos por sitio ni reparto transparente: así, la visitación puede dañar el sitio y dejar poco a quienes guían. Este proyecto pone el cupo antes que la venta y hace auditable cada reserva: cuánto pagó el visitante, cuánto llegó al guía local y cuánto entró al fondo de conservación. Cada centavo del financista se desglosa aquí por subpartida con su evidencia, para que pueda comprobar la legalidad, el cupo y el reparto antes de que se venda una sola reserva, sin tener que creerlo de palabra.
+
+La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de este proyecto. Los importes, al centavo, suman exactamente cada partida y el total bajo y alto ya publicados; no se añade ni se quita un centavo del presupuesto aprobado en la sección 11.
+
+| Partida | Subpartida | Bajo (USD) | Alto (USD) | Evidencia del gasto |
+|---|---|---:|---:|---|
+| Personal | Coordinación de legalidad y operadora autorizada (dictámenes, plan de manejo, canal de pago) | 15.373,80 | 28.760,40 | Contrato, dictámenes e informe mensual |
+| Personal | Especialista en capacidad de carga y ecoturismo (cupos por sitio/horario y reglas de cierre) | 14.482,80 | 27.442,80 | Contrato, estudio de cupos firmado y nómina |
+| Personal | Gestor de producto y reservas (piloto, panel y libro de reparto) | 13.154,40 | 28.706,40 | Contrato, registro de reservas y nómina |
+| Personal | Responsable de guías y reparto (turnos, habilitación y pagos trazables) | 10.989,00 | 23.090,40 | Contrato, turnos publicados y nómina |
+| Equipos / sensores | Tabletas y lectores QR de los puntos de control de acceso por sitio | 6.235,20 | 15.489,60 | Factura, n.º de serie y acta de entrega por sitio |
+| Equipos / sensores | Señalización ligera de cupos, horarios y cierres en sitios piloto | 4.712,40 | 13.214,40 | Factura, foto instalada y ubicación |
+| Equipos / sensores | Equipos de guías: radios, botiquines y material de interpretación | 4.044,60 | 11.443,20 | Factura e inventario por guía/sitio |
+| Equipos / sensores | Conectividad offline, baterías, repuestos y puesta en sitio | 3.007,80 | 7.852,80 | Factura de compra/flete y acta de recepción |
+| Software / hosting | Motor de reservas tolerante a offline con cupos por sitio/horario y QR de acceso | 12.480,48 | 24.602,40 | Contrato, acta de aceptación y versión desplegada |
+| Software / hosting | Panel de capacidad y reglas de cierre por clima/fauna con aviso a reservas afectadas | 7.247,88 | 14.715,20 | Contrato y registro de cierres avisados |
+| Software / hosting | Libro de reparto auditable: precio, comisión, guía y fondo de conservación | 7.720,92 | 16.517,20 | Contrato y libro de reparto verificable |
+| Software / hosting | Hosting, seguridad, integración del canal de pago legal probado y soporte | 4.950,72 | 12.165,20 | Facturas del proveedor y prueba de transferencia pequeña legal |
+| Campo / logística | Levantamiento de sitios piloto: capacidad, accesos y línea base de visitación e ingresos | 5.104,80 | 11.745,60 | Informe de línea base por sitio |
+| Campo / logística | Instalación de puntos de control QR y señalización en los sitios | 4.424,40 | 12.628,80 | Acta de instalación con fotos por sitio |
+| Campo / logística | Operación piloto en temporada y auditoría de reparto en sitio | 5.389,20 | 15.292,80 | Libro de reservas/reparto y parte de auditoría |
+| Campo / logística | Ajustes de cupo con ECOCIENZAP/operadora propuesta y medición de demanda real | 3.081,60 | 8.332,80 | Acta de ajuste de cupos y datos de demanda |
+| Formación | Formación y habilitación de guías locales según la norma aplicable y registro cuando aplique | 5.584,14 | 11.728,80 | Lista de asistencia, habilitaciones y registro |
+| Formación | Interpretación del humedal, idiomas y atención al visitante | 3.990,06 | 9.806,40 | Temario, asistencia y evaluación práctica |
+| Formación | Formación de operadores en panel de capacidad, QR y libro de reparto | 3.593,16 | 7.729,20 | Lista de asistencia y evaluación en sistema |
+| Formación | Salvaguardas: seguridad del visitante, cierres y no desplazamiento de guías existentes | 3.032,64 | 6.735,60 | Protocolo firmado y lista de asistencia |
+| Comunidad | Estipendios de enlace comunitario en los sitios piloto | 5.235,84 | 12.326,40 | Nómina de estipendios e informes de enlace |
+| Comunidad | Turnos transparentes de guías y mecanismo de quejas también fuera de línea | 3.235,68 | 6.841,60 | Turnos publicados y registro de quejas |
+| Comunidad | Consulta pública de reglas del fondo de conservación y publicación de su porcentaje | 3.144,96 | 6.486,40 | Actas de consulta y porcentaje publicado |
+| Comunidad | Materiales de visita responsable y devolución de resultados a las comunidades | 2.783,52 | 6.345,60 | Factura, ejemplares y acta de devolución |
+| MRV / evaluación | Línea base de visitación, ingresos a guías y reparto actual | 2.985,12 | 5.848,80 | Informe de línea base con método |
+| MRV / evaluación | Auditoría independiente del reparto precio/comisión/guía/fondo (propuesta, no confirmada) | 3.151,44 | 7.327,20 | Contrato del auditor e informe de auditoría |
+| MRV / evaluación | Medición de sobrecupo, cierres avisados y reservas digitales sobre el total | 2.210,76 | 5.078,40 | Datos del panel y registro QR |
+| MRV / evaluación | Evaluación final y modelo de comisión/fondo para el año 2 | 2.452,68 | 5.745,60 | Informe final y modelo con supuestos marcados |
+| Administración (PMC ejecutor) | Contabilidad, contratos, nómina y libro de gastos separado del libro de reparto | 3.466,80 | 7.294,00 | Libro de gastos y conciliaciones bancarias |
+| Administración (PMC ejecutor) | Oficina, comunicaciones y gastos bancarios del proyecto | 2.192,40 | 4.716,00 | Facturas y estados bancarios |
+| Administración (PMC ejecutor) | Compras, cotizaciones e inventario de equipos QR/señalización con n.º de serie | 1.932,30 | 4.528,00 | Expedientes de compra e inventario firmado |
+| Administración (PMC ejecutor) | Informes al financista, tablero de seguimiento y archivo de evidencias | 1.408,50 | 3.462,00 | Informes enviados y registro de publicación |
+| Contingencia | Reserva para cambio de canal de pago o dictamen legal adicional si aparece un nexo prohibido | 2.625,84 | 5.484,80 | Dictamen y aprobación escrita previa |
+| Contingencia | Reserva para reposición de lectores QR y señalización dañada | 1.773,36 | 4.075,20 | Acta de daño y aprobación escrita |
+| Contingencia | Reserva para cierre prolongado de un sitio por clima o fauna | 1.524,96 | 3.622,40 | Acta de cierre y aprobación escrita |
+| Contingencia | Reserva para ajustes de cupo y demanda distinta de la supuesta | 1.275,84 | 2.817,60 | Datos de demanda y aprobación escrita |
+| **Total** |  | **180.000,00** | **400.000,00** |  |
+
+Notas de control del gasto:
+
+- Cifras *supuesto* de nota conceptual, no cotización: antes de desembolsar cada tramo se presenta la cotización final por subpartida y, si difiere, se ajusta el alcance o se pide aprobación escrita; nunca se gasta por encima de lo aprobado sin esa aprobación.
+- La comisión de agencia/fiduciaria queda fuera de estas cifras y se añade encima según la ruta de financiamiento que se acuerde; no está escondida en ninguna subpartida.
+- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del financista y con la evidencia indicada en la tabla.
+- El saldo no gastado al cierre se devuelve al financista o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
+- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el financista puede revisar.
+- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el financista antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
+- Contraparte, verificador independiente y auditor se citan siempre como propuestos, no confirmados: ningún socio ni compromiso se da por hecho en estas cifras.
+
+### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+
+El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales del proyecto. El primer tramo se libera contra el acuerdo firmado y el plan de la Fase 0 aprobado; cada tramo siguiente solo se libera cuando el hito de la fase anterior está verificado con la evidencia de la tabla, y el último tramo queda retenido contra el cierre verificado. Sin hito verificado no hay siguiente tramo.
+
+| Tramo | Hito verificable | Evidencia que lo prueba | % | Bajo (USD) | Alto (USD) |
+|---|---|---|---:|---:|---:|
+| Tramo 1 — Fase 0 (meses 1–3) | Legalidad antes que producto: dictamen cubano y, si hay cualquier nexo con EE. UU., dictamen OFAC; cupos de capacidad de carga del plan de manejo, operadora autorizada identificada y canal de pago probado con una transferencia pequeña legal. Sin esto no se construye venta. | Dictámenes, cupos documentados, identificación de operadora propuesta y prueba del canal de pago | 14,35 % | 25.830,00 | 57.400,00 |
+| Tramo 2 — Fase 1 (meses 3–7) | Piloto en 2 sitios: reservas con cupos y QR operando, panel de capacidad, libro de reparto auditable, guías formados/habilitados y reglas de visita firmadas; o informe de bloqueo documentado si la legalidad no lo permite. | Sistema en operación verificable, libro de reparto, habilitaciones de guías y reglas firmadas (o informe de bloqueo) | 32,48 % | 58.464,00 | 129.920,00 |
+| Tramo 3 — Fase 2 (meses 7–10) | Operación y auditoría: temporada operada sin sobrecupos, auditoría independiente del reparto entregada, ajustes de cupo acordados y demanda real medida contra la línea base. | Datos de panel/QR, informe de auditoría de reparto y acta de ajuste de cupos | 28,91 % | 52.038,00 | 115.640,00 |
+| Tramo 4 — Fase 3 (meses 10–12) | Escala condicionada: solo con demanda medida, reparto auditado y legalidad intacta se pasa a 4–5 sitios en el escenario alto; si no, se consolida el piloto y no se gasta la escala. | Acta de decisión de escala con demanda y auditoría, y registro de sitios activos con cupos/QR | 14,26 % | 25.668,00 | 57.040,00 |
+| Tramo 5 — Cierre | Cierre verificado: evaluación final e informe de visitación, ingresos y reparto entregados, modelo de comisión/fondo del año 2 con supuestos marcados, traspaso del sistema e inventario firmados y saldo no gastado devuelto o reasignado solo con aprobación escrita. | Evaluación final, informe de reparto, acta de traspaso y conciliación final | 10,00 % | 18.000,00 | 40.000,00 |
+| **Total** |  |  | **100,00 %** | **180.000,00** | **400.000,00** |
+
+Plan de seguimiento cercano del financista:
+
+- **Tablero público de seguimiento, actualizado mensualmente:** presupuesto frente a ejecutado por cada subpartida de la sección 11.1, semáforo de hitos de los cinco tramos, KPIs del proyecto (sitios activos con cupos/QR (2/4–5), reservas digitales sobre el total piloto (meta 60 % [Supuesto]), ingresos a guías trazables en el sistema (100 %), porcentaje a conservación publicado y transferido (100 % de lo prometido) y sobrecupos/cierres sin aviso (0)) y documentos y fotos de evidencia, con la privacidad protegida y los datos sensibles (datos personales de visitantes y guías y datos comerciales de la operadora propuesta) fuera del tablero público o agregados.
+- **Informe mensual breve al financista:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
+- **Llamada trimestral** con el financista para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el financista), con informes compartidos íntegros con el financista.
+- **Visita de medio término y visita de cierre propuestas** (una visita a un sitio piloto en operación, con lectura de QR y libro de reparto del día), más un **recorrido virtual mensual** por el tablero y la evidencia del mes para quien no pueda viajar.
+- **Libro completo de gastos visible para el financista**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al financista en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
+
 ## 12. Sostenibilidad e ingresos
 
 Recurrente USD 30.000–65.000/año cubierto por comisión de reserva est. 5–10 % más porcentaje a conservación (referencia histórica Sian Ka'an: 5 % según GEF; no es promesa para Zapata). Punto de equilibrio = recurrente / (comisión media por reserva): debe calcularse con visitación y precio reales antes de firmar. Ejemplo solo ilustrativo [Supuesto]: a 10.000 reservas/año, el coste del primer año sería USD 18–40/reserva; sin cifra real no se usa para decidir. Fondo de conservación con reglas, auditoría y publicación trimestral.

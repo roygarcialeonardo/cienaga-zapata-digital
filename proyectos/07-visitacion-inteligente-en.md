@@ -101,6 +101,86 @@ Verified sum: the nine lines add up exactly to the published range. USD 90,000�
 
 Co-financing: 15–30 % plausible in kind/CUP (already-employed staff, premises, vehicles/boats, existing data, community time valued with method), with no documented signed commitment. Do not promise counterpart foreign-currency cash without a letter.
 
+### 11.1 Every cent: budget by sub-line (low and high scenarios)
+
+Ciénaga de Zapata is a Ramsar wetland and Biosphere Reserve that receives visitors without fine-grained caps per site or transparent benefit-sharing: visitation can thus damage the site and leave little for those who guide. This project puts the cap before the sale and makes every booking auditable: how much the visitor paid, how much reached the local guide and how much entered the conservation fund. Every cent of the funder's money is broken down here by sub-line with its evidence, so legality, caps and sharing can be checked before a single booking is sold, without having to take it on trust.
+
+The table breaks the nine already-published lines down into concrete sub-lines of this project. The amounts, to the cent, add up exactly to each line and to the already-published low and high totals; not one cent is added to or taken from the budget in section 11.
+
+| Line | Sub-line | Low (USD) | High (USD) | Evidence of expenditure |
+|---|---|---:|---:|---|
+| Personnel | Legality and authorised-operator coordination (legal opinions, management plan, payment channel) | 15,373.80 | 28,760.40 | Contract, legal opinions and monthly report |
+| Personnel | Carrying-capacity and ecotourism specialist (caps per site/time slot and closure rules) | 14,482.80 | 27,442.80 | Contract, signed caps study and payroll |
+| Personnel | Product and bookings manager (pilot, panel and sharing ledger) | 13,154.40 | 28,706.40 | Contract, booking register and payroll |
+| Personnel | Guides and benefit-sharing officer (rosters, licensing and traceable payments) | 10,989.00 | 23,090.40 | Contract, published rosters and payroll |
+| Equipment / sensors | Tablets and QR readers for site access-control points | 6,235.20 | 15,489.60 | Invoice, serial number and per-site handover record |
+| Equipment / sensors | Light signage of caps, time slots and closures at pilot sites | 4,712.40 | 13,214.40 | Invoice, installed photo and location |
+| Equipment / sensors | Guide equipment: radios, first-aid kits and interpretation material | 4,044.60 | 11,443.20 | Invoice and inventory per guide/site |
+| Equipment / sensors | Offline connectivity, batteries, spares and delivery to site | 3,007.80 | 7,852.80 | Purchase/freight invoice and receipt record |
+| Software / hosting | Offline-tolerant booking engine with caps per site/time slot and access QR | 12,480.48 | 24,602.40 | Contract, acceptance record and deployed version |
+| Software / hosting | Capacity panel and weather/wildlife closure rules with notice to affected bookings | 7,247.88 | 14,715.20 | Contract and register of notified closures |
+| Software / hosting | Auditable sharing ledger: price, commission, guide and conservation fund | 7,720.92 | 16,517.20 | Contract and verifiable sharing ledger |
+| Software / hosting | Hosting, security, integration of the tested legal payment channel and support | 4,950.72 | 12,165.20 | Provider invoices and small legal test-transfer record |
+| Fieldwork / logistics | Pilot-site survey: capacity, access and baseline of visitation and income | 5,104.80 | 11,745.60 | Per-site baseline report |
+| Fieldwork / logistics | Installation of QR control points and signage at the sites | 4,424.40 | 12,628.80 | Installation record with per-site photos |
+| Fieldwork / logistics | Pilot operation in season and on-site sharing audit | 5,389.20 | 15,292.80 | Booking/sharing ledger and audit report |
+| Fieldwork / logistics | Cap adjustments with ECOCIENZAP/proposed operator and measurement of real demand | 3,081.60 | 8,332.80 | Cap-adjustment record and demand data |
+| Training | Training and licensing of local guides under the applicable rule and registration where it applies | 5,584.14 | 11,728.80 | Attendance list, licences and register |
+| Training | Wetland interpretation, languages and visitor care | 3,990.06 | 9,806.40 | Syllabus, attendance and practical assessment |
+| Training | Operator training in the capacity panel, QR and sharing ledger | 3,593.16 | 7,729.20 | Attendance list and in-system assessment |
+| Training | Safeguards: visitor safety, closures and non-displacement of existing guides | 3,032.64 | 6,735.60 | Signed protocol and attendance list |
+| Community | Community-liaison stipends at the pilot sites | 5,235.84 | 12,326.40 | Stipend payroll and liaison reports |
+| Community | Transparent guide rosters and grievance mechanism also offline | 3,235.68 | 6,841.60 | Published rosters and complaint register |
+| Community | Public consultation on conservation-fund rules and publication of its percentage | 3,144.96 | 6,486.40 | Consultation minutes and published percentage |
+| Community | Responsible-visitation materials and report-back of results to communities | 2,783.52 | 6,345.60 | Invoice, copies and report-back record |
+| MRV / evaluation | Baseline of visitation, guide income and current sharing | 2,985.12 | 5,848.80 | Baseline report with method |
+| MRV / evaluation | Independent audit of price/commission/guide/fund sharing (proposed, not confirmed) | 3,151.44 | 7,327.20 | Auditor contract and audit report |
+| MRV / evaluation | Measurement of over-capacity, notified closures and digital bookings over the total | 2,210.76 | 5,078.40 | Panel data and QR register |
+| MRV / evaluation | Final evaluation and commission/fund model for year 2 | 2,452.68 | 5,745.60 | Final report and model with marked assumptions |
+| Administration (executor PMC) | Accounting, contracts, payroll and expense ledger separate from the sharing ledger | 3,466.80 | 7,294.00 | Expense ledger and bank reconciliations |
+| Administration (executor PMC) | Project office, communications and bank charges | 2,192.40 | 4,716.00 | Invoices and bank statements |
+| Administration (executor PMC) | Procurement, quotations and inventory of QR/signage equipment with serial numbers | 1,932.30 | 4,528.00 | Procurement files and signed inventory |
+| Administration (executor PMC) | Funder reports, monitoring dashboard and evidence archive | 1,408.50 | 3,462.00 | Reports sent and publication log |
+| Contingency | Reserve for a payment-channel change or additional legal opinion if a prohibited nexus appears | 2,625.84 | 5,484.80 | Legal opinion and prior written approval |
+| Contingency | Reserve to replace QR readers and damaged signage | 1,773.36 | 4,075.20 | Damage record and written approval |
+| Contingency | Reserve for a prolonged site closure due to weather or wildlife | 1,524.96 | 3,622.40 | Closure record and written approval |
+| Contingency | Reserve for cap adjustments and demand different from that assumed | 1,275.84 | 2,817.60 | Demand data and written approval |
+| **Total** |  | **180,000.00** | **400,000.00** |  |
+
+Expenditure-control notes:
+
+- Figures are concept-note *assumptions*, not a quotation: before each tranche is disbursed, the final quotation per sub-line is presented and, if it differs, scope is adjusted or written approval is requested; nothing is spent above what was approved without that approval.
+- The agency/fiduciary fee is outside these figures and is added on top according to the financing route agreed; it is not hidden in any sub-line.
+- Contingency is not a free pool: it is used only, sub-line by sub-line, with the funder's prior written approval and with the evidence shown in the table.
+- Any unspent balance at closure is returned to the funder or reallocated only with its written approval; it is not absorbed into running costs without a trace.
+- Every expense is recorded with a unique code, date, supplier, invoice or receipt, contract where applicable, proof of payment, exchange rate applied if the expense is in CUP, serial number and location of assets purchased, and the name of who approved it. That record is the complete expense ledger the funder can review.
+- Purchases are made with competitive quotations according to the threshold to be agreed with the funder before the first disbursement [threshold to be agreed]; above that threshold, the quotations received and the selection criterion are kept in the procurement file.
+- Counterpart, independent verifier and auditor are always cited as proposed, not confirmed: no partner or commitment is taken for granted in these figures.
+
+### 11.2 Milestone-based disbursements and close funder monitoring
+
+The money is not handed over at once or against promises: it is disbursed in five tranches tied to the project's real phases. The first tranche is released against the signed agreement and the approved Phase 0 plan; each subsequent tranche is released only when the previous phase's milestone is verified with the evidence in the table, and the last tranche is retained against verified closure. Without a verified milestone there is no next tranche.
+
+| Tranche | Verifiable milestone | Evidence that proves it | % | Low (USD) | High (USD) |
+|---|---|---|---:|---:|---:|
+| T1 — Phase 0 (months 1–3) | Legality before product: Cuban legal opinion and, if there is any US nexus, OFAC opinion; management-plan carrying-capacity caps, authorised operator identified and payment channel tested with a small legal transfer. Without this, no sales system is built. | Legal opinions, documented caps, identification of the proposed operator and payment-channel test | 14.35 % | 25,830.00 | 57,400.00 |
+| T2 — Phase 1 (months 3–7) | Pilot at 2 sites: capped QR bookings operating, capacity panel, auditable sharing ledger, guides trained/licensed and visit rules signed; or a documented blocking report if legality does not allow it. | Verifiable operating system, sharing ledger, guide licences and signed rules (or blocking report) | 32.48 % | 58,464.00 | 129,920.00 |
+| T3 — Phase 2 (months 7–10) | Operation and audit: season operated without over-capacity, independent sharing audit delivered, cap adjustments agreed and real demand measured against the baseline. | Panel/QR data, sharing-audit report and cap-adjustment record | 28.91 % | 52,038.00 | 115,640.00 |
+| T4 — Phase 3 (months 10–12) | Conditional scale-up: only with measured demand, audited sharing and legality intact does it move to 4–5 sites in the high scenario; if not, the pilot is consolidated and the scale-up is not spent. | Scale-up decision record with demand and audit, and register of active sites with caps/QR | 14.26 % | 25,668.00 | 57,040.00 |
+| T5 — Closure | Verified closure: final evaluation and report on visitation, income and sharing delivered, year-2 commission/fund model with marked assumptions, system and inventory handover signed and unspent balance returned or reallocated only with written approval. | Final evaluation, sharing report, handover record and final reconciliation | 10.00 % | 18,000.00 | 40,000.00 |
+| **Total** |  |  | **100.00 %** | **180,000.00** | **400,000.00** |
+
+Close funder-monitoring plan:
+
+- **Public monitoring dashboard, updated monthly:** budget versus actuals for every sub-line in section 11.1, a traffic light for the five tranche milestones, the project KPIs (active sites with caps/QR (2/4–5), digital bookings over the pilot total (target 60% [Assumption]), guide income traceable in the system (100%), conservation percentage published and transferred (100% of what was promised) and over-capacity/unannounced closures (0)) and evidence documents and photos, with privacy protected and sensitive data (personal data of visitors and guides and commercial data of the proposed operator) kept off the public dashboard or aggregated.
+- **Brief monthly report to the funder:** the month's spending by sub-line, milestones advanced or delayed, period KPIs, risks and decisions needing its approval; without a report, the next tranche is not requested.
+- **Quarterly call** with the funder to review the dashboard, deviations and upcoming milestones, with a brief record of agreements.
+- **Six-monthly independent verification and closure audit/evaluation** (proposed, not confirmed; verifier and auditor separate from the executor and to be agreed with the funder), with full reports shared with the funder.
+- **Proposed mid-term and closure visits** (a visit to a pilot site in operation, with QR reading and the day's sharing ledger), plus a **monthly virtual walkthrough** of the dashboard and the month's evidence for anyone who cannot travel.
+- **Complete expense ledger visible to the funder**, redacted only for privacy and security; the public sees sub-line aggregates on the dashboard, without personal or sensitive data.
+- **Deviation alerts with clear thresholds:** deviation greater than 10% in a sub-line, delay greater than 30 days on a milestone, KPI below 80% of the period target, and any safeguards or privacy incident notified to the funder within 72 hours. Each alert arrives with cause, impact and a proposed correction, not just the figure.
+- **If a milestone is not met:** automatic pause of the next disbursement, a correction plan presented within 15 days, reallocation of funds only with the funder's written approval and, if it is not corrected, orderly closure of the project with return of the unspent balance and handover of what has already been bought and documented.
+
 ## 12. Sustainability and income
 
 Recurrent USD 30,000–65,000/year covered by an estimated 5–10% booking commission plus conservation percentage (historical Sian Ka'an reference: 5% according to GEF; not a promise for Zapata). Break-even = recurrent / (average commission per reservation): must be calculated with real visitation and price before signing. Illustrative example only [Assumption]: at 10,000 reservations/year, first-year cost would be USD 18–40/reservation; without a real figure it is not used for decisions. Conservation fund with rules, audit and quarterly publication.

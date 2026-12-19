@@ -126,6 +126,75 @@ Method (marked assumptions): low/high is not the same project at another price, 
 
 **Cost and recurrent.** Personnel dominates: climate-finance specialist, economist/budget officer, ES/EN translator-editor and dashboard developer. MRV/evaluation: external profile review before submitting, cheap compared with a rejected note. Unit cost: USD 7,500–15,000 per diligence-ready master profile (12 at high) and USD 22,500–45,000 per submitted note (4 at high). Recurrent year 2+: USD 20,000–45,000/year (0.5 FTE + dashboard); paid by phase-2 readiness/enabling or a small transparent percentage on funds raised if the instrument allows; if it does not raise, it switches off.
 
+### 11.1 Every cent: budget by sub-line (low and high scenarios)
+
+The Ciénaga de Zapata does not lack projects worthy of financing; it lacks files a funder can diligence without redoing them each time, with every figure sourced, every partner lettered and every blocker declared on the cover. This window is not a fund and does not receive project money: it is the small machine that turns the portfolio into submittable notes in Spanish and English and protects its credibility. It is measured by notes submitted and funds raised, not by documents produced, and if it does not raise, it closes. The table below shows what each cent of that machine buys.
+
+| Line item | Sub-line | Low (USD) | High (USD) | Evidence of spend |
+|---|---|---:|---:|---|
+| Personnel | Climate-finance specialist: funder-specific formats and submission sequence | 15,637.86 | 24,278.40 | Contract, payroll and submitted-note registry |
+| Personnel | Economist/budget officer: summing line-item budgets and co-financing method | 10,145.52 | 20,296.80 | Versioned, cross-checked budget spreadsheets |
+| Personnel | ES/EN translator-editor: equivalent profiles and notes in both languages | 7,004.34 | 16,171.20 | Versioned ES/EN profiles with change control |
+| Personnel | Public dashboard and data-room developer with version control | 5,012.28 | 11,253.60 | Live dashboard/data room and version log |
+| Equipment / sensors | Work laptops for profiles, budgets and data room (with backup) | 2,307.42 | 6,093.36 | Invoice and serial number per device |
+| Equipment / sensors | Power backup and encrypted external storage for the evidence archive | 1,845.72 | 3,965.22 | Invoice and verified-backup log |
+| Equipment / sensors | Connectivity for dashboard, data room and due-diligence responses | 1,246.86 | 2,541.42 | Connectivity contract/invoices |
+| Software / hosting | Public ES/EN dashboard: status, amount requested, proposed counterpart and execution when it exists | 4,248.72 | 10,425.24 | Monthly archived live dashboard |
+| Software / hosting | Data room with version control, per-funder permissions and access log | 3,551.94 | 6,763.68 | Access and version log per document |
+| Software / hosting | Funder-format note generator from the single master profile | 2,829.96 | 4,669.56 | Generated notes cross-checked against the profile |
+| Software / hosting | Hosting, domain/certificates, backups and period support | 1,969.38 | 3,341.52 | Hosting invoices and backup log |
+| Fieldwork / logistics | Field verification of evidence, baselines and blockers per flagship project | 2,611.44 | 6,603.66 | Dated, sourced verification reports |
+| Fieldwork / logistics | Meetings with the proposed counterpart (not confirmed) and flagship communities | 1,699.38 | 3,573.36 | Minutes and attendance lists |
+| Fieldwork / logistics | Document management of letters, permits and submission acknowledgements | 1,089.18 | 2,422.98 | Letter/permit/acknowledgement registry |
+| Training | Training of 2 local people in profile and data-room maintenance | 3,076.56 | 6,963.84 | Syllabus, attendance and practical assessment |
+| Training | Editorial-rules training: source per figure, marked assumption, partner only with a letter | 2,460.96 | 4,531.68 | Published rules and cross-checked exercises |
+| Training | ES/EN guides and templates for master profile, note and diligence response | 1,662.48 | 2,904.48 | Delivered versioned guides/templates |
+| Community | Consultation with flagship-project communities on problem and blockers | 2,830.14 | 4,614.84 | Consultation minutes per project |
+| Community | Public feedback of profiles and dashboard in a format also accessible offline | 1,531.44 | 3,691.44 | Feedback material and delivery log |
+| Community | Public correction mechanism for detected figure or partner errors | 1,038.42 | 2,493.72 | Published correction log |
+| MRV / evaluation | External profile review before submitting (proposed, not confirmed) | 3,481.92 | 7,547.04 | Review report and applied corrections |
+| MRV / evaluation | Editorial audit: summing budget and source/date per figure in 100% of profiles | 2,265.84 | 4,083.84 | Editorial audit report per profile |
+| MRV / evaluation | External evaluation of notes, diligence time, errors and cost per note | 1,452.24 | 2,769.12 | Published evaluation report |
+| Administration (executor PMC) | Grant accounting, sub-line expense ledger and reconciliation | 2,307.42 | 5,222.88 | Expense ledger and monthly reconciliations |
+| Administration (executor PMC) | Contracts and procurement: quotes, awards and asset registry | 1,845.72 | 3,398.76 | Procurement file and inventory |
+| Administration (executor PMC) | Funder reports and publication of the window spending dashboard | 1,246.86 | 2,178.36 | Dated reports and archived dashboard |
+| Contingency | Reserve for an additional note or funder-required reformulation (written approval) | 1,886.76 | 3,076.56 | Funder requirement and written approval |
+| Contingency | Reserve for extra field verification of a critical blocker | 1,020.96 | 2,460.96 | Verification report and written approval |
+| Contingency | Reserve for urgent ES/EN translation/editing in a submission window | 692.28 | 1,662.48 | Submitted note and written approval |
+| **Total grant** | **Sum of all sub-lines** | **90,000.00** | **180,000.00** | **Matches the section 11 total** |
+
+- **Marked assumption:** every figure in this table is an *assumption* for a concept note, not a closed quote; before each tranche is disbursed, the final quote for the sub-lines that tranche funds is presented and any difference is reconciled in writing with the funder.
+- **Agency fee excluded:** the accredited/fiduciary agency fee is not included in these totals (see the method in section 11); if the funder charges it to the same envelope, it is added on top and shown as a separate line, never hidden inside a sub-line.
+- **Controlled contingency:** contingency is used only with the funder's prior written approval, for the approved sub-line and amount; what is not used is not spent by inertia.
+- **Unspent balance:** any unspent balance is returned to the funder or reallocated only with its written approval; no reallocation between line items is made by unilateral executor decision.
+- **Record of every expense:** each expense carries a unique code and is recorded with date, supplier, invoice/receipt, contract or order, proof of payment, exchange rate if applicable (with the declared rate), serial number and location of purchased assets, and who approved it; that record is the ledger the funder can review in full.
+- **Competitive procurement:** purchases are made with competitive quotes under the threshold agreed in writing with the funder before the first disbursement (proposed: at least three offers where the market allows), with the award recorded and conflicts of interest declared.
+- **Proposed counterpart and verifier, not confirmed:** no partner, counterpart or verifier named in this document is confirmed; each name is confirmed in writing (letter/agreement) before the tranche that needs it, and without that confirmation the tranche is not disbursed.
+
+### 11.2 Milestone-based disbursements and close funder follow-up
+
+Money is not handed over at once or against promises: it is disbursed in five tranches tied to the real phases of this document, and **no verified milestone means no next tranche**. Each tranche is released only when the evidence in the table is delivered and cross-checked; the percentage is the same in the low and high scenarios, and the amounts sum exactly to the published total.
+
+| Tranche | Verifiable milestone | Evidence that proves it | % | Low (USD) | High (USD) |
+|---|---|---|---:|---:|---:|
+| Tranche 1 · Phase 0 — Rules and starting truth (Month 1) | Published editorial rules (source/date per figure, marked assumptions, partner only with a letter, blocker on the cover), evidence and gap inventory, and selection of 3 flagships with the proposed counterpart (not confirmed). | Published rules, evidence inventory and flagship selection record. | 20 % | 18,000.00 | 36,000.00 |
+| Tranche 2 · Phase 1 — Flagship profiles and dashboard (Months 1–3) | Master profiles 01/03/12 ES/EN with summing budgets and scenarios, public dashboard and data room v1, prior external review and first 2 notes submitted as a target with recorded acknowledgement. | Versioned profiles, live dashboard/data room, external review report and submission acknowledgements. | 35 % | 31,500.00 | 63,000.00 |
+| Tranche 3 · Phase 2 — Full portfolio or consolidation (Months 3–5) | High: profiles for all 12 projects, full generator and 2 additional notes; low: due-diligence responses on the 2 notes, flagship letters and permits; 2 local people trained in profiles/data room. | Versioned ES/EN profiles, due-diligence Q&A log and training record for the 2 people. | 25 % | 22,500.00 | 45,000.00 |
+| Tranche 4 · Phase 3a — Evaluation (Month 6) | Proposed external evaluation (not confirmed): notes submitted, diligence time, errors detected and cost per note, published unvarnished. | External evaluation report and archived KPI dashboard. | 12 % | 10,800.00 | 21,600.00 |
+| Tranche 5 · Close-out — Handover or orderly closure (Month 6) | Continuity decision only with identified recurrent funding; otherwise closure with the complete archive handed to the proposed counterpart and documented knowledge with no single-person dependency. | Handover/closure record, archive inventory, proposed closing audit and reconciled balance. | 8 % | 7,200.00 | 14,400.00 |
+| **Total** | **Five tranches, five verification gates** | **Evidence cross-checked before each disbursement** | **100 %** | **90,000.00** | **180,000.00** |
+
+**Close follow-up plan** (counterpart and verifier always proposed, not confirmed, until confirmed in writing):
+
+- **Monthly public dashboard:** budget versus executed by sub-line (the same codes as table 11.1), milestone traffic light per tranche, project KPIs (diligence-ready master profiles ES/EN, notes submitted with recorded acknowledgement, profiles with summing budgets and a source per figure, due-diligence response time, 24-month leverage and figure/partner errors after submitting) and evidence documents/photos, with privacy and sensitive data protected: no internal document, personal data or live negotiation is published; the dashboard shows status, amount requested and proposed counterpart, with no invented logos or partners. The dashboard is updated monthly and archived with its date, so any change is visible and history is not rewritten.
+- **Brief monthly report to the funder:** one or two pages with the month's spending by sub-line, milestone in progress, period KPIs, deviations and decisions needing its approval; no filler.
+- **Quarterly call** with the funder (and the proposed counterpart, not confirmed, once confirmed in writing) to review the traffic light, risks and the next tranche, with brief minutes.
+- **Semi-annual independent verification and closing audit/evaluation** (proposed, not confirmed): the verifier/auditor is named in writing before the first disbursement, has access to the full ledger and its report is published in aggregated form.
+- **Visits and virtual tour:** proposed mid-term and closing visits (not confirmed), plus a monthly recorded/archived virtual tour so the funder sees progress without waiting for the report.
+- **Full ledger versus public aggregates:** the funder sees the complete expense ledger by sub-line —with applicable privacy/security redactions— and can request the invoice, contract or photo behind any code; the public sees the same totals aggregated by sub-line, with no personal data or sensitive locations.
+- **Deviation alerts with clear thresholds:** deviation greater than 10% in a sub-line versus budget, delay greater than 30 days on a milestone, KPI below 80% of the period target, or any safeguards/privacy incident, notified to the funder within 72 hours at most. Each alert carries cause, cost/time impact and a corrective proposal.
+- **If a milestone is not met:** automatic pause of the next disbursement (no verified milestone, no next tranche), corrective plan presented within 15 days, fund reallocation only with the funder's written approval and, if not corrected within the agreed period, orderly closure with return of the unspent balance and handover of the archive and asset inventory.
+
 ## 12. Sustainability and income
 
 - Phase-2 readiness/enabling or a transparent percentage on funds raised only if the instrument allows and it is published.

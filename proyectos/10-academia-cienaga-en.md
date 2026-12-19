@@ -125,6 +125,81 @@ Method (marked assumptions): low/high is not the same project at another price, 
 
 **Cost and recurrent.** Personnel/training is the bulk: trainers, Spanish curriculum design and certification. Equipment: classroom, offline LMS server, solar backup and practice kits. Community: transport/food scholarships. Unit cost: USD 600–1,500 per graduate (200 at high) and USD 1,000–2,500 per local job placement if the 60% target is met; publish 6-month placement, not just graduates. Recurrent: USD 25,000–55,000/year per cohort; paid by fees from hiring operators, training services to other projects and phase-2 cooperation. Local student fees: not counted on.
 
+### 11.1 Every cent: budget by sub-line (low and high scenarios)
+
+The Ciénaga de Zapata needs local trades that sustain its conservation and its economy: licensed guides, technicians who maintain sensors and solar systems, people who collect quality data/GIS and entrepreneurs who can cost a service. Without that local capacity, every portfolio project imports labour or switches off when the grant ends. This academy does not sell courses or diplomas: it buys verifiable local job placement, with certification by whoever truly certifies and measurement at six months. The table below shows what each cent buys and with what evidence it is checked.
+
+| Line item | Sub-line | Low (USD) | High (USD) | Evidence of spend |
+|---|---|---:|---:|---|
+| Personnel | Academic coordination and liaison with employers and the proposed certifying entity (not confirmed) | 14,893.20 | 28,324.80 | Contract, payroll and employer minutes |
+| Personnel | Trainers for guides, sensors/solar, data/GIS and entrepreneurship by track | 9,662.40 | 23,679.60 | Contracts, syllabi and session log |
+| Personnel | Spanish curriculum designer and certification/selection lead | 6,670.80 | 18,866.40 | Published curricula and selection criteria |
+| Personnel | Job-placement mentor and 6-month follow-up officer | 4,773.60 | 13,129.20 | Mentoring log and aggregated follow-up |
+| Equipment / sensors | Classroom: furniture, board/screen, efficient lighting and classroom solar backup | 6,145.44 | 20,331.00 | Invoice, photo and installation record with serial numbers |
+| Equipment / sensors | Offline LMS server, classroom local network and practice tablets/laptops | 4,940.88 | 11,083.50 | Invoice, serial numbers and offline LMS test |
+| Equipment / sensors | Sensor and solar practice kits: multimeters, clamp meters, controllers and bench batteries | 3,388.56 | 8,064.00 | Kit inventory and use log per cohort |
+| Equipment / sensors | GIS/field kits: GPS units, compasses, practice binoculars and safety gear | 2,325.12 | 5,521.50 | Serial-number inventory and checkout log |
+| Software / hosting | Offline Spanish LMS: installation, track content and backups | 4,046.40 | 11,169.90 | Contract, installed version and acceptance record |
+| Software / hosting | Student, attendance, scholarship and certification registry with role-based access | 3,382.80 | 7,246.80 | Aggregated registry and access audit |
+| Software / hosting | Job board and 6-month placement follow-up | 2,695.20 | 5,003.10 | Published job board and aggregated placement report |
+| Software / hosting | Hosting of the public cohort dashboard and period technical support | 1,875.60 | 3,580.20 | Hosting invoices and archived dashboard |
+| Fieldwork / logistics | Authorised field practice in wetland/protected area: transport and permits | 5,421.60 | 12,071.40 | Permit, participant list and practice record |
+| Fieldwork / logistics | Employer visits and workplace placement supervision | 2,955.60 | 9,705.30 | Visit records and employer assessment |
+| Fieldwork / logistics | Labour-demand survey: operators, institutions and portfolio projects | 2,150.40 | 6,656.10 | Demand report and employer letters |
+| Fieldwork / logistics | Transport of kits and materials between classroom and practice sites | 1,472.40 | 4,567.20 | Delivery notes and in-transit inventory log |
+| Training | Track delivery (2 low, 4 high) with assessed practice | 7,943.04 | 16,185.60 | Syllabi, attendance and practical assessments |
+| Training | Training of local trainers so the academy does not depend on outsiders | 5,153.28 | 13,531.20 | Syllabus and trainer assessment |
+| Training | Certification fees and process before the proposed competent entity (not confirmed) | 3,557.76 | 10,780.80 | Certification receipts and graduate registry |
+| Training | Spanish materials, trade guides and practical exams per track | 2,545.92 | 7,502.40 | Delivered materials and exam records |
+| Community | Transport scholarships for women and youth from remote communities | 3,072.72 | 9,487.80 | Scholarship log per cohort and proof of payment |
+| Community | Food scholarships during classroom and practice days | 2,470.44 | 5,172.30 | Per-day log and receipts |
+| Community | Outreach and selection under published equity criteria | 1,694.28 | 3,763.20 | Call, criteria and aggregated selection list |
+| Community | Safeguards: consent, child protection if applicable and complaint mechanism | 1,162.56 | 2,576.70 | Signed protocols and aggregated complaint log |
+| MRV / evaluation | Proposed independent evaluation (not confirmed): placement, not just graduates | 1,618.56 | 6,205.50 | Published report with method |
+| MRV / evaluation | 6-month placement and remaining-in-territory follow-up | 1,353.12 | 4,026.00 | Aggregated 6-month report |
+| MRV / evaluation | Calculation and publication of cost per graduate and per placement | 1,078.08 | 2,779.50 | Audited spreadsheet and dashboard |
+| MRV / evaluation | Verification of placement slots committed before enrolment | 750.24 | 1,989.00 | Cross-checked employer letters |
+| Administration (executor PMC) | Grant accounting, sub-line expense ledger and reconciliation | 2,710.80 | 5,487.00 | Expense ledger and monthly reconciliations |
+| Administration (executor PMC) | Classroom/kit procurement: quotes, awards and asset registry | 1,477.80 | 4,411.50 | Procurement file and inventory |
+| Administration (executor PMC) | Funder reports and public cohort/spending dashboard | 1,075.20 | 3,025.50 | Dated reports and archived dashboard |
+| Administration (executor PMC) | Office, communications and payroll/scholarship administration | 736.20 | 2,076.00 | Invoices and reconciled payroll/scholarships |
+| Contingency | Reserve for price/freight variation on kits and classroom solar backup (written approval) | 2,515.68 | 5,127.60 | Prior written approval and final invoice |
+| Contingency | Reserve for an extra short cohort only if written demand sustains it | 1,361.28 | 4,101.60 | Demand letters and written approval |
+| Contingency | Reserve for replacement of field-damaged practice kits | 923.04 | 2,770.80 | Damage report, written approval and serial number |
+| **Total grant** | **Sum of all sub-lines** | **120,000.00** | **300,000.00** | **Matches the section 11 total** |
+
+- **Marked assumption:** every figure in this table is an *assumption* for a concept note, not a closed quote; before each tranche is disbursed, the final quote for the sub-lines that tranche funds is presented and any difference is reconciled in writing with the funder.
+- **Agency fee excluded:** the accredited/fiduciary agency fee is not included in these totals (see the method in section 11); if the funder charges it to the same envelope, it is added on top and shown as a separate line, never hidden inside a sub-line.
+- **Controlled contingency:** contingency is used only with the funder's prior written approval, for the approved sub-line and amount; what is not used is not spent by inertia.
+- **Unspent balance:** any unspent balance is returned to the funder or reallocated only with its written approval; no reallocation between line items is made by unilateral executor decision.
+- **Record of every expense:** each expense carries a unique code and is recorded with date, supplier, invoice/receipt, contract or order, proof of payment, exchange rate if applicable (with the declared rate), serial number and location of purchased assets, and who approved it; that record is the ledger the funder can review in full.
+- **Competitive procurement:** purchases are made with competitive quotes under the threshold agreed in writing with the funder before the first disbursement (proposed: at least three offers where the market allows), with the award recorded and conflicts of interest declared.
+- **Proposed counterpart and verifier, not confirmed:** no partner, counterpart or verifier named in this document is confirmed; each name is confirmed in writing (letter/agreement) before the tranche that needs it, and without that confirmation the tranche is not disbursed.
+
+### 11.2 Milestone-based disbursements and close funder follow-up
+
+Money is not handed over at once or against promises: it is disbursed in five tranches tied to the real phases of this document, and **no verified milestone means no next tranche**. Each tranche is released only when the evidence in the table is delivered and cross-checked; the percentage is the same in the low and high scenarios, and the amounts sum exactly to the published total.
+
+| Tranche | Verifiable milestone | Evidence that proves it | % | Low (USD) | High (USD) |
+|---|---|---|---:|---:|---:|
+| Tranche 1 · Phase 0 — Demand and certification (Months 1–3) | Employer letters with placements and profiles for ≥70% of the cohort, agreement with the proposed certifying entity (not confirmed), published curricula and selection criteria; no course opens without demand and a certifier. | Employer letters, proposed certification agreement, published curricula and criteria. | 15 % | 18,000.00 | 45,000.00 |
+| Tranche 2 · Phase 1 — Classroom and first cohort (Months 3–7) | Offline classroom with LMS and kits installed, trainers trained, first 2 tracks delivered with authorised field practice and transport/food scholarships operating with recorded attendance. | Installation records with serial numbers, disaggregated attendance, scholarship log and practical assessments. | 35 % | 42,000.00 | 105,000.00 |
+| Tranche 3 · Phase 2 — Placements and insertion (Months 7–10) | Employer placements completed, job board and entrepreneurship mentoring running; high scenario tracks 3 and 4; low scenario consolidation or a short second cohort if demand sustains it. | Placement agreements and records, job board and mentoring log. | 30 % | 36,000.00 | 90,000.00 |
+| Tranche 4 · Phase 3a — Certification and measurement (Months 10–12) | Graduates certified by the competent entity (target 100 low / 200 high, ≥30% women) and a 6-month placement follow-up instrument with a named owner, even after the grant closes. | Disaggregated certification registry and follow-up instrument with owner. | 12 % | 14,400.00 | 36,000.00 |
+| Tranche 5 · Close-out — Evaluation and transfer (Month 12) | Proposed independent evaluation (not confirmed), published cost per graduate and per placement, and a next-cohort decision only with identified recurrent funding. | Evaluation report, proposed closing audit, classroom/kit inventory and reconciled balance. | 8 % | 9,600.00 | 24,000.00 |
+| **Total** | **Five tranches, five verification gates** | **Evidence cross-checked before each disbursement** | **100 %** | **120,000.00** | **300,000.00** |
+
+**Close follow-up plan** (counterpart and verifier always proposed, not confirmed, until confirmed in writing):
+
+- **Monthly public dashboard:** budget versus executed by sub-line (the same codes as table 11.1), milestone traffic light per tranche, project KPIs (graduates certified by a competent entity, women among graduates, local job placement at 6 months, placement slots committed before enrolment, cost per graduate/per placement and remaining in the territory) and evidence documents/photos, with privacy and sensitive data protected: no student personal data are published; the dashboard shows aggregated cohorts and placement only as percentages. The dashboard is updated monthly and archived with its date, so any change is visible and history is not rewritten.
+- **Brief monthly report to the funder:** one or two pages with the month's spending by sub-line, milestone in progress, period KPIs, deviations and decisions needing its approval; no filler.
+- **Quarterly call** with the funder (and the proposed counterpart, not confirmed, once confirmed in writing) to review the traffic light, risks and the next tranche, with brief minutes.
+- **Semi-annual independent verification and closing audit/evaluation** (proposed, not confirmed): the verifier/auditor is named in writing before the first disbursement, has access to the full ledger and its report is published in aggregated form.
+- **Visits and virtual tour:** proposed mid-term and closing visits (not confirmed), plus a monthly recorded/archived virtual tour so the funder sees progress without waiting for the report.
+- **Full ledger versus public aggregates:** the funder sees the complete expense ledger by sub-line —with applicable privacy/security redactions— and can request the invoice, contract or photo behind any code; the public sees the same totals aggregated by sub-line, with no personal data or sensitive locations.
+- **Deviation alerts with clear thresholds:** deviation greater than 10% in a sub-line versus budget, delay greater than 30 days on a milestone, KPI below 80% of the period target, or any safeguards/privacy incident, notified to the funder within 72 hours at most. Each alert carries cause, cost/time impact and a corrective proposal.
+- **If a milestone is not met:** automatic pause of the next disbursement (no verified milestone, no next tranche), corrective plan presented within 15 days, fund reallocation only with the funder's written approval and, if not corrected within the agreed period, orderly closure with return of the unspent balance and handover of the archive and asset inventory.
+
 ## 12. Sustainability and income
 
 - Income from training for operators/projects that hire graduates, with published prices and exemption for local students.

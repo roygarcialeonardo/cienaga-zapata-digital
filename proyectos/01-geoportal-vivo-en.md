@@ -135,6 +135,80 @@ Direct beneficiaries: rangers and technicians of the territorial administration,
 
 Budgeting method (assumptions flagged). The low/high range **is not the same project at two prices: it is different scope** — fewer sites, fewer units of equipment, less coverage — with fixed costs spread over fewer units, so the low scenario is usually more expensive per unit of impact, and that is stated openly. Staff at intermediate project scales (*estimate*, to be validated with the agency and counterpart): coordinator USD 1,200–2,000/month, specialist USD 900–1,500, field technician USD 400–800, community stipend USD 100–300, international consultant USD 500–900/day only where local capacity does not exist. Equipment with a **delivered-on-site factor of +35–70%** over list price (*estimate*): freight, insurance, customs, internal transport to dispersed communities, installation in a saline environment, calibration and 10–15% spares. Administration 5–7% and contingency 4–6%. Agency fees are **not included** (GEF 9.5%; GEF Small Grants 4%; Adaptation Fund 8.5% + 9.5%) and are added on top according to the route. Plausible Cuban co-financing is in kind and in CUP (time of already-employed staff, premises, boats, existing data); it must be valued at each institution's real salary scale, declare the exchange rate used — at the official rate it is worth roughly 4.4 times more in USD than at the reported informal rate — and be headlined on the conservative basis. **None of that co-financing is on record as committed**: these are ranges to negotiate, not signed letters.
 
+### 11.1 Every cent: budget by sub-line (low and high scenarios)
+
+The Ciénaga de Zapata —a Ramsar site and Biosphere Reserve— cannot be managed or financed well with scattered, incompatible layers and no one responsible for updating them: every decision on mangrove, water, trails or communities pays for the initial survey again, and no one can prove what changed. This project turns that repeated cost into a shared, auditable asset: a single offline, governed map on which the portfolio's other projects build their data. The table below opens the budget down to sub-line level so that whoever finances it can check, before committing a cent, exactly what each amount buys and with what evidence it will later be proven.
+
+| Budget line | Sub-line | Low (USD) | High (USD) | Evidence of expenditure |
+|---|---|---:|---:|---|
+| Staff | Geoportal coordination and data governance (which layer is public, restricted or blurred, and who updates it) | 23,372.28 | 40,662.30 | Contracts, payroll and signed data-governance record |
+| Staff | GIS specialists: consolidation of the 8–10 priority layers (low) or 14–18 (high), with origin, date, scale and owner metadata | 20,130.12 | 35,021.70 | Versioned layer catalogue with complete metadata |
+| Staff | Development of the offline PWA for consultation/reporting, deferred synchronisation, public dashboard and API for projects 02, 03 and 04 | 16,593.84 | 28,869.40 | Repository, versioned releases and offline-use tests |
+| Staff | Field technicians who validate layers in communities and on trails and support first users | 8,303.76 | 14,446.60 | Georeferenced validation reports by site |
+| Equipment / sensors | Rugged GPS tablets for rangers and field teams, with cases, batteries and chargers | 6,530.40 | 17,777.20 | Invoices, serial numbers and handover record per device |
+| Equipment / sensors | Synchronisation points in communities/pilot sites: mini-PC or NAS, router, power backup and salinity protection | 4,933.80 | 13,430.90 | Installation photos, serial numbers and synchronisation log |
+| Equipment / sensors | Field GPS units, record cameras and spares (10–15%) for a saline environment | 3,448.80 | 9,388.40 | Asset inventory with location and custodian |
+| Equipment / sensors | Pilot-site satellite imagery and, only in the high scenario with state sponsorship and drone permits, authorised orthomosaics | 3,087.00 | 8,403.50 | Image licences and, if applicable, flight authorisations and delivered orthomosaics |
+| Software / hosting | Configuration and hardening of the offline PWA and deferred synchronisation | 10,998.72 | 20,049.75 | Acceptance records per release and fixed-defect log |
+| Software / hosting | Hosting (VPS), domain, certificates, off-site backups and uptime monitoring | 6,442.56 | 11,744.25 | Provider invoices and test-restore log for backups |
+| Software / hosting | Public aggregate dashboard, documented API and role-based access controls for restricted layers | 7,280.64 | 13,272.00 | Public URL, API documentation and access log |
+| Software / hosting | GIS tools, offline base maps, security testing and sensitive-data protection | 4,078.08 | 7,434.00 | Licences/test reports and closed-findings list |
+| Fieldwork / logistics | Travel to communities and trails to validate layers with local teams | 5,194.98 | 12,987.45 | Travel orders, GPS tracks and site reports |
+| Fieldwork / logistics | Boat and fuel for coastal and mangrove sites | 3,046.68 | 7,616.70 | Fuel receipts and boat logbook |
+| Fieldwork / logistics | Per diems and lodging for field validation teams | 2,446.92 | 6,117.30 | Expense settlements with attendees and dates |
+| Fieldwork / logistics | Local workshops to validate public/restricted layers, with minutes | 1,911.42 | 4,778.55 | Signed minutes and attendance lists |
+| Training | Training rangers and technicians in offline georeferenced consultation and reporting | 4,240.08 | 8,244.60 | Attendance lists and practical assessment per participant |
+| Training | Training layer administrators: metadata, versioning and update procedure | 2,935.44 | 5,707.80 | Supervised, logged update exercise |
+| Training | Spanish guides and manuals, printed and inside the PWA itself | 1,988.28 | 3,866.10 | Copies delivered and version published in the PWA |
+| Training | Training of trainers and refresher training before handover | 1,636.20 | 3,181.50 | Registry of trainers accredited by the proposed counterpart |
+| Community | Community representation on the data-governance committee | 2,553.30 | 4,964.75 | Committee minutes with recorded votes |
+| Community | Community consultations on what is published, what is blurred and what is not published | 2,811.60 | 5,467.00 | Minutes per community and publication agreements |
+| Community | Stipends for pilot local reporters who feed validated reports | 2,174.40 | 4,228.00 | Report log per person and signed payments |
+| Community | Grievance mechanism accessible on paper and digitally, with response deadlines | 1,460.70 | 2,840.25 | Grievance and response log (no personal data made public) |
+| MRV / evaluation | Use baseline: active actors, layers consulted and registry of decisions citing the geoportal | 2,447.10 | 4,758.25 | Baseline report with system data |
+| MRV / evaluation | Metadata and layer-quality audit before each release is published | 2,642.40 | 5,138.00 | Audit report per release with closed findings |
+| MRV / evaluation | Independent closing evaluation (proposed, not confirmed): scale, maintain or close | 2,815.20 | 5,474.00 | Report by the proposed independent evaluator |
+| MRV / evaluation | KPI dashboard and verification of alert/report update latency | 1,095.30 | 2,129.75 | Public dashboard and measured latency series |
+| Administration | Grant management and accounting: complete expense ledger by sub-line with unique codes | 5,314.68 | 10,334.10 | Expense ledger reconciled with bank and invoices |
+| Administration | Contracting and procurement with competitive quotes under the agreed threshold | 2,932.02 | 5,701.15 | Procurement files with compared quotes |
+| Administration | Project office, communications and bank charges | 2,317.14 | 4,505.55 | Invoices and bank statements |
+| Administration | Funder reports and updated due-diligence data room | 2,036.16 | 3,959.20 | Delivered reports and data-room access log |
+| Contingency | Reserve for price and freight variation on tablets and synchronisation points | 4,774.68 | 7,736.75 | Spent only with the funder's written approval; invoice and compared quote |
+| Contingency | Reserve to replace equipment damaged by salinity or power outages | 3,583.44 | 5,806.50 | Damage record, retired and replacement serial numbers |
+| Contingency | Reserve to extend field validation if a layer requires a second visit | 2,441.88 | 3,956.75 | Report justifying the visit and prior written approval |
+| **Total** |  | **180,000.00** | **350,000.00** |  |
+
+- The figures in this table are a concept-note *assumption*, shown to the cent so the sums can be checked, not quotations: before each tranche is disbursed, the final quotation for the sub-lines that tranche finances is presented, and any difference is explained in writing.
+- The fiduciary agency's fee, if the route requires one, sits outside this budget and is declared separately; it is not deducted from any sub-line without the funder's written approval.
+- Contingency is used only with the funder's prior written approval, sub-line by sub-line, with the evidence stated in the table. Any unspent balance is returned to the funder or reallocated only with their written approval; it is never absorbed silently.
+- Every expense is recorded in a single ledger with a unique code, date, supplier, invoice or receipt, contract or order, proof of payment, exchange rate applied if the expense is in CUP or another currency, serial number and location of purchased assets, and the name of who approved it. Without that complete record, the expense is not recognised as executed.
+- Procurement uses competitive quotes under a threshold agreed in writing with the funder before the first disbursement (number of quotes by amount, justified exceptions and publication of awards on the dashboard).
+- The counterpart, independent verifier and auditor cited in this document are always 'proposed, not confirmed' until a signed agreement exists; no partner or commitment is taken for granted in this table.
+
+### 11.2 Milestone-based disbursements and close funder follow-up
+
+The money is not handed over in advance or against promises: it is disbursed in five tranches, each released only when the previous milestone is verified with the stated evidence. No verified milestone, no next tranche.
+
+| Tranche | Verifiable milestone | Evidence that proves it | % | Low (USD) | High (USD) |
+|---|---|---|---:|---:|---:|
+| Tranche 1 — Phase 0 (Month 1) | Legal lead and proposed counterpart confirmed in writing; data governance and layer list agreed; consultation on publishable cartography answered; pilot sites and communities defined. No layer is published without data endorsement. | Signed agreements, data-governance record and official correspondence in the data room | 10 % | 18,000.00 | 35,000.00 |
+| Tranche 2 — Phase 1 (Months 1–3) | Version 0 working offline within 90 days: first priority layers with metadata, consultation/reporting PWA, public aggregate dashboard and first training completed. | Live demonstration/virtual tour, layer catalogue, dashboard URL and training lists | 30 % | 54,000.00 | 105,000.00 |
+| Tranche 3 — Phase 2 (Months 3–6) | Layers validated in communities and on trails; synchronisation points operating; in the high scenario, SMS/USSD reporting and orthomosaics only with sponsorship and permits, or a documented satellite alternative. | Site validation reports, synchronisation log and, if applicable, flight authorisations | 30 % | 54,000.00 | 105,000.00 |
+| Tranche 4 — Phase 3 (Months 6–9) | Documented API in use by other projects; operational handover to the proposed anchor institution with manuals and spares; recurrent-cost line identified in writing. | API documentation, handover record and delivered asset inventory | 20 % | 36,000.00 | 70,000.00 |
+| Tranche 5 — Closure | Independent closing evaluation delivered (proposed, not confirmed), expense audit reconciled and a documented decision to scale, maintain or close. | Evaluation/audit report and final reconciled expense ledger | 10 % | 18,000.00 | 35,000.00 |
+| **Total** |  |  | **100 %** | **180,000.00** | **350,000.00** |
+
+**Close follow-up plan.**
+
+- **Monthly public dashboard:** budget versus executed by sub-line (aggregates), traffic-light status of the five tranche milestones, project KPIs (validated layers published with metadata; monthly active institutional/community actors; update latency of validated alerts/reports; management decisions citing geoportal data; and sensitive-data exposure incidents (target: zero)) and progress documents/photographs, with privacy and sensitive data protected: sensitive species and infrastructure locations are never published precisely: the public sees aggregates and blurred coordinates, and access to restricted layers is logged by role.
+- **Brief monthly report to the funder** (maximum two pages plus the month's expense ledger): what was spent by sub-line, which milestone advanced, what deviated and what decision is needed. **Quarterly review call** with minutes and agreements.
+- **Semi-annual independent verification and closing audit/evaluation** (proposed, not confirmed): the proposed, not confirmed, verifier/auditor checks milestones, KPIs and a sample of expenses against invoices, assets and field results, and their report goes to the funder and is published in aggregate form.
+- **Proposed mid-term and closing visits** for the funder or their proposed verifier, plus a **monthly virtual tour** (live or date-stamped recorded video) of the financed sites and equipment, to see progress without relying only on reports.
+- **Full ledger visible:** the funder sees the complete expense ledger with its evidence, with only the necessary privacy and security redactions (personal data, sensitive coordinates); the public sees the same amounts aggregated by sub-line on the monthly dashboard. There is not one accounting for the funder and another for the public: there is a single ledger, at two levels of detail.
+
+- **Deviation alerts, with clear thresholds and notice without waiting for the monthly report:** deviation above 10% in a sub-line against the period budget; delay above 30 days on a milestone; KPI below 80% of the period target; and any safeguards or privacy incident, notified to the funder within a maximum of 72 hours of detection.
+- **If a milestone is not met:** the next disbursement pauses automatically —no verified milestone, no next tranche—; within 15 days a correction plan is presented with cause, cost and new date; any reallocation between sub-lines or tranches requires the funder's prior written approval; and if the plan does not correct the failure, an orderly closure follows: assets and data already created are protected, spending is audited and the unspent balance is returned.
+
 ## 12. Sustainability and income
 
 This is public infrastructure and is financed as such: initial grant plus operation by the anchor institution. Plausible own income, not promised as the base: a service fee from projects consuming the API and bespoke layers (projects 02, 03 and 04 already budget their own MRV and can pay for the service instead of duplicating a platform), and data services to regional programmes needing a Zapata baseline. The *estimated* recurrent cost of USD 28,000–55,000/year covers 0.5–1 data post, hosting and support, layer updates and tablet replacement. Proposed sustainability rule: if no written recurrent commitment exists by month 6, scope freezes at the low scenario and a maintainable asset is delivered, not a doomed platform.

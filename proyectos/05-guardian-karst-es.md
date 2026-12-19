@@ -101,6 +101,86 @@ Suma verificada: las nueve partidas suman exactamente el rango publicado. USD 1.
 
 Cofinanciamiento: 25–35 % plausible en especie/CUP (personal ya empleado, locales, vehículos/embarcaciones, datos existentes, tiempo comunitario valorado con método), sin compromiso firmado que conste. No prometer efectivo en divisas de la contraparte sin carta.
 
+### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+
+La Ciénaga de Zapata depende de un acuífero cársico costero donde el agua dulce flota sobre el agua salada: cuando una fuente se saliniza o una avería se conoce tarde, el daño ya llegó a los hogares, a las instituciones y a los ecosistemas que dependen de ese agua dulce en un sitio Ramsar y Reserva de la Biosfera. Este proyecto no financia promesas generales, sino una red comprobable de fuentes con responsable, puntos centinela calibrados y tiempos de respuesta publicados. Por eso cada centavo se presenta aquí desglosado por subpartida y con la evidencia que lo respalda: el financista no tiene que creerlo, puede verificarlo fuente a fuente, sensor a sensor y gasto a gasto.
+
+La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de este proyecto. Los importes, al centavo, suman exactamente cada partida y el total bajo y alto ya publicados; no se añade ni se quita un centavo del presupuesto aprobado en la sección 11.
+
+| Partida | Subpartida | Bajo (USD) | Alto (USD) | Evidencia del gasto |
+|---|---|---:|---:|---|
+| Personal | Coordinación del proyecto y gestión de permisos (expediente DL 16/2020, enlace INRH/CAM) | 17.623,20 | 33.497,10 | Contrato, nómina y informe mensual de hitos |
+| Personal | Especialista en hidrogeología y calidad del agua (diseño de centinelas, umbrales y muestreo) | 15.579,20 | 30.899,70 | Contrato, productos técnicos firmados y nómina |
+| Personal | Técnicos de campo para inventario fuente a fuente, instalación y calibración | 14.201,60 | 34.608,60 | Contrato, hojas de ruta por fuente y nómina |
+| Personal | Gestor de datos y del tablero municipal (registro, roles y publicación de tiempos) | 8.596,00 | 17.994,60 | Contrato, registro de publicación y nómina |
+| Equipos / sensores | Loggers de conductividad/salinidad de los puntos centinela, con telemetría en el escenario alto | 12.364,80 | 39.560,85 | Factura, n.º de serie, foto de instalación y acta de entrega |
+| Equipos / sensores | Medidores portátiles de conductividad/pH/turbidez, GPS y tabletas de inventario | 8.697,60 | 20.973,15 | Factura, n.º de serie e inventario de activos |
+| Equipos / sensores | Kits de muestreo de confirmación: botellas, cadena de frío y patrones de calibración | 6.230,40 | 14.398,20 | Factura, lote y bitácora de calibración/custodia |
+| Equipos / sensores | Repuestos, baterías, carcasas de protección y puesta en sitio de los equipos | 4.707,20 | 10.567,80 | Factura de compra/flete y acta de recepción |
+| Software / hosting | Registro vivo de fuentes y reporte ciudadano offline/SMS | 7.304,00 | 13.842,90 | Contrato, acta de aceptación y versión desplegada |
+| Software / hosting | Tablero municipal público de reportes, responsables y tiempos, con roles para coordenadas sensibles | 5.874,00 | 11.599,20 | Contrato, URL/versión y registro de publicación |
+| Software / hosting | Hosting, dominio, copias de seguridad y seguridad de accesos | 3.166,00 | 6.597,45 | Facturas del proveedor y registro de copias |
+| Software / hosting | Soporte, mantenimiento y ajustes del registro y el tablero durante el proyecto | 3.656,00 | 8.460,45 | Contrato de soporte e informes de incidencias resueltas |
+| Campo / logística | Inventario fuente a fuente: transporte, combustible y alimentación de las brigadas de levantamiento | 10.963,20 | 29.429,55 | Hojas de ruta, fichas por fuente y recibos |
+| Campo / logística | Instalación de centinelas y visitas periódicas de calibración y lectura | 7.865,60 | 20.127,15 | Bitácora de calibración firmada y fotos con fecha |
+| Campo / logística | Muestreo de confirmación: traslado de muestras al laboratorio y análisis contratados | 8.940,80 | 18.252,90 | Cadena de custodia e informe de laboratorio |
+| Campo / logística | Simulacro de avería e intrusión salina y verificación de campo de reportes | 4.230,40 | 8.690,40 | Informe del simulacro con tiempos medidos |
+| Formación | Formación de técnicos de agua en calibración, muestreo y cadena de custodia | 4.545,80 | 8.256,60 | Lista de asistencia, temario y evaluación práctica |
+| Formación | Formación de promotores comunitarios en reporte offline/SMS y validación básica | 3.868,20 | 7.894,80 | Lista de asistencia y registro de promotores activos |
+| Formación | Formación del personal municipal en uso del tablero y protocolo de respuesta | 3.385,20 | 6.336,90 | Lista de asistencia y protocolo firmado |
+| Formación | Manuales, fichas de fuente impresas y materiales de formación | 2.200,80 | 4.511,70 | Factura de impresión y ejemplares entregados |
+| Comunidad | Estipendios de promotores comunitarios por comunidad cubierta | 7.097,60 | 16.747,20 | Nómina de estipendios y reportes validados por promotor |
+| Comunidad | Reuniones de selección de fuentes y devolución pública de resultados de salinidad y respuesta | 3.435,20 | 7.336,80 | Actas, listas de asistencia y fotos con consentimiento |
+| Comunidad | Mecanismo de quejas y reclamos también fuera de línea, sin represalias | 2.854,40 | 5.857,20 | Registro de quejas y tiempos de respuesta |
+| Comunidad | Tableros comunitarios impresos con estado de fuentes y tiempos de respuesta | 2.612,80 | 6.058,80 | Factura, foto del tablero instalado y ubicación |
+| MRV / evaluación | Línea base de salinidad y de tiempos de respuesta (primeros 90 días) | 3.436,80 | 6.579,90 | Informe de línea base con método reproducible |
+| MRV / evaluación | Verificación independiente por muestreo del inventario de fuentes (propuesta, no confirmada) | 2.901,60 | 7.163,10 | Contrato del verificador e informe de muestreo |
+| MRV / evaluación | Evaluación intermedia como puerta de decisión de la escala a 150 fuentes | 2.816,40 | 6.523,20 | Informe de evaluación y acta de decisión |
+| MRV / evaluación | Evaluación final independiente y auditoría de datos del tablero | 2.845,20 | 6.733,80 | Informe final y carta de auditoría de datos |
+| Administración (PMC ejecutor) | Contabilidad, nómina, contratos y archivo del libro de gastos | 3.852,00 | 8.205,75 | Libro de gastos y conciliaciones bancarias |
+| Administración (PMC ejecutor) | Oficina, comunicaciones y gastos bancarios del proyecto | 2.436,00 | 5.305,50 | Facturas y estados bancarios |
+| Administración (PMC ejecutor) | Gestión de compras, cotizaciones e inventario de activos con n.º de serie y ubicación | 2.147,00 | 5.094,00 | Expedientes de compra e inventario firmado |
+| Administración (PMC ejecutor) | Informes al financista, tablero de seguimiento y archivo de evidencias | 1.565,00 | 3.894,75 | Informes enviados y registro de publicación |
+| Contingencia | Reserva para variación de precio o flete de loggers y medidores | 2.757,60 | 6.530,40 | Solo con aprobación escrita previa del financista |
+| Contingencia | Reserva para reposición de un sensor centinela dañado o perdido | 2.210,40 | 5.124,60 | Acta de daño/pérdida y aprobación escrita |
+| Contingencia | Reserva para muestreos de confirmación extra ante una alerta de salinidad | 1.774,40 | 3.715,20 | Cadena de custodia extra y aprobación escrita |
+| Contingencia | Reserva para acceso y clima: rutas cortadas o visitas repetidas a fuentes | 1.257,60 | 2.629,80 | Hojas de ruta y aprobación escrita |
+| **Total** |  | **200.000,00** | **450.000,00** |  |
+
+Notas de control del gasto:
+
+- Cifras *supuesto* de nota conceptual, no cotización: antes de desembolsar cada tramo se presenta la cotización final por subpartida y, si difiere, se ajusta el alcance o se pide aprobación escrita; nunca se gasta por encima de lo aprobado sin esa aprobación.
+- La comisión de agencia/fiduciaria queda fuera de estas cifras y se añade encima según la ruta de financiamiento que se acuerde; no está escondida en ninguna subpartida.
+- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del financista y con la evidencia indicada en la tabla.
+- El saldo no gastado al cierre se devuelve al financista o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
+- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el financista puede revisar.
+- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el financista antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
+- Contraparte, verificador independiente y auditor se citan siempre como propuestos, no confirmados: ningún socio ni compromiso se da por hecho en estas cifras.
+
+### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+
+El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales del proyecto. El primer tramo se libera contra el acuerdo firmado y el plan de la Fase 0 aprobado; cada tramo siguiente solo se libera cuando el hito de la fase anterior está verificado con la evidencia de la tabla, y el último tramo queda retenido contra el cierre verificado. Sin hito verificado no hay siguiente tramo.
+
+| Tramo | Hito verificable | Evidencia que lo prueba | % | Bajo (USD) | Alto (USD) |
+|---|---|---|---:|---:|---:|
+| Tramo 1 — Fase 0 (meses 1–3) | Permisos y línea base: expediente DL 16/2020 presentado, autorización/convenio de datos con INRH o puerta de decisión documentada si no procede, fuentes piloto seleccionadas con CAM y línea base de tiempos de respuesta y capacidad de laboratorio levantada. Sin autorización INRH no se instrumenta ningún pozo. | Expediente y autorización/convenio (o acta de la puerta), lista de fuentes seleccionadas e informe de línea base | 12,46 % | 24.920,00 | 56.070,00 |
+| Tramo 2 — Fase 1 (meses 3–7) | Inventario y piloto: primeras 50 fuentes en el tablero con responsable asignado, 2 puntos centinela instalados y calibrados y promotores formados reportando offline/SMS. | Registro de fuentes verificable, bitácoras de calibración con n.º de serie y registro de reportes de promotores | 27,83 % | 55.660,00 | 125.235,00 |
+| Tramo 3 — Fase 2 (meses 7–12) | Confirmación y respuesta: muestreo de confirmación con cadena de custodia operando, umbrales de alerta interna acordados, tablero público de tiempos actualizado y simulacro de avería e intrusión ejecutado y medido. | Informes de laboratorio con cadena de custodia, registro de publicación del tablero e informe del simulacro | 30,17 % | 60.340,00 | 135.765,00 |
+| Tramo 4 — Fase 3 (meses 12–15) | Escala condicionada: evaluación intermedia valida datos y respuesta y solo entonces se extiende el alcance (150 fuentes y 4–6 centinelas en el escenario alto); si no valida, se mantiene el piloto y no se gasta la escala. | Informe de evaluación intermedia, acta de decisión de escala y registro ampliado de fuentes/centinelas | 19,54 % | 39.080,00 | 87.930,00 |
+| Tramo 5 — Cierre | Cierre verificado: evaluación final independiente entregada, traspaso del registro, sensores e inventario firmados, compromiso recurrente de muestreo/calibración firmado o reducción ordenada documentada, y saldo no gastado devuelto o reasignado solo con aprobación escrita. | Evaluación final, acta de traspaso con inventario, compromiso recurrente o plan de reducción y conciliación final | 10,00 % | 20.000,00 | 45.000,00 |
+| **Total** |  |  | **100,00 %** | **200.000,00** | **450.000,00** |
+
+Plan de seguimiento cercano del financista:
+
+- **Tablero público de seguimiento, actualizado mensualmente:** presupuesto frente a ejecutado por cada subpartida de la sección 11.1, semáforo de hitos de los cinco tramos, KPIs del proyecto (fuentes inventariadas con responsable (50/150), puntos centinela operativos y calibrados (2/4–6), tiempo medio de respuesta a reporte validado (meta ≤72 h), alertas de salinidad con confirmación analítica (100 %) y semanas con tablero publicado (≥95 %)) y documentos y fotos de evidencia, con la privacidad protegida y los datos sensibles (coordenadas sensibles de fuentes y datos personales de quienes reportan) fuera del tablero público o agregados.
+- **Informe mensual breve al financista:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
+- **Llamada trimestral** con el financista para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el financista), con informes compartidos íntegros con el financista.
+- **Visita de medio término y visita de cierre propuestas** (una visita a fuentes piloto y a un punto centinela con su bitácora de calibración), más un **recorrido virtual mensual** por el tablero y la evidencia del mes para quien no pueda viajar.
+- **Libro completo de gastos visible para el financista**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al financista en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
+
 ## 12. Sostenibilidad e ingresos
 
 Es infraestructura pública: el recurrente (USD 25.000–50.000/año: muestreo, calibración, reposición, tablero) lo debe pagar el presupuesto municipal/provincial de agua con la institución ancla, justificado por reparaciones oportunas y menos inspección ciega, no por ingresos en efectivo. No se venden datos personales ni se cobra a hogares por reportar. Si no hay partida recurrente, se mantiene solo el inventario y 2 centinelas con lectura manual [Supuesto operativo].

@@ -127,6 +127,81 @@ Método (supuestos marcados): bajo/alto no es el mismo proyecto con otro precio,
 
 **Coste y recurrente.** Equipos: tabletas, respaldo solar por puesto y dispositivos conectados solo con protocolo. Software: la privacidad clínica (rol, cifrado, auditoría) no es un extra recortable. Personal: epidemiólogo/salud pública, veterinario, desarrollador y formador. Coste por unidad: USD 25.000–56.250 por puesto conectado y operando 18 meses en escenario alto (8 puestos); el piloto de 2 puestos cuesta ~USD 100.000/puesto todo incluido por costes fijos de plataforma, y se dice así para no vender eficiencia falsa. Recurrente año 2+: USD 30.000–60.000/año (soporte, conectividad, reposición, supervisión); paga el presupuesto de salud pública/institución ancla. Sin especialistas con tiempo asignado, la telemedicina asíncrona no funciona.
 
+### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+
+En la Ciénaga de Zapata, el mayor humedal del Caribe insular, personas, animales y agua comparten el mismo territorio disperso: una señal sanitaria, animal o ambiental que hoy tarda en llegar al puesto de salud puede convertirse en un brote o en un traslado evitable. Este proyecto no compra una aplicación ni sustituye al Sistema Nacional de Salud; compra detección más temprana, consultas asíncronas bajo protocolo y puestos que siguen operando durante los apagones, con la privacidad clínica como condición no recortable. La tabla siguiente permite verificar, subpartida a subpartida, qué compra exactamente cada centavo antes de comprometerlo.
+
+| Partida | Subpartida | Bajo (USD) | Alto (USD) | Evidencia del gasto |
+|---|---|---:|---:|---|
+| Personal | Coordinación del proyecto y enlace con la autoridad sanitaria propuesta (no confirmada) | 24.822,00 | 42.487,20 | Contrato, nómina y actas del comité |
+| Personal | Especialista en salud pública/epidemiología: protocolo, supervisión de señales y respuesta | 16.104,00 | 35.519,40 | Contrato, informes de supervisión agregados |
+| Personal | Veterinaria/sanidad animal y determinantes ambientales (tiempo parcial, solo señales agregadas) | 11.118,00 | 28.299,60 | Contrato y registro de señales agregadas |
+| Personal | Técnico de campo: instalación, soporte a puestos y registro técnico de respaldo eléctrico | 7.956,00 | 19.693,80 | Contrato, órdenes de visita y registro técnico |
+| Equipos / sensores | Tabletas robustas con funda y cargador para ficha offline en cada puesto (2 en bajo, hasta 8 en alto) | 11.705,60 | 36.595,80 | Factura, nº de serie y acta de entrega por puesto |
+| Equipos / sensores | Respaldo solar por puesto: panel, batería, inversor/controlador y protección contra salitre | 9.411,20 | 19.950,30 | Factura, foto de instalación y prueba de autonomía |
+| Equipos / sensores | Conectividad por puesto: router/antena, SIM/datos y cableado protegido | 6.454,40 | 14.515,20 | Factura, contrato de datos y prueba de enlace |
+| Equipos / sensores | Dispositivos conectados solo los autorizados por el protocolo sanitario, calibración y 10–15 % de repuestos | 4.428,80 | 9.938,70 | Protocolo que los autoriza, factura y registro de calibración |
+| Software / hosting | Ficha comunitaria offline y tablero agregado humano–animal–ambiental | 9.441,60 | 24.201,45 | Contrato, repositorio/versión y acta de aceptación |
+| Software / hosting | Canal asíncrono puesto–especialista con cola, tiempos de respuesta y registro | 7.893,20 | 15.701,40 | Pruebas de uso y registro agregado de tiempos |
+| Software / hosting | Seguridad clínica: acceso por rol, cifrado, auditoría de accesos y pruebas de seguridad | 6.288,80 | 10.840,05 | Informe de pruebas y registro de accesos auditado |
+| Software / hosting | Hosting, copias de seguridad, dominio/certificados y soporte técnico del periodo | 4.376,40 | 7.757,10 | Facturas de hosting y registro de copias restauradas |
+| Campo / logística | Línea base en territorio: traslados, tiempos, población por puesto, electricidad y conectividad reales | 10.843,20 | 21.399,30 | Informe de línea base con método y fecha |
+| Campo / logística | Visitas de supervisión epidemiológica y técnica a puestos dispersos | 5.911,20 | 17.204,85 | Órdenes de visita, combustible/transporte y acta por puesto |
+| Campo / logística | Transporte e instalación de respaldo solar/conectividad en cada puesto | 4.300,80 | 11.799,45 | Albarán, foto y acta de puesta en marcha |
+| Campo / logística | Simulacros de brote y ejercicios de continuidad en apagón | 2.944,80 | 8.096,40 | Informe de simulacro con tiempos medidos |
+| Formación | Formación del personal del puesto: ficha offline, protocolo y privacidad de datos | 6.619,20 | 12.139,20 | Programa, asistencia y evaluación práctica |
+| Formación | Formación de promotores comunitarios en señales humano–animal–ambientales | 4.294,40 | 10.148,40 | Programa, asistencia desagregada y materiales |
+| Formación | Formación de especialistas en respuesta asíncrona y tiempos pactados | 2.964,80 | 8.085,60 | Programa y registro agregado de respuestas |
+| Formación | Manuales en español, guías rápidas por puesto y formación de relevo local | 2.121,60 | 5.626,80 | Manuales entregados y acta de recepción |
+| Comunidad | Consulta comunitaria documentada y comunicación escrita del alcance (sin clínica ni medicamentos) | 4.389,60 | 12.198,60 | Actas, asistencia y texto comunicado |
+| Comunidad | Estipendios de promotores comunitarios según registro de actividad | 3.529,20 | 6.650,10 | Registro de actividad y prueba de pago |
+| Comunidad | Materiales de prevención agua/vectores acordados con la autoridad sanitaria propuesta | 2.420,40 | 4.838,40 | Material impreso/digital y acta de distribución |
+| Comunidad | Mecanismo de quejas accesible también fuera de línea, sin represalias | 1.660,80 | 3.312,90 | Registro de quejas y tiempos de respuesta (agregado) |
+| MRV / evaluación | Evaluación independiente de medio término (propuesta, no confirmada) | 3.372,00 | 9.308,25 | Informe publicado y decisión de escala |
+| MRV / evaluación | Evaluación final: detección, traslados, uso real y coste por puesto | 2.819,00 | 6.039,00 | Informe final con método y datos agregados |
+| MRV / evaluación | Auditoría de privacidad y accesos conforme a la Ley 149/2022 | 2.246,00 | 4.169,25 | Informe de auditoría y plan de corrección |
+| MRV / evaluación | Medición y publicación de KPIs contra línea base (solo agregados) | 1.563,00 | 2.983,50 | Tablero mensual archivado con fecha |
+| Administración (PMC ejecutor) | Contabilidad del grant, libro de gastos por subpartida y conciliación bancaria | 4.518,00 | 8.230,50 | Libro de gastos y conciliaciones mensuales |
+| Administración (PMC ejecutor) | Compras y contratos: cotizaciones, adjudicaciones y registro de activos | 2.463,00 | 6.617,25 | Expediente de compra y registro de activos |
+| Administración (PMC ejecutor) | Informes al financista, tablero público de gasto y archivo de evidencias | 1.792,00 | 4.538,25 | Informes fechados y tablero archivado |
+| Administración (PMC ejecutor) | Oficina, comunicaciones y gestión de nómina del equipo del proyecto | 1.227,00 | 3.114,00 | Facturas y nómina conciliada |
+| Contingencia | Reserva para variación de precio/flete de tabletas y respaldo solar (solo con aprobación escrita) | 4.192,80 | 7.691,40 | Aprobación escrita previa y factura final |
+| Contingencia | Reserva para reposición temprana de baterías o dispositivos autorizados | 2.268,80 | 6.152,40 | Informe de falla, aprobación escrita y nº de serie nuevo |
+| Contingencia | Reserva para visitas adicionales por brote o falla de conectividad | 1.538,40 | 4.156,20 | Orden de visita y aprobación escrita |
+| **Total grant** | **Suma de todas las subpartidas** | **200.000,00** | **450.000,00** | **Cuadra con el total de la sección 11** |
+
+- **Supuesto marcado:** todas las cifras de esta tabla son *supuesto* de nota conceptual, no cotización cerrada; antes de desembolsar cada tramo se presenta la cotización final de las subpartidas que ese tramo financia y cualquier diferencia se concilia por escrito con el financista.
+- **Comisión de agencia fuera:** la comisión de la agencia acreditada/fiduciaria no está incluida en estos totales (ver método de la sección 11); si el financista la carga al mismo sobre, se suma encima y se muestra como línea separada, nunca escondida dentro de una subpartida.
+- **Contingencia controlada:** la contingencia solo se usa con aprobación escrita previa del financista, para la subpartida y el importe aprobados; lo no usado no se gasta por inercia.
+- **Saldo no gastado:** todo saldo no gastado se devuelve al financista o se reasigna solo con su aprobación escrita; ninguna reasignación entre partidas se hace por decisión unilateral del ejecutor.
+- **Registro de cada gasto:** cada gasto lleva código único y queda registrado con fecha, proveedor, factura/recibo, contrato u orden, prueba de pago, tipo de cambio si aplica (con la tasa declarada), nº de serie y ubicación de los activos comprados, y quién lo aprobó; ese registro es el libro que el financista puede revisar completo.
+- **Compras competitivas:** las compras se hacen con cotizaciones competitivas según el umbral que se acuerde por escrito con el financista antes del primer desembolso (propuesto: al menos tres ofertas cuando el mercado lo permita), con adjudicación registrada y conflictos de interés declarados.
+- **Contraparte y verificador propuestos, no confirmados:** ningún socio, contraparte o verificador citado en este documento está confirmado; cada nombre se confirma por escrito (carta/acuerdo) antes del tramo que lo necesita, y sin esa confirmación el tramo no se desembolsa.
+
+### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+
+El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales de este documento, y **sin hito verificado no hay siguiente tramo**. Cada tramo se libera solo cuando la evidencia de la tabla está entregada y cotejada; el porcentaje es el mismo en escenario bajo y alto, y los importes suman exactamente el total publicado.
+
+| Tramo | Hito verificable | Evidencia que lo prueba | % | Bajo (USD) | Alto (USD) |
+|---|---|---|---:|---:|---:|
+| Tramo 1 · Fase 0 — Condiciones previas (Meses 1–3) | Protocolo sanitario firmado por la contraparte propuesta (no confirmada), evaluación de impacto de datos (Ley 149/2022), consulta comunitaria documentada y línea base de traslados, tiempos, población, electricidad y conectividad por puesto; sin protocolo no se compra equipo ni se registran datos de salud. | Protocolo y acta de la puerta de decisión, informe de línea base, registro de consulta y evaluación de datos, publicados en versión agregada. | 10 % | 20.000,00 | 45.000,00 |
+| Tramo 2 · Fase 1 — Piloto en 2 puestos (Meses 3–9) | Ficha offline, tablero agregado y canal asíncrono en operación en 2 puestos, con respaldo solar/conectividad instalado, personal y promotores formados y supervisión epidemiológica activa. | Registros del sistema (agregados), actas de instalación con nº de serie y foto sin personas identificables, listas de formación y registro de incidentes/quejas. | 30 % | 60.000,00 | 135.000,00 |
+| Tramo 3 · Fase 2a — Evaluación de medio término (Meses 9–12) | Evaluación independiente (propuesta, no confirmada) de detección, traslados, uso real, privacidad y coste por puesto, con decisión escrita de escalar o no escalar. | Informe de evaluación y decisión de escala publicada; sin evaluación favorable y recurrente comprometido no hay extensión. | 30 % | 60.000,00 | 135.000,00 |
+| Tramo 4 · Fase 2b — Escala condicionada (Meses 12–15) | Solo si el Tramo 3 lo sostiene: extensión hasta 8 puestos en escenario alto (o consolidación de los 2 en bajo), protocolos de brote ensayados en simulacro e integración de señales ambientales sin duplicar sensores. | Actas de instalación por puesto, informe de simulacro, tablero agregado y registro de accesos auditado. | 20 % | 40.000,00 | 90.000,00 |
+| Tramo 5 · Fase 3 y cierre — Transferencia (Meses 15–18) | Operación transferida con manuales en español, repuestos y soporte local; evaluación final y decisión pública de escalar, mantener o cerrar, con costes recurrentes explícitos. | Acta de transferencia e inventario de activos, evaluación final, auditoría de cierre propuesta y saldo final conciliado. | 10 % | 20.000,00 | 45.000,00 |
+| **Total** | **Cinco tramos, cinco puertas de verificación** | **Evidencia cotejada antes de cada desembolso** | **100 %** | **200.000,00** | **450.000,00** |
+
+**Plan de seguimiento cercano** (contraparte y verificador siempre propuestos, no confirmados, hasta su confirmación escrita):
+
+- **Tablero público mensual:** presupuesto frente a ejecutado por subpartida (los mismos códigos de la tabla 11.1), semáforo de hitos por tramo, KPIs del proyecto (puestos operando con ficha offline y tablero agregado, tiempo señal→respuesta sanitaria, traslados evitables según protocolo, consultas asíncronas respondidas en el tiempo pactado, incidentes de privacidad y horas de respaldo eléctrico por puesto) y documentos/fotos de evidencia, con privacidad y datos sensibles protegidos: ningún dato clínico identificable, ubicación de vivienda ni señal sensible se publica; el tablero público solo muestra agregados por puesto y periodo. El tablero se actualiza cada mes y queda archivado con fecha, para que cualquier cambio sea visible y no se reescriba la historia.
+- **Informe mensual breve al financista:** una o dos páginas con gasto del mes por subpartida, hito en curso, KPI del periodo, desviaciones y decisiones que necesitan su aprobación; sin relleno.
+- **Llamada trimestral** con el financista (y la contraparte propuesta, no confirmada, si ya está confirmada por escrito) para revisar semáforo, riesgos y el siguiente tramo, con acta breve.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas): el verificador/auditor se nombra por escrito antes del primer desembolso, tiene acceso al libro completo y su informe se publica en versión agregada.
+- **Visitas y recorrido virtual:** visita de medio término y visita de cierre propuestas (no confirmadas), más un recorrido virtual mensual grabado/archivado para que el financista vea el avance sin esperar al informe.
+- **Libro completo frente a agregados públicos:** el financista ve el libro completo de gastos por subpartida —con las redacciones de privacidad/seguridad que apliquen— y puede pedir la factura, el contrato o la foto detrás de cualquier código; el público ve los mismos totales agregados por subpartida, sin datos personales ni ubicaciones sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida frente a lo presupuestado, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, o cualquier incidente de salvaguardas/privacidad, que se avisa al financista en un máximo de 72 horas. Cada alerta lleva causa, impacto en coste/tiempo y propuesta de corrección.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso (sin hito verificado no hay siguiente tramo), plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige en el plazo acordado, cierre ordenado con devolución del saldo no gastado y entrega del archivo e inventario de activos.
+
 ## 12. Sostenibilidad e ingresos
 
 - Recurrente institucional firmado antes de escalar; si no hay firma, el proyecto se queda en piloto evaluado y se transfiere lo útil.

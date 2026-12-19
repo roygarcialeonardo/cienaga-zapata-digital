@@ -101,6 +101,86 @@ Suma verificada: las nueve partidas suman exactamente el rango publicado. USD 50
 
 Cofinanciamiento: 30–45 % plausible en especie/CUP (personal ya empleado, locales, vehículos/embarcaciones, datos existentes, tiempo comunitario valorado con método), sin compromiso firmado que conste. No prometer efectivo en divisas de la contraparte sin carta.
 
+### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+
+En la Ciénaga de Zapata, un incendio o una hectárea de marabú sin controlar no es un dato abstracto: amenaza herbazales y turberas de un sitio Ramsar y Reserva de la Biosfera, corta rutas de acceso y pone en riesgo a las brigadas que responden sin saber dónde hay agua ni qué camino sigue abierto. Este proyecto financia riesgo mapeado, respuesta bajo mando oficial y hectáreas restauradas verificadas, no promesas de incendios evitados. Cada centavo se desglosa aquí por subpartida con su evidencia, para que el financista pueda comprobar qué se compró, qué hectárea se controló y qué rebrotó, sin tener que creerlo de palabra.
+
+La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de este proyecto. Los importes, al centavo, suman exactamente cada partida y el total bajo y alto ya publicados; no se añade ni se quita un centavo del presupuesto aprobado en la sección 11.
+
+| Partida | Subpartida | Bajo (USD) | Alto (USD) | Evidencia del gasto |
+|---|---|---:|---:|---|
+| Personal | Coordinación y enlace de mando con Guardabosques/ECOCIENZAP (propuestos, no confirmados) | 15.882,00 | 27.093,00 | Contrato, protocolo de mando e informe mensual |
+| Personal | Especialista en fuego y restauración (mapa de riesgo, cortafuegos y control de marabú) | 16.692,00 | 29.051,00 | Contrato, productos técnicos firmados y nómina |
+| Personal | Técnicos GIS y de campo para mapa, rutas, puntos de agua y polígonos | 14.616,00 | 29.238,00 | Contrato, capas GIS versionadas y nómina |
+| Personal | Jefes de brigada y monitores de control/rebrote por polígono | 12.810,00 | 24.618,00 | Contrato, partes de salida y nómina |
+| Equipos / sensores | EPP completo de brigadas: cascos, guantes, botas, gafas y protección respiratoria | 13.788,00 | 28.270,00 | Factura, tallas/entrega firmada por brigadista e inventario |
+| Equipos / sensores | Radios, GPS y tabletas de brigada con app offline | 12.231,00 | 26.530,00 | Factura, n.º de serie y acta de entrega |
+| Equipos / sensores | Herramientas de control de marabú y mantenimiento de cortafuegos | 11.911,50 | 27.840,00 | Factura, inventario y parte de uso por polígono |
+| Equipos / sensores | Dron de mapeo solo con permiso y operador acreditado, repuestos y puesta en sitio | 7.069,50 | 17.360,00 | Permiso, factura, n.º de serie y registro de vuelos |
+| Software / hosting | Mapa de riesgo GIS: focos, rutas, puntos de agua, cortafuegos y zonas sensibles agregadas | 8.217,00 | 13.672,00 | Contrato, capas versionadas y acta de validación en campo |
+| Software / hosting | App offline de brigadista sincronizable (reporte de foco, ruta y llegada con marca de tiempo) | 6.608,25 | 11.456,00 | Contrato, versión desplegada y registro de sincronización |
+| Software / hosting | Registro georreferenciado de polígonos controlados y parcelas de rebrote | 4.236,75 | 8.116,00 | Contrato y registro de polígonos verificable |
+| Software / hosting | Hosting, copias de seguridad, seguridad de accesos y soporte | 3.438,00 | 6.756,00 | Facturas del proveedor y registro de copias |
+| Campo / logística | Jornales de control de marabú por polígono priorizado, con EPP y pago verificable | 21.180,00 | 51.117,00 | Nómina por polígono, parte de salida y foto antes/después |
+| Campo / logística | Combustible, transporte y alimentación de brigadas a zonas sin acceso | 13.790,00 | 28.941,00 | Hojas de ruta, recibos y partes de salida |
+| Campo / logística | Validación en campo de rutas, puntos de agua y cortafuegos del mapa v0 | 8.470,00 | 15.246,00 | Acta de validación y capas corregidas |
+| Campo / logística | Seguimiento de rebrote y mantenimiento de cortafuegos en la temporada | 6.560,00 | 14.696,00 | Parcelas de seguimiento y partes de mantenimiento |
+| Formación | Seguridad en incendios, uso de EPP y primeros auxilios para brigadas | 5.682,25 | 9.174,00 | Lista de asistencia, evaluación práctica y parte de seguridad |
+| Formación | Uso del mapa de riesgo, la app offline y las radios bajo protocolo de mando | 4.835,25 | 8.472,00 | Lista de asistencia y registro de simulacro |
+| Formación | Control de marabú y restauración: corte, manejo de rebrote y protección de turbera/herbazal | 4.056,50 | 7.341,00 | Temario, asistencia y evaluación en polígono |
+| Formación | Simulacros evaluados con tiempo reporte→llegada medido | 2.926,00 | 5.013,00 | Informe de simulacro con tiempos e incidentes |
+| Comunidad | Estipendios de monitores comunitarios de focos y rebrote en zonas de riesgo | 7.413,00 | 15.582,00 | Nómina de estipendios y reportes validados |
+| Comunidad | Reuniones en comunidades en riesgo y mecanismo de quejas también fuera de línea | 3.757,25 | 7.133,00 | Actas, listas de asistencia y registro de quejas |
+| Comunidad | Señalización de rutas y puntos de agua sin exponer zonas sensibles | 3.297,00 | 6.044,50 | Factura, foto instalada y ubicación agregada |
+| Comunidad | Devolución pública del mapa agregado e informe de temporada | 3.032,75 | 6.240,50 | Informe publicado y acta de devolución |
+| MRV / evaluación | Línea base de focos, tiempos de llegada y superficie de marabú | 3.996,00 | 7.011,00 | Informe de línea base con método reproducible |
+| MRV / evaluación | Verificación independiente por muestreo de hectáreas controladas (propuesta, no confirmada) | 4.377,00 | 9.159,00 | Contrato del verificador e informe de muestreo por polígono |
+| MRV / evaluación | Parcelas de seguimiento de rebrote a 6–12 meses | 3.220,50 | 6.648,00 | Datos de parcela y fotos con fecha |
+| MRV / evaluación | Evaluación independiente de temporada y auditoría de seguridad/EPP | 3.406,50 | 7.182,00 | Informe de evaluación y auditoría de seguridad |
+| Administración (PMC ejecutor) | Contabilidad, nómina de jornales, contratos y libro de gastos | 4.815,00 | 9.117,50 | Libro de gastos y conciliaciones bancarias |
+| Administración (PMC ejecutor) | Oficina, comunicaciones y gastos bancarios del proyecto | 3.045,00 | 5.895,00 | Facturas y estados bancarios |
+| Administración (PMC ejecutor) | Compras, cotizaciones e inventario de EPP, radios y herramientas con n.º de serie | 2.683,75 | 5.660,00 | Expedientes de compra e inventario firmado |
+| Administración (PMC ejecutor) | Informes al financista, tablero de seguimiento y archivo de evidencias | 1.956,25 | 4.327,50 | Informes enviados y registro de publicación |
+| Contingencia | Reserva para temporada de fuego extendida: salidas y combustible extra bajo mando oficial | 3.647,00 | 7.656,00 | Parte de salida oficial y aprobación escrita |
+| Contingencia | Reserva para reposición de EPP y herramientas dañadas en campaña | 2.663,00 | 5.094,00 | Acta de daño y aprobación escrita |
+| Contingencia | Reserva para acceso y clima: rutas cortadas o polígonos repetidos | 2.018,00 | 3.928,00 | Hojas de ruta y aprobación escrita |
+| Contingencia | Reserva para control extra de rebrote detectado en parcelas de seguimiento | 1.672,00 | 3.322,00 | Datos de parcela y aprobación escrita |
+| **Total** |  | **250.000,00** | **500.000,00** |  |
+
+Notas de control del gasto:
+
+- Cifras *supuesto* de nota conceptual, no cotización: antes de desembolsar cada tramo se presenta la cotización final por subpartida y, si difiere, se ajusta el alcance o se pide aprobación escrita; nunca se gasta por encima de lo aprobado sin esa aprobación.
+- La comisión de agencia/fiduciaria queda fuera de estas cifras y se añade encima según la ruta de financiamiento que se acuerde; no está escondida en ninguna subpartida.
+- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del financista y con la evidencia indicada en la tabla.
+- El saldo no gastado al cierre se devuelve al financista o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
+- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el financista puede revisar.
+- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el financista antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
+- Contraparte, verificador independiente y auditor se citan siempre como propuestos, no confirmados: ningún socio ni compromiso se da por hecho en estas cifras.
+
+### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+
+El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales del proyecto. El primer tramo se libera contra el acuerdo firmado y el plan de la Fase 0 aprobado; cada tramo siguiente solo se libera cuando el hito de la fase anterior está verificado con la evidencia de la tabla, y el último tramo queda retenido contra el cierre verificado. Sin hito verificado no hay siguiente tramo.
+
+| Tramo | Hito verificable | Evidencia que lo prueba | % | Bajo (USD) | Alto (USD) |
+|---|---|---|---:|---:|---:|
+| Tramo 1 — Fase 0 (meses 1–3) | Mando, permisos y línea base: protocolo de reporte y mando con Guardabosques/ECOCIENZAP (propuestos, no confirmados) o puerta documentada, plan de seguridad laboral y línea base de focos, tiempos y marabú. Sin mando oficial no hay brigada de proyecto en incendios. | Protocolo firmado o acta de la puerta, plan de seguridad e informe de línea base | 11,28 % | 28.200,00 | 56.400,00 |
+| Tramo 2 — Fase 1 (meses 3–6) | Mapa v0 y simulacro: mapa de riesgo v0 con rutas y agua validados en campo, app offline en uso y simulacro evaluado con las brigadas equipadas con EPP completo. | Capas GIS validadas, informe de simulacro con tiempos e inventario de EPP entregado | 24,67 % | 61.675,00 | 123.350,00 |
+| Tramo 3 — Fase 2 (meses 6–14) | Control verificado: polígonos de marabú controlados hasta la meta del escenario (300/800 ha) con verificación independiente por muestreo, cortafuegos y puntos de agua actualizados y reporte de focos en temporada bajo mando oficial. | Registro georreferenciado de polígonos, informe de muestreo independiente y partes de salida | 38,42 % | 96.050,00 | 192.100,00 |
+| Tramo 4 — Fase 3 (meses 14–18) | Rebrote, evaluación y traspaso: primer seguimiento de rebrote medido y publicado, evaluación independiente de temporada y presupuesto de años 2–3 firmado o meta reducida documentada. | Datos de parcelas de rebrote, evaluación independiente y presupuesto años 2–3 o acta de reducción | 15,63 % | 39.075,00 | 78.150,00 |
+| Tramo 5 — Cierre | Cierre verificado: informe de temporada completo (focos, tiempos, hectáreas, rebrotes, incidentes), traspaso de equipos con inventario firmado y saldo no gastado devuelto o reasignado solo con aprobación escrita. | Informe de temporada, acta de traspaso con inventario y conciliación final | 10,00 % | 25.000,00 | 50.000,00 |
+| **Total** |  |  | **100,00 %** | **250.000,00** | **500.000,00** |
+
+Plan de seguimiento cercano del financista:
+
+- **Tablero público de seguimiento, actualizado mensualmente:** presupuesto frente a ejecutado por cada subpartida de la sección 11.1, semáforo de hitos de los cinco tramos, KPIs del proyecto (hectáreas con mapa de riesgo validado (2.500/5.000 ha), hectáreas de marabú controlado verificado (300/800 ha), rebrote a 6–12 meses medido y publicado, tiempo reporte→llegada en simulacro y eventos (meta −50 % [Supuesto]) e incidentes de seguridad/EPP completo (0 graves; 100 % EPP)) y documentos y fotos de evidencia, con la privacidad protegida y los datos sensibles (rutas y zonas sensibles agregadas y datos personales de brigadistas y monitores) fuera del tablero público o agregados.
+- **Informe mensual breve al financista:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
+- **Llamada trimestral** con el financista para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el financista), con informes compartidos íntegros con el financista.
+- **Visita de medio término y visita de cierre propuestas** (una visita a un polígono controlado y a una parcela de rebrote con su registro georreferenciado), más un **recorrido virtual mensual** por el tablero y la evidencia del mes para quien no pueda viajar.
+- **Libro completo de gastos visible para el financista**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al financista en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
+
 ## 12. Sostenibilidad e ingresos
 
 Recurrente USD 40.000–85.000/año (cortafuegos, rebrotes años 2–3, EPP, radios): presupuesto de áreas protegidas/forestal. Carbón de marabú solo si es legal, trazable y auditado como complemento, nunca como motor que premie dejar crecer marabú; el pago principal es por hectárea restaurada verificada. Ahorro por incendios evitados solo se monetizará con línea base real.

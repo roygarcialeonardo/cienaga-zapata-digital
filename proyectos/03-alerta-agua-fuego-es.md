@@ -135,6 +135,80 @@ Beneficiarios directos: comunidades participantes que reciben avisos accionables
 
 Método presupuestario (supuestos marcados). El rango bajo/alto **no es el mismo proyecto con dos precios: es alcance distinto** —menos sitios, menos equipos, menos cobertura— con costes fijos repartidos entre menos unidades, por lo que el escenario bajo suele ser más caro por unidad de impacto y así se declara. Personal a escala intermedia de proyecto (*estimación* a validar con la agencia y la contraparte): coordinador USD 1.200–2.000/mes, especialista USD 900–1.500, técnico de campo USD 400–800, estipendio comunitario USD 100–300, consultor internacional USD 500–900/día solo donde no haya capacidad local. Equipos con **factor de puesta en sitio de +35–70 %** sobre precio de lista (*estimación*): flete, seguro, despacho, transporte interno a comunidades dispersas, instalación en ambiente salino, calibración y 10–15 % de repuestos. Administración 5–7 % y contingencia 4–6 %. **No están incluidas** las comisiones de agencia (GEF 9,5 %; GEF Small Grants 4 %; Adaptation Fund 8,5 % + 9,5 %), que se añaden encima según la ruta. El cofinanciamiento cubano plausible es en especie y en CUP (tiempo de personal ya empleado, locales, embarcaciones, datos existentes); debe valorarse con la escala salarial real de cada institución, declarar el tipo de cambio usado —al oficial vale unas 4,4 veces más en USD que al informal reportado— y titularse con el criterio conservador. **Nada de ese cofinanciamiento consta comprometido**: son rangos para negociar, no cartas firmadas.
 
+### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+
+En la Ciénaga, el agua y el fuego deciden la temporada: la salinización de pozos, una inundación que corta caminos o un incendio en herbazal y turbera que avanza horas antes de ser visto afectan a comunidades, al humedal Ramsar y a los medios de vida del municipio. Este proyecto no compra «una app de alertas»: instala la cadena completa y verificable —sensores calibrados, umbrales firmados con las autoridades competentes propuestas y difusión por SMS, radio y geoportal dentro del sistema oficial—. La tabla siguiente detalla qué compra cada centavo de esa cadena y qué evidencia probará que funciona, estación por estación y aviso por aviso.
+
+| Partida | Subpartida | Bajo (USD) | Alto (USD) | Evidencia del gasto |
+|---|---|---:|---:|---|
+| Personal | Coordinación del protocolo de alerta con las autoridades competentes propuestas (quién emite qué aviso y por qué canal) | 24.733,80 | 45.662,40 | Protocolo firmado y actas de coordinación |
+| Personal | Técnicos de sensores e hidrología: instalación, calibración trimestral y mantenimiento de estaciones | 31.176,60 | 57.556,80 | Fichas de calibración firmadas por estación y fecha |
+| Personal | Desarrollo y operación de la plataforma de umbrales y difusión SMS/radio/geoportal | 20.356,70 | 37.581,60 | Versiones entregadas y registro señal→aviso |
+| Personal | Operadores de guardia que verifican señales y focos satelitales antes de difundir avisos | 14.732,90 | 27.199,20 | Registro de guardias y de verificación por evento |
+| Equipos / sensores | Estaciones de nivel y salinidad: sondas, dataloggers, pozos de observación y protección salina (5 en bajo; red telemétrica de 15 en alto) | 34.633,20 | 77.924,70 | Facturas, nº de serie, fotos de instalación y primera calibración por estación |
+| Equipos / sensores | Estaciones pluviométricas/meteorológicas: lluvia, viento y variables de apoyo al umbral | 16.102,80 | 36.231,30 | Inventario por estación y serie de datos recibida |
+| Equipos / sensores | Telemetría: módems y, donde haya permiso, repetidores LoRa; energía solar, baterías y cajas estancas | 20.462,40 | 46.040,40 | Permisos de espectro si aplican, nº de serie y registro de disponibilidad |
+| Equipos / sensores | Sirenas/paneles comunitarios en escenario alto y repuestos de sondas y calibración (10–15 %) | 12.801,60 | 28.803,60 | Actas de instalación comunitaria e inventario de repuestos |
+| Software / hosting | Plataforma de umbrales: reglas acordadas, histéresis y registro auditable de cada disparo | 12.666,50 | 22.799,70 | Configuración versionada de umbrales y registro de disparos |
+| Software / hosting | Integración de focos satelitales de incendio con verificación local antes del aviso | 8.498,00 | 15.296,40 | Registro foco→verificación→aviso por evento |
+| Software / hosting | Difusión por SMS, radio y geoportal enlazada al Geoportal Vivo (01), sin depender de internet | 8.876,00 | 15.976,80 | Registro de difusión con hora y canal por aviso |
+| Software / hosting | Hosting, monitoreo de disponibilidad de estaciones y copias de seguridad | 4.959,50 | 8.927,10 | Facturas del proveedor y serie de disponibilidad por estación |
+| Campo / logística | Instalación de estaciones con embarcación, obra menor y protección en ambiente salino | 18.722,90 | 40.120,50 | Acta de instalación y foto georreferenciada por estación |
+| Campo / logística | Calibraciones trimestrales, limpieza de bioincrustación y visitas programadas de mantenimiento | 14.376,60 | 30.807,00 | Fichas de calibración y mantenimiento por estación |
+| Campo / logística | Mantenimiento correctivo tras tormentas, inundaciones o fallos de telemetría | 8.952,30 | 19.183,50 | Informe de fallo, tiempo de reposición y coste por evento |
+| Campo / logística | Simulacros comunitarios y con brigadas, con medición del tiempo señal→aviso | 6.948,20 | 14.889,00 | Actas de simulacro con tiempos medidos y asistentes |
+| Formación | Formación de técnicos locales de red: instalación, calibración y diagnóstico de fallos | 8.030,40 | 13.384,00 | Evaluación práctica por técnico y estación asignada |
+| Formación | Formación de brigadas en el protocolo de respuesta por tipo de aviso | 5.707,80 | 9.513,00 | Listas de asistencia y ejercicio de respuesta evaluado |
+| Formación | Formación comunitaria en lectura de avisos, canales SMS/radio y rutas de acción | 4.485,60 | 7.476,00 | Actas por comunidad y simulacro asociado |
+| Formación | Formación de operadores de difusión y guardia de verificación de focos | 2.776,20 | 4.627,00 | Registro de guardias formadas y errores en ejercicios |
+| Comunidad | Representación comunitaria en la definición de umbrales y canales de aviso | 5.106,50 | 10.213,00 | Actas de acuerdo de umbrales por comunidad |
+| Comunidad | Materiales de aviso accesibles (carteles, radio local, formatos sin internet) en comunidades prioritarias | 4.784,50 | 9.569,00 | Ejemplares instalados con foto y ubicación |
+| Comunidad | Estipendios de observadores locales que confirman nivel, salinidad percibida y humo/fuego | 4.936,75 | 9.873,50 | Registro de confirmaciones y pagos firmados |
+| Comunidad | Canal de retroalimentación y quejas, incluido el reporte de falsas alarmas | 2.672,25 | 5.344,50 | Registro de quejas/falsas alarmas y respuestas |
+| MRV / evaluación | Línea base de tiempos actuales de detección y aviso antes de instalar sensores | 5.079,90 | 10.159,80 | Informe de línea base con método declarado |
+| MRV / evaluación | Registro público de disponibilidad, calibraciones, fallos y falsas alarmas por estación | 5.745,60 | 11.491,20 | Registro publicado y serie mensual por estación |
+| MRV / evaluación | Informe de eventos: avisos emitidos, tiempos de respuesta y pérdidas evitadas estimadas con método declarado | 4.678,80 | 9.357,60 | Informe por evento y consolidado de temporada |
+| MRV / evaluación | Evaluación independiente antes de escalar cobertura (propuesta, no confirmada) | 5.495,70 | 10.991,40 | Informe del evaluador independiente propuesto |
+| Administración | Gestión del grant y contabilidad: libro completo de gastos por subpartida con código único | 7.206,50 | 14.413,00 | Libro de gastos conciliado con banco y facturas |
+| Administración | Contratación y compras de sensores con cotizaciones competitivas según el umbral acordado | 4.425,75 | 8.851,50 | Expedientes de compra con cotizaciones comparadas |
+| Administración | Oficina, comunicaciones, permisos y costes bancarios del proyecto | 3.213,00 | 6.426,00 | Facturas, permisos y extractos bancarios |
+| Administración | Informes al financista y data room de diligencia actualizado | 2.654,75 | 5.309,50 | Informes entregados y registro de acceso al data room |
+| Contingencia | Reserva de reposición de sonda o estación dañada por tormenta, inundación o salinidad | 6.749,40 | 13.498,80 | Acta de daño, nº de serie retirado y del sustituto; aprobación escrita previa |
+| Contingencia | Reserva para flete e importación de repuestos críticos de telemetría | 4.085,20 | 8.170,40 | Cotizaciones comparadas y aprobación escrita previa |
+| Contingencia | Reserva para visitas correctivas extraordinarias si una estación crítica queda fuera de servicio | 3.165,40 | 6.330,80 | Informe de fallo y aprobación escrita previa |
+| **Total** |  | **350.000,00** | **700.000,00** |  |
+
+- Las cifras de esta tabla son *supuesto* de nota conceptual, al centavo para que la suma sea comprobable, no cotizaciones: antes de desembolsar cada tramo se presenta la cotización final de las subpartidas que ese tramo financia, y cualquier diferencia se explica por escrito.
+- La comisión de la agencia fiduciaria, si la ruta la exige, va fuera de este presupuesto y se declara aparte; no se descuenta de ninguna subpartida sin aprobación escrita del financista.
+- La contingencia solo se usa con aprobación escrita previa del financista, subpartida a subpartida, con la evidencia indicada en la tabla. El saldo no gastado se devuelve al financista o se reasigna solo con su aprobación escrita; nunca se absorbe en silencio.
+- Cada gasto se registra en un libro único con código único, fecha, proveedor, factura o recibo, contrato u orden, prueba de pago, tipo de cambio aplicado si el gasto es en CUP u otra moneda, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Sin ese registro completo, el gasto no se reconoce como ejecutado.
+- Las compras se hacen con cotizaciones competitivas según un umbral que se acuerda por escrito con el financista antes del primer desembolso (número de cotizaciones por importe, excepciones justificadas y publicación de adjudicaciones en el tablero).
+- La contraparte, el verificador independiente y el auditor citados en este documento son siempre «propuesto, no confirmado» hasta que exista acuerdo firmado; ningún socio ni compromiso se da por hecho en esta tabla.
+
+### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+
+El dinero no se entrega por adelantado ni contra promesas: se desembolsa en cinco tramos, cada uno liberado solo cuando el hito anterior está verificado con la evidencia indicada. Sin hito verificado no hay siguiente tramo.
+
+| Tramo | Hito verificable | Evidencia que lo prueba | % | Bajo (USD) | Alto (USD) |
+|---|---|---|---:|---:|---:|
+| Tramo 1 — Fase 0 (Meses 1–3) | Protocolo antes que sensores: puntos, umbrales y responsabilidades acordados con las autoridades propuestas; autorizaciones de sensores/pozos y de espectro tramitadas; línea base de tiempos de detección medida. | Protocolo firmado, autorizaciones registradas e informe de línea base | 15 % | 52.500,00 | 105.000,00 |
+| Tramo 2 — Fase 1 (Meses 3–8) | Piloto instalado y calibrado (5 estaciones de nivel/salinidad + 5 pluviométricas/meteorológicas en bajo); plataforma de umbrales y difusión SMS/radio operando; primer simulacro comunitario realizado. | Actas de instalación/calibración por estación, registro señal→aviso y acta de simulacro | 35 % | 122.500,00 | 245.000,00 |
+| Tramo 3 — Fase 2 (Meses 8–14) | Operación continua con calibraciones trimestrales y limpieza de bioincrustación; umbrales ajustados con datos reales; aciertos y falsas alarmas publicados. | Serie de disponibilidad, fichas de calibración y registro público de falsas alarmas | 30 % | 105.000,00 | 210.000,00 |
+| Tramo 4 — Fase 3 (Meses 14–18) | Evaluación independiente entregada (propuesta, no confirmada); escala hasta 15 estaciones solo si hay recurrente firmado y protocolo funcionando, o consolidación del piloto mantenible. | Informe de evaluación, recurrente firmado o acta de consolidación del piloto | 10 % | 35.000,00 | 70.000,00 |
+| Tramo 5 — Cierre | Informe final de eventos, traspaso de estaciones y repuestos con inventario, y auditoría de gastos conciliada. | Informe de eventos/auditoría, acta de traspaso y libro de gastos final | 10 % | 35.000,00 | 70.000,00 |
+| **Total** |  |  | **100 %** | **350.000,00** | **700.000,00** |
+
+**Plan de seguimiento cercano.**
+
+- **Tablero público mensual:** presupuesto frente a ejecutado por subpartida (agregados), semáforo de hitos de los cinco tramos, KPIs del proyecto (estaciones operando con disponibilidad ≥90 %; tiempo señal→aviso difundido; tiempo de detección de incendios frente a la línea base; falsas alarmas / avisos totales; y simulacros comunitarios realizados) y documentos/fotografías de avance, con la privacidad y los datos sensibles protegidos: los datos de pozos, infraestructura y ubicaciones sensibles se publican solo agregados; el detalle operativo queda restringido a las autoridades y roles autorizados.
+- **Informe mensual breve al financista** (máximo dos páginas más el libro de gastos del mes): qué se gastó por subpartida, qué hito avanzó, qué se desvió y qué decisión se necesita. **Llamada trimestral** de revisión con acta y acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas): el verificador/auditor propuesto, no confirmado, contrasta hitos, KPIs y una muestra de gastos contra facturas, activos y resultados en campo, y su informe se entrega al financista y se publica en versión agregada.
+- **Visita de medio término y visita de cierre propuestas** para el financista o su verificador propuesto, más un **recorrido virtual mensual** (vídeo en directo o grabado con fecha) por los sitios y equipos financiados, para ver el avance sin depender solo de informes.
+- **Libro completo visible:** el financista ve el libro completo de gastos con sus evidencias, con las únicas redacciones de privacidad y seguridad necesarias (datos personales, coordenadas sensibles); el público ve los mismos importes agregados por subpartida en el tablero mensual. No hay una contabilidad para el financista y otra para el público: hay un solo libro, con dos niveles de detalle.
+
+- **Alertas de desviación, con umbrales claros y aviso sin esperar al informe mensual:** desviación superior al 10 % en una subpartida frente a lo presupuestado para el periodo; retraso superior a 30 días en un hito; KPI por debajo del 80 % de la meta del periodo; y cualquier incidente de salvaguardas o privacidad, avisado al financista en un máximo de 72 horas desde su detección.
+- **Si un hito no se cumple:** el siguiente desembolso se pausa automáticamente —sin hito verificado no hay siguiente tramo—; en 15 días se presenta un plan de corrección con causa, coste y nueva fecha; cualquier reasignación entre subpartidas o tramos exige aprobación escrita previa del financista; y si el plan no corrige el incumplimiento, se procede a un cierre ordenado: se protegen los activos y datos ya creados, se audita lo gastado y se devuelve el saldo no gastado.
+
 ## 12. Sostenibilidad e ingresos
 
 Es infraestructura pública de gestión de riesgo: la paga el presupuesto institucional, no donaciones anuales. El recurrente *estimado* de USD 55.000–110.000/año cubre técnico de red, calibración, baterías, SIM/datos, reposición del 10 % anual de sensores y pasarela SMS. El retorno económico se expresa como pérdidas evitadas medidas en el informe de eventos —hectáreas no quemadas, horas de respuesta ganadas— con método declarado, no como ingreso en efectivo. Regla propuesta e innegociable: sin partida recurrente firmada por la institución ancla, la red no pasa de 5 estaciones, y el grant financia entonces el piloto completo y evaluado en vez de una cobertura mayor condenada a apagarse.
