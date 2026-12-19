@@ -2,7 +2,7 @@
 
 | Campo | Detalle |
 |---|---|
-| Estado | Concepto financiable en preparación. Ningún socio, contraparte, comprador ni financista consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
+| Estado | Concepto financiable en preparación. Ningún socio, contraparte, comprador ni entidad financiadora consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
 | Sector | Ecoturismo comunitario / bioeconomía |
 | Plazo | 12 meses |
 | Presupuesto grant (sin comisión de agencia) | USD 180.000–400.000 |
@@ -11,11 +11,11 @@
 | Cofinanciamiento plausible, no comprometido | 15–30 % del grant en especie/CUP: USD 27.000–54.000 (bajo) / USD 60.000–120.000 (alto) |
 | Recurrente año 2+ estimado | USD 30.000–65.000/año |
 | Rutas de financiamiento propuestas | UE vía Delegación/contraparte institucional · operadores privados sin nexo prohibido · filantropía vía intermediario conforme · NO ruta con nexo EE. UU. sin dictamen OFAC previo |
-| Fecha / base | 18-12-2026 · ESTUDIO-FINANCISTAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md (matriz de permisos y Anexo C) · web/index.html (ficha 07) |
+| Fecha / base | 18-12-2026 · ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md (matriz de permisos y Anexo C) · web/index.html (ficha 07) |
 
 ## 1. Resumen ejecutivo
 
-La visitación a un humedal Ramsar/MAB sin capacidad de carga fina ni reparto transparente puede dañar el sitio y dejar poco a quien guía. Visitación Inteligente pone cupos antes que ventas: reservas con límite por sitio y horario, QR de acceso, panel de capacidad para ECOCIENZAP/operadora, cierre avisado cuando el sitio lo exige y visualización pública de cuánto llega a guías locales y cuánto al fondo de conservación. Es el proyecto con ingreso propio más claro de la cartera —comisión de reserva y porcentaje público a conservación— y también el de mayor riesgo legal: el MINTUR fue designado SDN por EE. UU. el 13-07-2026, por lo que todo nexo con EE. UU. (financista, operador, plataforma de pago, turista, equipo/software) exige dictamen OFAC previo y canal de pago probado. Sin operadora autorizada, cupos del plan de manejo y canal legal de cobro, no se vende ni una reserva. Bajo: USD 180.000, 12 meses, 2 sitios. Alto: USD 400.000, 4–5 sitios.
+La visitación a un humedal Ramsar/MAB sin capacidad de carga fina ni reparto transparente puede dañar el sitio y dejar poco a quien guía. Visitación Inteligente pone cupos antes que ventas: reservas con límite por sitio y horario, QR de acceso, panel de capacidad para ECOCIENZAP/operadora, cierre avisado cuando el sitio lo exige y visualización pública de cuánto llega a guías locales y cuánto al fondo de conservación. Es el proyecto con ingreso propio más claro de la cartera —comisión de reserva y porcentaje público a conservación— y también el de mayor riesgo legal: el MINTUR fue designado SDN por EE. UU. el 13-07-2026, por lo que todo nexo con EE. UU. (entidad financiadora, operador, plataforma de pago, turista, equipo/software) exige dictamen OFAC previo y canal de pago probado. Sin operadora autorizada, cupos del plan de manejo y canal legal de cobro, no se vende ni una reserva. Bajo: USD 180.000, 12 meses, 2 sitios. Alto: USD 400.000, 4–5 sitios.
 
 ## 2. Contexto y evidencia (con fuentes)
 
@@ -29,7 +29,7 @@ Visitación sin cupos finos, sin trazabilidad del ingreso a guías y sin porcent
 
 ## 4. Teoría de cambio
 
-Si el cupo del plan de manejo se convierte en regla del sistema de reservas; si cada reserva deja rastro de precio, guía y fondo; y si el reparto se audita y publica, entonces el ingreso premia cuidar el sitio y no saturarlo, y el visitante sabe a dónde va su dinero. Supuestos: ECOCIENZAP/operadora aceptan cupos y auditoría, guías habilitados suficientes, canal de pago legal y demanda real medida antes de escalar.
+Si el cupo del plan de manejo se convierte en regla del sistema de reservas; si cada reserva deja rastro de precio, guía y fondo; y si el reparto se audita y publica, entonces el ingreso premia cuidar el sitio y no saturarlo, y el visitante sabe a dónde va los recursos invertidos. Supuestos: ECOCIENZAP/operadora aceptan cupos y auditoría, guías habilitados suficientes, canal de pago legal y demanda real medida antes de escalar.
 
 ## 5. Objetivos
 
@@ -97,13 +97,13 @@ Método del estudio presupuestario: bajo/alto es alcance distinto, no el mismo p
 | Contingencia | 7.200 | 4 % | 16.000 | 4 % |
 | **Total** | **180.000** | **100 %** | **400.000** | **100 %** |
 
-Suma verificada: las nueve partidas suman exactamente el rango publicado. USD 90.000–100.000 por sitio activado con cupos y reparto auditado (2–4 sitios de referencia en el estudio presupuestario; alto 4–5 sitios según alcance). Software es el corazón (17–18 %): reservas offline-tolerantes, pagos, QR y panel. No incluye muelles ni senderos mayores: declararlo si el financista espera infraestructura.
+Suma verificada: las nueve partidas suman exactamente el rango publicado. USD 90.000–100.000 por sitio activado con cupos y reparto auditado (2–4 sitios de referencia en el estudio presupuestario; alto 4–5 sitios según alcance). Software es el corazón (17–18 %): reservas offline-tolerantes, pagos, QR y panel. No incluye muelles ni senderos mayores: declararlo si el entidad financiadora espera infraestructura.
 
 Cofinanciamiento: 15–30 % plausible en especie/CUP (personal ya empleado, locales, vehículos/embarcaciones, datos existentes, tiempo comunitario valorado con método), sin compromiso firmado que conste. No prometer efectivo en divisas de la contraparte sin carta.
 
-### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+### 11.1 Asignación presupuestaria detallada: presupuesto por subpartida (escenarios bajo y alto)
 
-La Ciénaga de Zapata es un humedal Ramsar y Reserva de la Biosfera que recibe visitantes sin cupos finos por sitio ni reparto transparente: así, la visitación puede dañar el sitio y dejar poco a quienes guían. Este proyecto pone el cupo antes que la venta y hace auditable cada reserva: cuánto pagó el visitante, cuánto llegó al guía local y cuánto entró al fondo de conservación. Cada centavo del financista se desglosa aquí por subpartida con su evidencia, para que pueda comprobar la legalidad, el cupo y el reparto antes de que se venda una sola reserva, sin tener que creerlo de palabra.
+La Ciénaga de Zapata es un humedal Ramsar y Reserva de la Biosfera que recibe visitantes sin cupos finos por sitio ni reparto transparente: así, la visitación puede dañar el sitio y dejar poco a quienes guían. Este proyecto pone el cupo antes que la venta y hace auditable cada reserva: cuánto pagó el visitante, cuánto llegó al guía local y cuánto entró al fondo de conservación. Asignación presupuestaria detallada del entidad financiadora se desglosa aquí por subpartida con su evidencia, para que pueda comprobar la legalidad, el cupo y el reparto antes de que se venda una sola reserva, sin tener que creerlo de palabra.
 
 La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de este proyecto. Los importes, al centavo, suman exactamente cada partida y el total bajo y alto ya publicados; no se añade ni se quita un centavo del presupuesto aprobado en la sección 11.
 
@@ -140,7 +140,7 @@ La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de e
 | Administración (PMC ejecutor) | Contabilidad, contratos, nómina y libro de gastos separado del libro de reparto | 3.466,80 | 7.294,00 | Libro de gastos y conciliaciones bancarias |
 | Administración (PMC ejecutor) | Oficina, comunicaciones y gastos bancarios del proyecto | 2.192,40 | 4.716,00 | Facturas y estados bancarios |
 | Administración (PMC ejecutor) | Compras, cotizaciones e inventario de equipos QR/señalización con n.º de serie | 1.932,30 | 4.528,00 | Expedientes de compra e inventario firmado |
-| Administración (PMC ejecutor) | Informes al financista, tablero de seguimiento y archivo de evidencias | 1.408,50 | 3.462,00 | Informes enviados y registro de publicación |
+| Administración (PMC ejecutor) | Informes al entidad financiadora, tablero de seguimiento y archivo de evidencias | 1.408,50 | 3.462,00 | Informes enviados y registro de publicación |
 | Contingencia | Reserva para cambio de canal de pago o dictamen legal adicional si aparece un nexo prohibido | 2.625,84 | 5.484,80 | Dictamen y aprobación escrita previa |
 | Contingencia | Reserva para reposición de lectores QR y señalización dañada | 1.773,36 | 4.075,20 | Acta de daño y aprobación escrita |
 | Contingencia | Reserva para cierre prolongado de un sitio por clima o fauna | 1.524,96 | 3.622,40 | Acta de cierre y aprobación escrita |
@@ -151,13 +151,13 @@ Notas de control del gasto:
 
 - Cifras *supuesto* de nota conceptual, no cotización: antes de desembolsar cada tramo se presenta la cotización final por subpartida y, si difiere, se ajusta el alcance o se pide aprobación escrita; nunca se gasta por encima de lo aprobado sin esa aprobación.
 - La comisión de agencia/fiduciaria queda fuera de estas cifras y se añade encima según la ruta de financiamiento que se acuerde; no está escondida en ninguna subpartida.
-- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del financista y con la evidencia indicada en la tabla.
-- El saldo no gastado al cierre se devuelve al financista o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
-- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el financista puede revisar.
-- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el financista antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
+- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del entidad financiadora y con la evidencia indicada en la tabla.
+- El saldo no gastado al cierre se devuelve al entidad financiadora o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
+- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el entidad financiadora puede revisar.
+- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el entidad financiadora antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
 - Contraparte, verificador independiente y auditor se citan siempre como propuestos, no confirmados: ningún socio ni compromiso se da por hecho en estas cifras.
 
-### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+### 11.2 Desembolsos por hitos y seguimiento cercano del entidad financiadora
 
 El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales del proyecto. El primer tramo se libera contra el acuerdo firmado y el plan de la Fase 0 aprobado; cada tramo siguiente solo se libera cuando el hito de la fase anterior está verificado con la evidencia de la tabla, y el último tramo queda retenido contra el cierre verificado. Sin hito verificado no hay siguiente tramo.
 
@@ -170,16 +170,16 @@ El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tr
 | Tramo 5 — Cierre | Cierre verificado: evaluación final e informe de visitación, ingresos y reparto entregados, modelo de comisión/fondo del año 2 con supuestos marcados, traspaso del sistema e inventario firmados y saldo no gastado devuelto o reasignado solo con aprobación escrita. | Evaluación final, informe de reparto, acta de traspaso y conciliación final | 10,00 % | 18.000,00 | 40.000,00 |
 | **Total** |  |  | **100,00 %** | **180.000,00** | **400.000,00** |
 
-Plan de seguimiento cercano del financista:
+Plan de seguimiento cercano del entidad financiadora:
 
 - **Tablero público de seguimiento, actualizado mensualmente:** presupuesto frente a ejecutado por cada subpartida de la sección 11.1, semáforo de hitos de los cinco tramos, KPIs del proyecto (sitios activos con cupos/QR (2/4–5), reservas digitales sobre el total piloto (meta 60 % [Supuesto]), ingresos a guías trazables en el sistema (100 %), porcentaje a conservación publicado y transferido (100 % de lo prometido) y sobrecupos/cierres sin aviso (0)) y documentos y fotos de evidencia, con la privacidad protegida y los datos sensibles (datos personales de visitantes y guías y datos comerciales de la operadora propuesta) fuera del tablero público o agregados.
-- **Informe mensual breve al financista:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
-- **Llamada trimestral** con el financista para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
-- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el financista), con informes compartidos íntegros con el financista.
+- **Informe mensual breve al entidad financiadora:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
+- **Llamada trimestral** con el entidad financiadora para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el entidad financiadora), con informes compartidos íntegros con el entidad financiadora.
 - **Visita de medio término y visita de cierre propuestas** (una visita a un sitio piloto en operación, con lectura de QR y libro de reparto del día), más un **recorrido virtual mensual** por el tablero y la evidencia del mes para quien no pueda viajar.
-- **Libro completo de gastos visible para el financista**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
-- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al financista en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
-- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
+- **Libro completo de gastos visible para el entidad financiadora**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al entidad financiadora en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del entidad financiadora y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
 
 ## 12. Sostenibilidad e ingresos
 
@@ -195,7 +195,7 @@ Recurrente USD 30.000–65.000/año cubierto por comisión de reserva est. 5–1
 | Porcentaje a conservación publicado y transferido | No consta | 100 % de lo prometido | Estado del fondo | Trimestral |
 | Sobrecupo / cierres no avisados | Por levantar | 0 sobrecupos; 0 cierres sin aviso | Panel + registro QR | Por día de operación |
 
-Tablero público agregado trimestral y reporte al financista según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
+Tablero público agregado trimestral y reporte al entidad financiadora según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
 
 ## 14. Riesgos y salvaguardas
 
@@ -203,7 +203,7 @@ Participación documentada con actas, género y juventud con metas acordadas, da
 
 | Riesgo | Nivel | Mitigación / puerta |
 |---|---|---|
-| MINTUR SDN / nexo EE. UU. (OFAC) | Bloqueante | Designación SDN 13-07-2026 (Orden Ejecutiva 14404 según estudio): dictamen OFAC previo si financista, operador, plataforma, turista, equipo/software o banco corresponsal USD tiene nexo EE. UU.; licencias generales 515.575/590/591 con límites, no asumir cobertura; revisar también EAR para equipos/software. |
+| MINTUR SDN / nexo EE. UU. (OFAC) | Bloqueante | Designación SDN 13-07-2026 (Orden Ejecutiva 14404 según estudio): dictamen OFAC previo si entidad financiadora, operador, plataforma, turista, equipo/software o banco corresponsal USD tiene nexo EE. UU.; licencias generales 515.575/590/591 con límites, no asumir cobertura; revisar también EAR para equipos/software. |
 | Vender sin operadora/cupos/canal legal | Bloqueante | Puerta Fase 0: operadora autorizada, cupos del plan, pago probado; si falla, el proyecto entrega diseño y bloqueo documentado, no ventas. |
 | Saturación de sitios sensibles | Alto | Cupos duros en el sistema, cierres por fauna/clima, coordenadas sensibles no públicas. |
 | Captura del reparto por intermediarios | Alto | Libro auditable, turnos de guías transparentes, publicación agregada, mecanismo de quejas. |
@@ -225,9 +225,9 @@ Este proyecto se guía en los proyectos aprobados/financiados más parecidos a e
 | Kuxatur, México (GEF/PNUD, estudio base) | Cifra por confirmar entre fuentes: no usar monto | Política + emprendimientos + monitoreo + fondo local de turismo sostenible | Combinar reglas (cupos), emprendimiento local, monitoreo y fondo; no solo app de reservas | Contexto institucional mexicano distinto; en Cuba mandan ECOCIENZAP/operadora/MINTUR y OFAC | https://www.thegef.org/projects-operations/database |
 | Ecovalor, Cuba (GEF/PNUD, estudio base) | GEF USD 9.580.653 + Gobierno USD 37,8 M | Valor económico de servicios ecosistémicos, incluido turismo en Zapata | Valorar el servicio antes de fijar precio/cupos; usar valoración para negociar reparto, no para inflar demanda | Proyecto de valoración/política, no operador turístico: no atribuirle ventas | https://www.thegef.org/projects-operations/database |
 
-## 17. Pedido al financista
+## 17. Propuesta de participación financiera
 
-Financiar primero la puerta legal y el piloto de 2 sitios (USD 180.000), con escala a USD 400.000 solo tras dictamen OFAC cuando aplique, canal de pago probado, demanda real medida y reparto auditado. Pedido explícito al financista con nexo EE. UU.: no comprometer fondos hasta dictamen escrito; al financista sin nexo: probar el canal bancario con transferencia pequeña legal antes de anunciar montos.
+Financiar primero la puerta legal y el piloto de 2 sitios (USD 180.000), con escala a USD 400.000 solo tras dictamen OFAC cuando aplique, canal de pago probado, demanda real medida y reparto auditado. Pedido explícito al entidad financiadora con nexo EE. UU.: no comprometer fondos hasta dictamen escrito; al entidad financiadora sin nexo: probar el canal bancario con transferencia pequeña legal antes de anunciar montos.
 
 Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contraparte), no desembolso inmediato. Condiciones previas a desembolso: responsable legal y cuenta, contraparte y cartas, permisos críticos, presupuesto Excel validado, salvaguardas y mecanismo de quejas operativos, cofinanciamiento con método y compromiso de recurrente o alcance reducido a piloto.
 
@@ -235,7 +235,7 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 
 | Nivel | Enunciado | Indicador | Medio de verificación | Supuesto |
 |---|---|---|---|---|
-| Impacto | Si el cupo del plan de manejo se convierte en regla del sistema de reservas; si cada reserva deja rastro de precio, guía y fondo; y si el reparto se audita y publica, entonces el ingreso premia cuidar el sitio y no saturarlo, y el visitante sabe a dónde va su dinero. | KPIs de la sección 13 | Evaluación independiente | Contraparte y recurrente firmados |
+| Impacto | Si el cupo del plan de manejo se convierte en regla del sistema de reservas; si cada reserva deja rastro de precio, guía y fondo; y si el reparto se audita y publica, entonces el ingreso premia cuidar el sitio y no saturarlo, y el visitante sabe a dónde va los recursos invertidos. | KPIs de la sección 13 | Evaluación independiente | Contraparte y recurrente firmados |
 | Resultado | Activar 2 (bajo) a 4–5 sitios (alto) con cupos, QR y panel de capacidad. | Meta bajo/alto | Registro y verificación de campo | Permisos previos obtenidos |
 | Productos | Motor de reservas tolerante a offline con cupos por sitio/horario y QR. | Entrega aceptada | Acta/informe fechado | Equipos y personal disponibles |
 | Actividades | Fases 0–3 de la sección 7 | Hitos por fase | Tablero y reportes trimestrales | Sin bloqueo legal/bancario |
@@ -248,7 +248,7 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [Supuesto] Cofinanciamiento en especie/CUP se valora con método explícito y tipo de cambio declarado; no consta compromiso.
 - [Supuesto] Recurrente año 2+ lo firma quien se indica o el alcance se reduce a piloto.
 - [Supuesto] Conectividad/apagones obligan a offline-first con SMS/radio; no se asume internet continuo.
-- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con financista no estadounidense.
+- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con entidad financiadora no estadounidense.
 - [Supuesto] Las metas marcadas como meta/supuesto no son resultados ni línea base; se miden en los primeros 90 días.
 - [Límite] No constan: contraparte firmada, responsable legal, población/visitación actuales, plan de manejo vigente verificado, compradores/operadora comprometidos ni próxima convocatoria aplicable.
 
@@ -264,4 +264,4 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [ ] Equipo, CV y responsable legal [por definir]
 - [ ] Q&A de diligencia con respuestas fechadas
 
-Fuentes base del documento: estudios de financistas y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada, ficha web del proyecto y fuentes de la sección comparativa. Ningún logo de financista se usa como respaldo.
+Fuentes base del documento: estudios de entidades financiadoras y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada, ficha web del proyecto y fuentes de la sección comparativa. Ningún logo de entidad financiadora se usa como respaldo.

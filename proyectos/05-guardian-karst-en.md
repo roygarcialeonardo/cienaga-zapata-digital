@@ -2,7 +2,7 @@
 
 | Field | Detail |
 |---|---|
-| Status | Funder-ready concept in preparation. No partner, counterpart, buyer or funder is documented as confirmed; nobody has been contacted for this document. Every institution cited is a proposed route to verify. Cost figures: concept-note budget with marked assumptions, not a quotation. |
+| Status | Financing partner-ready concept in preparation. No partner, counterpart, buyer or financing partner is documented as confirmed; nobody has been contacted for this document. Every institution cited is a proposed route to verify. Cost figures: concept-note budget with marked assumptions, not a quotation. |
 | Sector | Water / climate adaptation / environmental health |
 | Timeline | 15 months |
 | Grant budget (excluding agency fee) | USD 200,000–450,000 |
@@ -11,11 +11,11 @@
 | Plausible co-financing, not committed | 25–35 % of grant in kind/CUP: USD 50,000–70,000 (low) / USD 112,500–157,500 (high) |
 | Estimated year 2+ recurrent | USD 25,000–50,000/year |
 | Proposed financing routes | GEF (accredited agency) · GCF via accredited entity and NDA/CITMA no-objection · Adaptation Fund via accredited implementer and Designated Authority endorsement · component within an already financed programme |
-| Date / basis | 18-12-2026 · ESTUDIO-FINANCISTAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md (permit matrix and Annex C) · web/index.html (profile 05) |
+| Date / basis | 18-12-2026 · ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md (permit matrix and Annex C) · web/index.html (profile 05) |
 
 ## 1. Executive summary
 
-The Ciénaga sits on a coastal karst aquifer: fresh water floats over salt water, and a breakdown, drought or poorly managed abstraction is discovered today only when the source already fails. Karst Guardian turns wells, springs and supply points into a monitored network: a georeferenced inventory with an owner per source, offline/SMS citizen reporting, conductivity sensors at sentinel points, confirmation sampling before any health decision, and a municipal dashboard publishing what was reported, who responds and in how long. It does not promise water or repair pumps: it promises verifiable information and enforceable response times, which is what a funder can audit. The low scenario (USD 200,000, 15 months) proves the system on 50 sources; the high scenario (USD 450,000) extends it to 150 sources with telemetry. Without a signed recurrent budget for sampling and calibration, the project must remain a pilot.
+The Ciénaga sits on a coastal karst aquifer: fresh water floats over salt water, and a breakdown, drought or poorly managed abstraction is discovered today only when the source already fails. Karst Guardian turns wells, springs and supply points into a monitored network: a georeferenced inventory with an owner per source, offline/SMS citizen reporting, conductivity sensors at sentinel points, confirmation sampling before any health decision, and a municipal dashboard publishing what was reported, who responds and in how long. It does not promise water or repair pumps: it promises verifiable information and enforceable response times, which is what a financing partner can audit. The low scenario (USD 200,000, 15 months) proves the system on 50 sources; the high scenario (USD 450,000) extends it to 150 sources with telemetry. Without a signed recurrent budget for sampling and calibration, the project must remain a pilot.
 
 ## 2. Context and evidence (with sources)
 
@@ -101,9 +101,9 @@ Verified sum: the nine lines add up exactly to the published range. USD 1,330–
 
 Co-financing: 25–35 % plausible in kind/CUP (already-employed staff, premises, vehicles/boats, existing data, community time valued with method), with no documented signed commitment. Do not promise counterpart foreign-currency cash without a letter.
 
-### 11.1 Every cent: budget by sub-line (low and high scenarios)
+### 11.1 Detailed budget allocation: budget by sub-line (low and high scenarios)
 
-Ciénaga de Zapata depends on a coastal karst aquifer where fresh water floats over salt water: when a source turns saline or a breakdown is learned of late, the damage has already reached the households, institutions and ecosystems that depend on that fresh water in a Ramsar Site and Biosphere Reserve. This project does not fund general promises, but a verifiable network of sources with a named owner, calibrated sentinel points and published response times. That is why every cent is set out here by sub-line with the evidence behind it: the funder does not have to take it on trust, but can verify it source by source, sensor by sensor and expense by expense.
+Ciénaga de Zapata depends on a coastal karst aquifer where fresh water floats over salt water: when a source turns saline or a breakdown is learned of late, the damage has already reached the households, institutions and ecosystems that depend on that fresh water in a Ramsar Site and Biosphere Reserve. This project does not fund general promises, but a verifiable network of sources with a named owner, calibrated sentinel points and published response times. That is why every budget line is set out here by sub-line with the evidence behind it: the financing partner does not have to take it on trust, but can verify it source by source, sensor by sensor and expense by expense.
 
 The table breaks the nine already-published lines down into concrete sub-lines of this project. The amounts, to the cent, add up exactly to each line and to the already-published low and high totals; not one cent is added to or taken from the budget in section 11.
 
@@ -140,8 +140,8 @@ The table breaks the nine already-published lines down into concrete sub-lines o
 | Administration (executor PMC) | Accounting, payroll, contracts and filing of the expense ledger | 3,852.00 | 8,205.75 | Expense ledger and bank reconciliations |
 | Administration (executor PMC) | Project office, communications and bank charges | 2,436.00 | 5,305.50 | Invoices and bank statements |
 | Administration (executor PMC) | Procurement management, quotations and asset inventory with serial number and location | 2,147.00 | 5,094.00 | Procurement files and signed inventory |
-| Administration (executor PMC) | Funder reports, monitoring dashboard and evidence archive | 1,565.00 | 3,894.75 | Reports sent and publication log |
-| Contingency | Reserve for price or freight variation on loggers and meters | 2,757.60 | 6,530.40 | Only with the funder's prior written approval |
+| Administration (executor PMC) | Financing partner reports, monitoring dashboard and evidence archive | 1,565.00 | 3,894.75 | Reports sent and publication log |
+| Contingency | Reserve for price or freight variation on loggers and meters | 2,757.60 | 6,530.40 | Only with the financing partner's prior written approval |
 | Contingency | Reserve to replace a damaged or lost sentinel sensor | 2,210.40 | 5,124.60 | Damage/loss record and written approval |
 | Contingency | Reserve for extra confirmation sampling after a salinity alert | 1,774.40 | 3,715.20 | Extra chain of custody and written approval |
 | Contingency | Reserve for access and weather: cut-off routes or repeated source visits | 1,257.60 | 2,629.80 | Route sheets and written approval |
@@ -151,13 +151,13 @@ Expenditure-control notes:
 
 - Figures are concept-note *assumptions*, not a quotation: before each tranche is disbursed, the final quotation per sub-line is presented and, if it differs, scope is adjusted or written approval is requested; nothing is spent above what was approved without that approval.
 - The agency/fiduciary fee is outside these figures and is added on top according to the financing route agreed; it is not hidden in any sub-line.
-- Contingency is not a free pool: it is used only, sub-line by sub-line, with the funder's prior written approval and with the evidence shown in the table.
-- Any unspent balance at closure is returned to the funder or reallocated only with its written approval; it is not absorbed into running costs without a trace.
-- Every expense is recorded with a unique code, date, supplier, invoice or receipt, contract where applicable, proof of payment, exchange rate applied if the expense is in CUP, serial number and location of assets purchased, and the name of who approved it. That record is the complete expense ledger the funder can review.
-- Purchases are made with competitive quotations according to the threshold to be agreed with the funder before the first disbursement [threshold to be agreed]; above that threshold, the quotations received and the selection criterion are kept in the procurement file.
+- Contingency is not a free pool: it is used only, sub-line by sub-line, with the financing partner's prior written approval and with the evidence shown in the table.
+- Any unspent balance at closure is returned to the financing partner or reallocated only with its written approval; it is not absorbed into running costs without a trace.
+- Every expense is recorded with a unique code, date, supplier, invoice or receipt, contract where applicable, proof of payment, exchange rate applied if the expense is in CUP, serial number and location of assets purchased, and the name of who approved it. That record is the complete expense ledger the financing partner can review.
+- Purchases are made with competitive quotations according to the threshold to be agreed with the financing partner before the first disbursement [threshold to be agreed]; above that threshold, the quotations received and the selection criterion are kept in the procurement file.
 - Counterpart, independent verifier and auditor are always cited as proposed, not confirmed: no partner or commitment is taken for granted in these figures.
 
-### 11.2 Milestone-based disbursements and close funder monitoring
+### 11.2 Milestone-based disbursements and close financing partner monitoring
 
 The money is not handed over at once or against promises: it is disbursed in five tranches tied to the project's real phases. The first tranche is released against the signed agreement and the approved Phase 0 plan; each subsequent tranche is released only when the previous phase's milestone is verified with the evidence in the table, and the last tranche is retained against verified closure. Without a verified milestone there is no next tranche.
 
@@ -170,16 +170,16 @@ The money is not handed over at once or against promises: it is disbursed in fiv
 | T5 — Closure | Verified closure: independent final evaluation delivered, handover of registry, sensors and inventory signed, recurrent sampling/calibration commitment signed or documented orderly reduction, and unspent balance returned or reallocated only with written approval. | Final evaluation, handover record with inventory, recurrent commitment or reduction plan and final reconciliation | 10.00 % | 20,000.00 | 45,000.00 |
 | **Total** |  |  | **100.00 %** | **200,000.00** | **450,000.00** |
 
-Close funder-monitoring plan:
+Close financing partner-monitoring plan:
 
 - **Public monitoring dashboard, updated monthly:** budget versus actuals for every sub-line in section 11.1, a traffic light for the five tranche milestones, the project KPIs (sources inventoried with a named owner (50/150), sentinel points operating and calibrated (2/4–6), mean response time to a validated report (target ≤72 h), salinity alerts with analytical confirmation (100%) and weeks with the dashboard published (≥95%)) and evidence documents and photos, with privacy protected and sensitive data (sensitive source coordinates and personal data of people who file reports) kept off the public dashboard or aggregated.
-- **Brief monthly report to the funder:** the month's spending by sub-line, milestones advanced or delayed, period KPIs, risks and decisions needing its approval; without a report, the next tranche is not requested.
-- **Quarterly call** with the funder to review the dashboard, deviations and upcoming milestones, with a brief record of agreements.
-- **Six-monthly independent verification and closure audit/evaluation** (proposed, not confirmed; verifier and auditor separate from the executor and to be agreed with the funder), with full reports shared with the funder.
+- **Brief monthly report to the financing partner:** the month's spending by sub-line, milestones advanced or delayed, period KPIs, risks and decisions needing its approval; without a report, the next tranche is not requested.
+- **Quarterly call** with the financing partner to review the dashboard, deviations and upcoming milestones, with a brief record of agreements.
+- **Six-monthly independent verification and closure audit/evaluation** (proposed, not confirmed; verifier and auditor separate from the executor and to be agreed with the financing partner), with full reports shared with the financing partner.
 - **Proposed mid-term and closure visits** (a visit to pilot sources and to a sentinel point with its calibration log), plus a **monthly virtual walkthrough** of the dashboard and the month's evidence for anyone who cannot travel.
-- **Complete expense ledger visible to the funder**, redacted only for privacy and security; the public sees sub-line aggregates on the dashboard, without personal or sensitive data.
-- **Deviation alerts with clear thresholds:** deviation greater than 10% in a sub-line, delay greater than 30 days on a milestone, KPI below 80% of the period target, and any safeguards or privacy incident notified to the funder within 72 hours. Each alert arrives with cause, impact and a proposed correction, not just the figure.
-- **If a milestone is not met:** automatic pause of the next disbursement, a correction plan presented within 15 days, reallocation of funds only with the funder's written approval and, if it is not corrected, orderly closure of the project with return of the unspent balance and handover of what has already been bought and documented.
+- **Complete expense ledger visible to the financing partner**, redacted only for privacy and security; the public sees sub-line aggregates on the dashboard, without personal or sensitive data.
+- **Deviation alerts with clear thresholds:** deviation greater than 10% in a sub-line, delay greater than 30 days on a milestone, KPI below 80% of the period target, and any safeguards or privacy incident notified to the financing partner within 72 hours. Each alert arrives with cause, impact and a proposed correction, not just the figure.
+- **If a milestone is not met:** automatic pause of the next disbursement, a correction plan presented within 15 days, reallocation of funds only with the financing partner's written approval and, if it is not corrected, orderly closure of the project with return of the unspent balance and handover of what has already been bought and documented.
 
 ## 12. Sustainability and income
 
@@ -195,7 +195,7 @@ This is public infrastructure: recurrent costs (USD 25,000–50,000/year: sampli
 | Reports with analytical confirmation where applicable | Not documented | 100% of salinity alerts | Chain of custody | Per event |
 | Dashboard published and updated | Does not exist | ≥95% of weeks | Publication log | Weekly |
 
-Quarterly public aggregated dashboard and funder reporting by route; sensitive data role-only. Mid-term evaluation as scale gate and independent final evaluation. No people/visitor KPI is calculated with an unverified denominator.
+Quarterly public aggregated dashboard and financing partner reporting by route; sensitive data role-only. Mid-term evaluation as scale gate and independent final evaluation. No people/visitor KPI is calculated with an unverified denominator.
 
 ## 14. Risks and safeguards
 
@@ -225,7 +225,7 @@ This project is guided by the approved/financed projects most similar to this sp
 | Niue IWRM — island karst aquifer protection (GEF) | GEF USD 500,000 + co-financing USD 2,139,000 (demonstration document) | Island karst vulnerable to contamination and rapid saline intrusion; water for a specific population | Treat saline intrusion and land use/supply as one system; tangible stress-reduction measures with quality indicators | Atoll island with different tenure and scale; in Zapata INRH/CAM and the protected area govern | http://www.pacificwater.org/userfiles/file/NiueDemo.pdf |
 | Mi Costa, Cuba (GCF/UNDP, executor AMA/CITMA) | GCF USD 23.9M + USD 20.3M national (base study) | Cuban coastal adaptation with anchor institution, hectare/people KPIs and Tarea Vida/NDC alignment | Accredited agency + state counterpart + national co-financing architecture; enter as evaluable component/pilot before requesting a larger programme | National coastal programme, not a well network: do not attribute drinking-water results to it | https://www.greenclimate.fund/countries/cuba |
 
-## 17. Ask to the funder
+## 17. Investment proposition
 
 Finance the 50-source pilot (USD 200,000) with a scale gate to the high scenario (USD 450,000) conditional on: INRH authorisation, confirmation protocol with Health, mid-term evaluation of data/times, and written recurrent commitment. Smaller entry alternative: a monitoring component within an already financed programme or a bounded community pilot, without promising full municipal coverage.
 
@@ -248,7 +248,7 @@ Decision requested at this stage: interest in due diligence and route (agency/co
 - [Assumption] In-kind/CUP co-financing is valued with explicit method and declared exchange rate; no commitment is documented.
 - [Assumption] Year 2+ recurrent costs are signed by the indicated payer or scope is reduced to pilot.
 - [Assumption] Connectivity/blackouts require offline-first with SMS/radio; continuous internet is not assumed.
-- [Assumption] If there is a US nexus in money, equipment, platform or people, prior OFAC opinion; USD correspondent banks may block even with a non-US funder.
+- [Assumption] If there is a US nexus in money, equipment, platform or people, prior OFAC opinion; USD correspondent banks may block even with a non-US financing partner.
 - [Assumption] Targets marked as target/assumption are not results or baseline; they are measured in the first 90 days.
 - [Limit] Not documented: signed counterpart, legal responsible party, current population/visitation, verified current management plan, committed buyers/operator, or next applicable call.
 
@@ -264,4 +264,4 @@ Decision requested at this stage: interest in due diligence and route (agency/co
 - [ ] Team, CVs and legal responsible party [to be defined]
 - [ ] Due-diligence Q&A with dated answers
 
-Base sources for this document: funder study and counterpart/permits/budget study of 18-12-2026 cited on the cover, web project profile, and comparative-section sources. No funder logo is used as endorsement.
+Base sources for this document: financing partner study and counterpart/permits/budget study of 18-12-2026 cited on the cover, web project profile, and comparative-section sources. No financing partner logo is used as endorsement.

@@ -2,7 +2,7 @@
 
 ## Monitoreo comunitario verificable de aves endémicas y cocodrilo cubano, con ciencia ciudadana offline y verificación experta
 
-> Propuesta en preparación para diligencia. **Ningún socio, contraparte, aval, cofinanciamiento ni financista citado en este documento está confirmado.** Toda institución nombrada es una ruta propuesta a verificar y acordar por escrito antes de presentar la propuesta o mover fondos. Las cifras marcadas como *supuesto* o *estimación* son órdenes de magnitud para nota conceptual, no cotizaciones ni compromisos.
+> Propuesta en preparación para diligencia. **Ningún socio, contraparte, aval, cofinanciamiento ni entidad financiadora citado en este documento está confirmado.** Toda institución nombrada es una ruta propuesta a verificar y acordar por escrito antes de presentar la propuesta o mover fondos. Las cifras marcadas como *supuesto* o *estimación* son órdenes de magnitud para nota conceptual, no cotizaciones ni compromisos.
 
 ## Ficha de portada
 
@@ -19,7 +19,7 @@
 
 ## 1. Resumen ejecutivo
 
-La Ciénaga concentra una biodiversidad que el mundo reconoce —la candidatura UNESCO de 2024 estima unas 1.350 especies, 164 endémicas de Cuba y 258 de aves, y en torno al 86 % de la población silvestre mundial del cocodrilo cubano— pero ese reconocimiento no se traduce hoy en registros comparables año a año de sus especies guía. Sin series verificables no hay forma de demostrar a un financista, ni a la propia administración del parque, si las poblaciones mejoran, empeoran o simplemente se observan con métodos distintos cada vez.
+La Ciénaga concentra una biodiversidad que el mundo reconoce —la candidatura UNESCO de 2024 estima unas 1.350 especies, 164 endémicas de Cuba y 258 de aves, y en torno al 86 % de la población silvestre mundial del cocodrilo cubano— pero ese reconocimiento no se traduce hoy en registros comparables año a año de sus especies guía. Sin series verificables no hay forma de demostrar a un entidad financiadora, ni a la propia administración del parque, si las poblaciones mejoran, empeoran o simplemente se observan con métodos distintos cada vez.
 
 Centinelas propone una red de **25 centinelas comunitarios (escenario bajo) a 40 (alto)** —guardaparques, guías, escolares y vecinos formados y equipados— que registran con una aplicación offline foto y audio de **10–15 especies guía**, con verificación experta de cada registro, coordenadas difusas para sitios sensibles y publicación de agregados en el Geoportal Vivo (proyecto 01). El pedido es un grant de **USD 90.000–200.000 en 12 meses** (*estimación* por alcance), pensado como piloto del tamaño que el GEF Small Grants ya ha financiado en Cuba (hasta USD 75.000 en su convocatoria OP8 2026, ya cerrada; la próxima no consta) complementado o escalado según la ruta, con cofinanciamiento en especie plausible del 25–40 % (*supuesto a negociar*) y recurrente declarado de USD 18.000–38.000/año. La meta de propuesta —a fijar con la contraparte tras la línea base— es **3.000 registros verificados** en el primer año, a un coste *estimado* de USD 30–67 por registro que cae con fuerza en el año 2 si la red se mantiene.
 
@@ -41,7 +41,7 @@ El diseño responde a esos cuatro fallos: especies guía limitadas y entrenables
 
 ## 4. Teoría de cambio
 
-**Si** una red formada y equipada de centinelas registra especies guía con un protocolo único y verificación experta, **y si** los registros alimentan el geoportal común con protección de datos sensibles, **entonces** la administración del área y los financistas dispondrán por primera vez de series comparables de presencia y abundancia relativa, las comunidades obtendrán empleo parcial, formación y reconocimiento ligados a la conservación, y los operadores de observación de aves podrán diseñar rutas con datos en vez de intuición. Supuestos críticos: autorización de acceso para monitorear fuera del uso público; verificadores con tiempo real asignado; y estipendios que sostengan la participación más allá del entusiasmo inicial. Cada supuesto se verifica con indicadores de retención, tasa de verificación y calidad de registro.
+**Si** una red formada y equipada de centinelas registra especies guía con un protocolo único y verificación experta, **y si** los registros alimentan el geoportal común con protección de datos sensibles, **entonces** la administración del área y los entidades financiadoras dispondrán por primera vez de series comparables de presencia y abundancia relativa, las comunidades obtendrán empleo parcial, formación y reconocimiento ligados a la conservación, y los operadores de observación de aves podrán diseñar rutas con datos en vez de intuición. Supuestos críticos: autorización de acceso para monitorear fuera del uso público; verificadores con tiempo real asignado; y estipendios que sostengan la participación más allá del entusiasmo inicial. Cada supuesto se verifica con indicadores de retención, tasa de verificación y calidad de registro.
 
 ## 5. Objetivos
 
@@ -88,7 +88,7 @@ Análisis de la serie con límites declarados; informe público; evaluación ind
 
 ## 9. Gobernanza y contraparte propuesta (no confirmada)
 
-La gobernanza siguiente es un **diseño propuesto, no un acuerdo**. Hoy no consta responsable legal del proyecto, ni contraparte firmada, ni carta de apoyo alguna; nombrarlos es la primera puerta de diligencia y ninguna presentación a un financista debería precederla.
+La gobernanza siguiente es un **diseño propuesto, no un acuerdo**. Hoy no consta responsable legal del proyecto, ni contraparte firmada, ni carta de apoyo alguna; nombrarlos es la primera puerta de diligencia y ninguna presentación a un entidad financiadora debería precederla.
 
 | Rol | Quién lo ocuparía (propuesto, sin confirmar) | Qué decide / qué no puede hacer |
 |---|---|---|
@@ -102,7 +102,7 @@ La gobernanza siguiente es un **diseño propuesto, no un acuerdo**. Hoy no const
 | Verificación y auditoría | Evaluador independiente y auditor externo, contratados por la agencia fiduciaria | Verifican resultados e indicadores; auditan cuentas; publican informes |
 | Mecanismo de quejas | Canal presencial y en papel en las comunidades + canal digital, con registro, plazos de respuesta y prohibición de represalias | Recibe quejas de cualquier persona afectada, también fuera de línea |
 
-Tres reglas de diseño protegen al financista y a las comunidades: **nadie controla todo** (quien ejecuta no verifica, quien verifica no ejecuta, quien recibe fondos no se audita a sí mismo); **todo compromiso se firma antes de anunciarse** (sin logos de fondos ni socios en la portada hasta que exista acuerdo); y **la salida se diseña al inicio** (cada activo, dato y partida recurrente tiene un dueño institucional nombrado para el día después del grant).
+Tres reglas de diseño protegen al entidad financiadora y a las comunidades: **nadie controla todo** (quien ejecuta no verifica, quien verifica no ejecuta, quien recibe fondos no se audita a sí mismo); **todo compromiso se firma antes de anunciarse** (sin logos de fondos ni socios en la portada hasta que exista acuerdo); y **la salida se diseña al inicio** (cada activo, dato y partida recurrente tiene un dueño institucional nombrado para el día después del grant).
 
 ## 10. Beneficiarios y participación
 
@@ -135,9 +135,9 @@ Beneficiarios directos: 25–40 centinelas con estipendio, formación y equipami
 
 Método presupuestario (supuestos marcados). El rango bajo/alto **no es el mismo proyecto con dos precios: es alcance distinto** —menos sitios, menos equipos, menos cobertura— con costes fijos repartidos entre menos unidades, por lo que el escenario bajo suele ser más caro por unidad de impacto y así se declara. Personal a escala intermedia de proyecto (*estimación* a validar con la agencia y la contraparte): coordinador USD 1.200–2.000/mes, especialista USD 900–1.500, técnico de campo USD 400–800, estipendio comunitario USD 100–300, consultor internacional USD 500–900/día solo donde no haya capacidad local. Equipos con **factor de puesta en sitio de +35–70 %** sobre precio de lista (*estimación*): flete, seguro, despacho, transporte interno a comunidades dispersas, instalación en ambiente salino, calibración y 10–15 % de repuestos. Administración 5–7 % y contingencia 4–6 %. **No están incluidas** las comisiones de agencia (GEF 9,5 %; GEF Small Grants 4 %; Adaptation Fund 8,5 % + 9,5 %), que se añaden encima según la ruta. El cofinanciamiento cubano plausible es en especie y en CUP (tiempo de personal ya empleado, locales, embarcaciones, datos existentes); debe valorarse con la escala salarial real de cada institución, declarar el tipo de cambio usado —al oficial vale unas 4,4 veces más en USD que al informal reportado— y titularse con el criterio conservador. **Nada de ese cofinanciamiento consta comprometido**: son rangos para negociar, no cartas firmadas.
 
-### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+### 11.1 Asignación presupuestaria detallada: presupuesto por subpartida (escenarios bajo y alto)
 
-La Ciénaga alberga una biodiversidad de importancia mundial —aves endémicas y en torno al 86 % de la población silvestre mundial del cocodrilo cubano, según la candidatura UNESCO de 2024 citada en este documento—, pero sin registros comparables año a año nadie puede demostrar si esas poblaciones mejoran o empeoran. Centinelas financia exactamente esa prueba: una red comunitaria formada y equipada, con verificación experta de cada registro y sitios sensibles protegidos. Cada importe de la tabla siguiente compra una pieza concreta de esa cadena de evidencia, y cada gasto dejará la prueba indicada para que el financista lo siga de cerca.
+La Ciénaga alberga una biodiversidad de importancia mundial —aves endémicas y en torno al 86 % de la población silvestre mundial del cocodrilo cubano, según la candidatura UNESCO de 2024 citada en este documento—, pero sin registros comparables año a año nadie puede demostrar si esas poblaciones mejoran o empeoran. Centinelas financia exactamente esa prueba: una red comunitaria formada y equipada, con verificación experta de cada registro y sitios sensibles protegidos. Cada importe de la tabla siguiente compra una pieza concreta de esa cadena de evidencia, y cada gasto dejará la prueba indicada para que el entidad financiadora lo siga de cerca.
 
 | Partida | Subpartida | Bajo (USD) | Alto (USD) | Evidencia del gasto |
 |---|---|---:|---:|---|
@@ -171,20 +171,20 @@ La Ciénaga alberga una biodiversidad de importancia mundial —aves endémicas 
 | Administración | Gestión del grant y contabilidad: libro completo de gastos por subpartida con código único | 1.988,10 | 4.418,00 | Libro de gastos conciliado con banco y facturas |
 | Administración | Contratación y compras de equipos con cotizaciones competitivas según el umbral acordado | 1.093,95 | 2.431,00 | Expedientes de compra con cotizaciones comparadas |
 | Administración | Oficina, comunicaciones y costes bancarios del proyecto | 775,80 | 1.724,00 | Facturas y extractos bancarios |
-| Administración | Informes al financista y data room de diligencia actualizado | 642,15 | 1.427,00 | Informes entregados y registro de acceso al data room |
+| Administración | Informes al entidad financiadora y data room de diligencia actualizado | 642,15 | 1.427,00 | Informes entregados y registro de acceso al data room |
 | Contingencia | Reserva de reposición de cámaras trampa/grabadoras dañadas, robadas o afectadas por salinidad | 2.124,45 | 4.721,00 | Acta de daño/pérdida, nº de serie retirado y del sustituto; aprobación escrita previa |
 | Contingencia | Reserva para extender una temporada de registro si el clima interrumpe la serie mensual | 1.403,10 | 3.118,00 | Informe que justifica la extensión y aprobación escrita previa |
 | Contingencia | Reserva para variación de precios de transporte y combustible de rutas | 972,45 | 2.161,00 | Cotizaciones comparadas y aprobación escrita previa |
 | **Total** |  | **90.000,00** | **200.000,00** |  |
 
 - Las cifras de esta tabla son *supuesto* de nota conceptual, al centavo para que la suma sea comprobable, no cotizaciones: antes de desembolsar cada tramo se presenta la cotización final de las subpartidas que ese tramo financia, y cualquier diferencia se explica por escrito.
-- La comisión de la agencia fiduciaria, si la ruta la exige, va fuera de este presupuesto y se declara aparte; no se descuenta de ninguna subpartida sin aprobación escrita del financista.
-- La contingencia solo se usa con aprobación escrita previa del financista, subpartida a subpartida, con la evidencia indicada en la tabla. El saldo no gastado se devuelve al financista o se reasigna solo con su aprobación escrita; nunca se absorbe en silencio.
+- La comisión de la agencia fiduciaria, si la ruta la exige, va fuera de este presupuesto y se declara aparte; no se descuenta de ninguna subpartida sin aprobación escrita del entidad financiadora.
+- La contingencia solo se usa con aprobación escrita previa del entidad financiadora, subpartida a subpartida, con la evidencia indicada en la tabla. El saldo no gastado se devuelve al entidad financiadora o se reasigna solo con su aprobación escrita; nunca se absorbe en silencio.
 - Cada gasto se registra en un libro único con código único, fecha, proveedor, factura o recibo, contrato u orden, prueba de pago, tipo de cambio aplicado si el gasto es en CUP u otra moneda, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Sin ese registro completo, el gasto no se reconoce como ejecutado.
-- Las compras se hacen con cotizaciones competitivas según un umbral que se acuerda por escrito con el financista antes del primer desembolso (número de cotizaciones por importe, excepciones justificadas y publicación de adjudicaciones en el tablero).
+- Las compras se hacen con cotizaciones competitivas según un umbral que se acuerda por escrito con el entidad financiadora antes del primer desembolso (número de cotizaciones por importe, excepciones justificadas y publicación de adjudicaciones en el tablero).
 - La contraparte, el verificador independiente y el auditor citados en este documento son siempre «propuesto, no confirmado» hasta que exista acuerdo firmado; ningún socio ni compromiso se da por hecho en esta tabla.
 
-### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+### 11.2 Desembolsos por hitos y seguimiento cercano del entidad financiadora
 
 El dinero no se entrega por adelantado ni contra promesas: se desembolsa en cinco tramos, cada uno liberado solo cuando el hito anterior está verificado con la evidencia indicada. Sin hito verificado no hay siguiente tramo.
 
@@ -200,13 +200,13 @@ El dinero no se entrega por adelantado ni contra promesas: se desembolsa en cinc
 **Plan de seguimiento cercano.**
 
 - **Tablero público mensual:** presupuesto frente a ejecutado por subpartida (agregados), semáforo de hitos de los cinco tramos, KPIs del proyecto (registros verificados por experto; centinelas activos al mes 12; especies guía con serie mensual completa; tasa de registros rechazados/corregidos en verificación; e incidentes de exposición de sitios sensibles (meta: cero)) y documentos/fotografías de avance, con la privacidad y los datos sensibles protegidos: las coordenadas de nidos, refugios y sitios sensibles se difuminan antes de cualquier publicación y nunca aparecen en el tablero público.
-- **Informe mensual breve al financista** (máximo dos páginas más el libro de gastos del mes): qué se gastó por subpartida, qué hito avanzó, qué se desvió y qué decisión se necesita. **Llamada trimestral** de revisión con acta y acuerdos.
-- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas): el verificador/auditor propuesto, no confirmado, contrasta hitos, KPIs y una muestra de gastos contra facturas, activos y resultados en campo, y su informe se entrega al financista y se publica en versión agregada.
-- **Visita de medio término y visita de cierre propuestas** para el financista o su verificador propuesto, más un **recorrido virtual mensual** (vídeo en directo o grabado con fecha) por los sitios y equipos financiados, para ver el avance sin depender solo de informes.
-- **Libro completo visible:** el financista ve el libro completo de gastos con sus evidencias, con las únicas redacciones de privacidad y seguridad necesarias (datos personales, coordenadas sensibles); el público ve los mismos importes agregados por subpartida en el tablero mensual. No hay una contabilidad para el financista y otra para el público: hay un solo libro, con dos niveles de detalle.
+- **Informe mensual breve al entidad financiadora** (máximo dos páginas más el libro de gastos del mes): qué se gastó por subpartida, qué hito avanzó, qué se desvió y qué decisión se necesita. **Llamada trimestral** de revisión con acta y acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas): el verificador/auditor propuesto, no confirmado, contrasta hitos, KPIs y una muestra de gastos contra facturas, activos y resultados en campo, y su informe se entrega al entidad financiadora y se publica en versión agregada.
+- **Visita de medio término y visita de cierre propuestas** para el entidad financiadora o su verificador propuesto, más un **recorrido virtual mensual** (vídeo en directo o grabado con fecha) por los sitios y equipos financiados, para ver el avance sin depender solo de informes.
+- **Libro completo visible:** el entidad financiadora ve el libro completo de gastos con sus evidencias, con las únicas redacciones de privacidad y seguridad necesarias (datos personales, coordenadas sensibles); el público ve los mismos importes agregados por subpartida en el tablero mensual. No hay una contabilidad para el entidad financiadora y otra para el público: hay un solo libro, con dos niveles de detalle.
 
-- **Alertas de desviación, con umbrales claros y aviso sin esperar al informe mensual:** desviación superior al 10 % en una subpartida frente a lo presupuestado para el periodo; retraso superior a 30 días en un hito; KPI por debajo del 80 % de la meta del periodo; y cualquier incidente de salvaguardas o privacidad, avisado al financista en un máximo de 72 horas desde su detección.
-- **Si un hito no se cumple:** el siguiente desembolso se pausa automáticamente —sin hito verificado no hay siguiente tramo—; en 15 días se presenta un plan de corrección con causa, coste y nueva fecha; cualquier reasignación entre subpartidas o tramos exige aprobación escrita previa del financista; y si el plan no corrige el incumplimiento, se procede a un cierre ordenado: se protegen los activos y datos ya creados, se audita lo gastado y se devuelve el saldo no gastado.
+- **Alertas de desviación, con umbrales claros y aviso sin esperar al informe mensual:** desviación superior al 10 % en una subpartida frente a lo presupuestado para el periodo; retraso superior a 30 días en un hito; KPI por debajo del 80 % de la meta del periodo; y cualquier incidente de salvaguardas o privacidad, avisado al entidad financiadora en un máximo de 72 horas desde su detección.
+- **Si un hito no se cumple:** el siguiente desembolso se pausa automáticamente —sin hito verificado no hay siguiente tramo—; en 15 días se presenta un plan de corrección con causa, coste y nueva fecha; cualquier reasignación entre subpartidas o tramos exige aprobación escrita previa del entidad financiadora; y si el plan no corrige el incumplimiento, se procede a un cierre ordenado: se protegen los activos y datos ya creados, se audita lo gastado y se devuelve el saldo no gastado.
 
 ## 12. Sostenibilidad e ingresos
 
@@ -214,7 +214,7 @@ El recurrente *estimado* de USD 18.000–38.000/año cubre verificación experta
 
 ## 13. Monitoreo, evaluación y KPIs
 
-Monitoreo trimestral con tablero público de agregados, informe semestral al financista, evaluación independiente de cierre y registro de decisiones. Las metas siguientes son de propuesta y se fijan definitivamente con la contraparte tras la línea base de la fase 0; ninguna se presenta como resultado ya observado.
+Monitoreo trimestral con tablero público de agregados, informe semestral al entidad financiadora, evaluación independiente de cierre y registro de decisiones. Las metas siguientes son de propuesta y se fijan definitivamente con la contraparte tras la línea base de la fase 0; ninguna se presenta como resultado ya observado.
 
 | Indicador | Línea base | Meta (propuesta) | Verificación |
 |---|---|---|---|
@@ -250,7 +250,7 @@ Este proyecto se guía en monitoreo comunitario y ecoturismo de naturaleza que s
 | Manglar Vivo, Cuba (Adaptation Fund USD 6.067.320) → Mi Costa (GCF) | Piloto de restauración y monitoreo evaluado independientemente que escaló a un programa GCF mayor. | La secuencia piloto → evaluación → escala con la misma arquitectura institucional cubana (CITMA-AMA, agencia acreditada) es la ruta creíble para crecer desde un grant pequeño. | Manglar Vivo restauraba ecosistemas; aquí el piloto demuestra calidad de datos antes de pedir cobertura total. |
 | Vida Manglar, Colombia (créditos de carbono; 92 % de ingresos a población local) | Acuerdos comunitarios y reparto transparente de beneficios con MRV. | Transparencia radical de quién recibe qué —estipendios, equipos, reconocimiento— publicada desde el primer trimestre. | Vida Manglar reparte ingresos de carbono ya verificados; aquí no hay créditos ni se prometen: se reparte el presupuesto del grant con la misma transparencia. |
 
-## 17. Pedido al financista
+## 17. Propuesta de participación financiera
 
 Se pide: (1) grant de USD 90.000 (bajo) a USD 200.000 (alto) en 12 meses, por hitos —permiso y protocolo, red formada, serie trimestral verificada, informe y evaluación—; (2) en ruta Small Grants, aceptar su techo y su exigencia de aval cubano y cofinanciamiento en CUP, completando con otra fuente si se busca el escenario alto; (3) financiar la verificación experta como partida protegida, no recortable; y (4) condicionar la escala a retención de centinelas y calidad de datos medidas. Escenarios sobre el punto medio de USD 145.000: 50 % ≈ USD 72.500 financia el piloto de 10 especies en dos sitios —compatible con un Small Grant—; 75 % ≈ USD 108.750 añade acústica y más centinelas; 100 % permite el escenario alto completo o un bajo con dos temporadas de serie.
 
@@ -271,7 +271,7 @@ Se pide: (1) grant de USD 90.000 (bajo) a USD 200.000 (alto) en 12 meses, por hi
 - Cofinanciamiento 25–40 % en especie (guardaparques y guías ya empleados, embarcaciones, aulas, verificación): plausible, sin compromiso firmado.
 - Coste por unidad *estimado*: USD 30–67 por registro verificado y USD 3.600–5.000 por centinela activo formado y equipado durante 12 meses.
 - Población y turismo recientes no verificados; no se usan como denominadores de impacto.
-- Ningún socio, aval, cofinanciamiento ni financista citado está confirmado; toda institución es ruta propuesta.
+- Ningún socio, aval, cofinanciamiento ni entidad financiadora citado está confirmado; toda institución es ruta propuesta.
 
 ### Anexo C. Data room para diligencia
 
@@ -286,6 +286,6 @@ Se pide: (1) grant de USD 90.000 (bajo) a USD 200.000 (alto) en 12 meses, por hi
 - GEF, base de proyectos (Cuba; Ecovalor; PROCARIBE+): https://www.thegef.org/projects-operations/database
 - PROCARIBE+, áreas marinas protegidas en Cuba: https://www.procaribeplus.org/es/pages/marine-protected-areas-cuba
 - Vida Manglar (Colombia): https://www.conservation.org/projects/vida-manglar-carbon-project
-- Estudio base de esta cartera: `ESTUDIO-FINANCISTAS-2026-12-18.md` y matriz de contraparte, permisos y presupuesto `CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md` (18-12-2026), de donde proceden presupuestos, permisos y rutas citados.
+- Estudio base de esta cartera: `ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md` y matriz de contraparte, permisos y presupuesto `CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md` (18-12-2026), de donde proceden presupuestos, permisos y rutas citados.
 
 Límites declarados: población y turismo recientes no verificados; plan de manejo y capacidad de carga vigentes no constan en fuentes abiertas consultadas; titulares institucionales vigentes no verificados (se citan cargos, no personas); próxima convocatoria GEF Small Grants no consta. Todo ello debe verificarse con la contraparte antes de presentar.

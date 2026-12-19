@@ -2,8 +2,8 @@
 
 | Field | Detail |
 |---|---|
-| Status | Fundable concept in preparation (Priority 3). No partner, counterpart, buyer or funder is confirmed; nobody has been contacted for this document. Every institution cited is a proposed route to verify. Cost figures: concept-note budget with flagged assumptions, not a quotation. |
-| Sector | Exports / sanitary and origin certification / cooperation and investment (Priority 3) |
+| Status | Fundable concept in preparation (Axis III). No partner, counterpart, buyer or financing partner is confirmed; nobody has been contacted for this document. Every institution cited is a proposed route to verify. Cost figures: concept-note budget with flagged assumptions, not a quotation. |
+| Sector | Exports / sanitary and origin certification / cooperation and investment (Axis III) |
 | Duration | 12 months |
 | Grant budget (excluding agency fee) | USD 150,000–350,000 |
 | Low scope | Export diagnostic and certification dossiers for 2 products named in the Strategy (habanero pepper and red crab), 15 producers incorporated, initial portfolio of 4 investment/cooperation fiches. No plant, no fleet, no promise of external sale. |
@@ -11,7 +11,7 @@
 | Plausible co-financing, not committed | 20–35% of grant in kind/CUP: USD 30,000–52,500 (low) / USD 70,000–122,500 (high) |
 | Estimated recurrent year 2+ | USD 20,000–45,000/year |
 | Proposed financing routes | FAO/STDF via sanitary and phytosanitary route · EU trade/development · UNDP/GEF if verifiable biodiversity component · private buyers only with contract and legal channel |
-| Date / basis | 18-12-2026 · Ciénaga de Zapata Municipal Development Strategy 2026–2030 v2 · ESTUDIO-FINANCISTAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md · model project 08-mercado-zapata-trazable |
+| Date / basis | 18-12-2026 · Ciénaga de Zapata Municipal Development Strategy 2026–2030 v2 · ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md · model project 08-mercado-zapata-trazable |
 
 ## 1. Executive summary
 
@@ -109,9 +109,9 @@ Verified sum: the nine lines add up exactly to the published range. USD 3,750–
 
 Plausible in-kind/CUP co-financing (already-employed staff, premises, vehicles/boats, existing data, community time valued with a method), with no signed commitment on record. Do not promise counterpart hard-currency cash without a letter.
 
-### 11.1 Every cent: budget by sub-line (low and high scenarios)
+### 11.1 Detailed budget allocation: budget by sub-line (low and high scenarios)
 
-Habanero pepper, red crab and conch appear in the Strategy as partially certified potential; between “potential” and an accepted container lie sanitary status, closed season, traceability, cost and payment. Every cent is broken down here by sub-line with its evidence, so the funder sees what dossier it buys and what gate can stop it.
+Habanero pepper, red crab and conch appear in the Strategy as partially certified potential; between “potential” and an accepted container lie sanitary status, closed season, traceability, cost and payment. Detailed budget allocation is broken down here by sub-line with its evidence, so the financing partner sees what dossier it buys and what gate can stop it.
 
 The table breaks the nine published lines into concrete sub-lines for this project. Amounts, to the cent, add up exactly to each line and to the published low and high totals; not one cent is added to or removed from the budget approved in section 11.
 
@@ -148,7 +148,7 @@ The table breaks the nine published lines into concrete sub-lines for this proje
 | Administration (executing PMC) | Accounting, contracts, payroll and project expense ledger | 2,342.25 | 4,982.25 | Expense ledger and reconciliations |
 | Administration (executing PMC) | Office, communications and project bank charges | 2,003.25 | 4,572.75 | Invoices and bank statements |
 | Administration (executing PMC) | Procurement, quotations and equipment inventory with serial numbers | 1,683.75 | 4,180.75 | Procurement files and signed inventory |
-| Administration (executing PMC) | Funder reports, dashboard and evidence archive | 1,470.75 | 3,764.25 | Sent reports and publication log |
+| Administration (executing PMC) | Financing partner reports, dashboard and evidence archive | 1,470.75 | 3,764.25 | Sent reports and publication log |
 | Contingency | Reserve for extra laboratory analysis on doubtful lot | 2,135.25 | 5,465.25 | Analysis report and written approval |
 | Contingency | Reserve for costed unforeseen sanitary correction | 1,959.75 | 4,674.25 | Correction plan and written approval |
 | Contingency | Reserve for additional per-product/market legal opinion | 1,791.75 | 3,928.75 | Opinion and written approval |
@@ -158,13 +158,13 @@ The table breaks the nine published lines into concrete sub-lines for this proje
 Expense-control notes:
 - Concept-note *assumption* figures, not a quotation: before each tranche is disbursed the final quotation per sub-line is presented and, if it differs, scope is adjusted or written approval is requested; never spend above what is approved without that approval.
 - The agency/fiduciary fee sits outside these figures and is added on top per the agreed financing route; it is not hidden in any sub-line.
-- Contingency is not a free pool: it is used only sub-line by sub-line, with prior written funder approval and the evidence shown in the table.
-- Unspent balance at closure is returned to the funder or reallocated only with written approval; it is not absorbed into current spending without a trace.
-- Every expense is recorded with unique code, date, supplier, invoice or receipt, contract where applicable, proof of payment, exchange rate applied if in CUP, serial number and location of purchased assets, and approver name. That record is the complete expense ledger the funder can review.
-- Purchases use competitive quotations per the threshold agreed with the funder before first disbursement [threshold to agree]; above it, quotations received and selection criteria are kept in the procurement file.
+- Contingency is not a free pool: it is used only sub-line by sub-line, with prior written financing partner approval and the evidence shown in the table.
+- Unspent balance at closure is returned to the financing partner or reallocated only with written approval; it is not absorbed into current spending without a trace.
+- Every expense is recorded with unique code, date, supplier, invoice or receipt, contract where applicable, proof of payment, exchange rate applied if in CUP, serial number and location of purchased assets, and approver name. That record is the complete expense ledger the financing partner can review.
+- Purchases use competitive quotations per the threshold agreed with the financing partner before first disbursement [threshold to agree]; above it, quotations received and selection criteria are kept in the procurement file.
 - Counterpart, independent verifier and auditor are always cited as proposed, not confirmed: no partner or commitment is taken as given in these figures.
 
-### 11.2 Milestone disbursements and close funder monitoring
+### 11.2 Milestone disbursements and close financing partner monitoring
 
 Money is not handed over at once or against promises: it is disbursed in five tranches tied to the project's real phases. The first tranche is released against the signed agreement and approved Phase 0 plan; each next tranche is released only when the previous phase milestone is verified with the table evidence, and the last tranche is retained against verified closure. No verified milestone, no next tranche.
 
@@ -177,16 +177,16 @@ Money is not handed over at once or against promises: it is disbursed in five tr
 | Tranche 5 — Closure | Verified closure: final per-product/portfolio evaluation, dossier/equipment/inventory handover, recurrent model and balance returned or reallocated only with written approval. | Final evaluation, handover record and final reconciliation | 10.00 % | 15,000.00 | 35,000.00 |
 | **Total** |  |  | **100.00 %** | **150,000.00** | **350,000.00** |
 
-Close funder-monitoring plan:
+Close financing partner-monitoring plan:
 
 - **Public monitoring dashboard, updated monthly:** budget vs executed per section 11.1 sub-line, five-tranche milestone traffic light, project KPIs (products with legal-gate opinion (2–3), producers in protocol (15/40), complete per-market dossiers, portfolio fiches (4/8) and verified buyers without sale promise) and evidence documents and photos, with privacy protected and sensitive data (sensitive commercial prices/terms and producer personal data) off the public dashboard or aggregated.
-- **Brief monthly funder report:** month spend per sub-line, milestones advanced or delayed, period KPIs, risks and decisions needing approval; no report, no next-tranche request.
-- **Quarterly call** with the funder to review dashboard, deviations and next milestones, with brief minutes of agreements.
-- **Six-monthly independent verification and closure audit/evaluation** (proposed, not confirmed; verifier and auditor separate from executor, to agree with funder), with full reports shared with the funder.
+- **Brief monthly financing partner report:** month spend per sub-line, milestones advanced or delayed, period KPIs, risks and decisions needing approval; no report, no next-tranche request.
+- **Quarterly call** with the financing partner to review dashboard, deviations and next milestones, with brief minutes of agreements.
+- **Six-monthly independent verification and closure audit/evaluation** (proposed, not confirmed; verifier and auditor separate from executor, to agree with financing partner), with full reports shared with the financing partner.
 - **Proposed mid-term and closure visits** (a complete per-product dossier with sampling, traceability and portfolio fiche), plus a **monthly virtual walkthrough** of the dashboard and month evidence for those who cannot travel.
-- **Complete expense ledger visible to the funder**, redacted only for privacy and security; the public sees sub-line aggregates on the dashboard, without personal or sensitive data.
-- **Deviation alerts with clear thresholds:** deviation over 10% in a sub-line, delay over 30 days on a milestone, KPI below 80% of period target, and safeguard/privacy incident notified to the funder within 72 hours. Each alert arrives with cause, impact and correction proposal, not just the figure.
-- **If a milestone is not met:** automatic pause of the next disbursement, correction plan presented within 15 days, fund reallocation only with written funder approval and, if not corrected, orderly project closure with return of unspent balance and handover of what was bought and documented.
+- **Complete expense ledger visible to the financing partner**, redacted only for privacy and security; the public sees sub-line aggregates on the dashboard, without personal or sensitive data.
+- **Deviation alerts with clear thresholds:** deviation over 10% in a sub-line, delay over 30 days on a milestone, KPI below 80% of period target, and safeguard/privacy incident notified to the financing partner within 72 hours. Each alert arrives with cause, impact and correction proposal, not just the figure.
+- **If a milestone is not met:** automatic pause of the next disbursement, correction plan presented within 15 days, fund reallocation only with written financing partner approval and, if not corrected, orderly project closure with return of unspent balance and handover of what was bought and documented.
 
 ## 12. Sustainability and revenue
 
@@ -202,7 +202,7 @@ Recurrent USD 20,000–45,000/year from certification/traceability services, por
 | Portfolio fiches with permits/risks/cost | 0 | 4 / 8 | Portfolio and data room | Quarterly |
 | Verified buyers (no sale promise) | 0 on record | Target to set in Phase 0 | Verification fiches | Monthly |
 
-Aggregated public dashboard and funder reporting per route; sensitive data by role only. Mid-term evaluation as scale gate and independent final evaluation. No people/visitor KPI is calculated with an unverified denominator.
+Aggregated public dashboard and financing partner reporting per route; sensitive data by role only. Mid-term evaluation as scale gate and independent final evaluation. No people/visitor KPI is calculated with an unverified denominator.
 
 ## 14. Risks and safeguards
 
@@ -232,7 +232,7 @@ This project is guided by the approved/funded projects most similar to this one 
 | Dominican Republic agro-industrial export CDB/EU | CDB financing EUR 324,806 cited in notice | EU/CARIFORUM access, quality and pepper/mango traceability | Traceability and quality assistance per producer association before selling market access | CDB loan and Dominican context not transferable; copy method, not instrument | https://www.developmentaid.org/tenders/view/1032140/strengthening-export-capacity-of-agricultural-and-agro-industrial-producers-in-the-dominican-republi |
 | Ecovalor, Cuba (GEF/UNDP, base study) | GEF USD 9,580,653 + Government USD 37.8M | Ecosystem value in productive sectors, including Zapata | Value origin/service with method before promising export premium | Not export certification: do not attribute external sales to it | https://www.thegef.org/projects-operations/database |
 
-## 17. Ask to the funder
+## 17. Investment proposition
 
 Fund legal gate, diagnostic and dossiers for 2 products with initial portfolio (USD 150,000), scaling to USD 350,000 only after viable pre-audit, verified buyers and written per-product decision. Ask to buyers/investors: written requirements and indicative price before scaling producers.
 
@@ -254,7 +254,7 @@ Decision requested at this stage: interest in due diligence and route (agency/co
 - [Assumption] In-kind/CUP co-financing is valued with an explicit method and declared exchange rate; no commitment is on record.
 - [Assumption] Recurrent year 2+ is signed by whoever is indicated or scope is reduced to pilot.
 - [Assumption] Connectivity/blackouts require offline-first with SMS/radio and paper; continuous internet is not assumed.
-- [Assumption] If there is a US nexus in money, equipment, platform or people, prior OFAC opinion; USD correspondent banks may block even with a non-US funder.
+- [Assumption] If there is a US nexus in money, equipment, platform or people, prior OFAC opinion; USD correspondent banks may block even with a non-US financing partner.
 - [Assumption] Targets marked as target/assumption are not results or baselines; they are measured in the first 90 days.
 - [Limit] Not on record: signed counterpart, legal responsible party, verified current population/visitation, verified current management plan, or applicable next call.
 - [Assumption] “Partially certified” in the EDM is verified document by document; no current certification is assumed for any product.
@@ -273,4 +273,4 @@ Decision requested at this stage: interest in due diligence and route (agency/co
 - [ ] Per-product legal-gate opinions, conch included [pending]
 - [ ] Sanitary dossiers and laboratory analysis [pending]
 
-Document basis: Ciénaga de Zapata Municipal Development Strategy 2026–2030 v2 (municipal document provided), funder and counterpart/permits/budget studies of 18-12-2026, model project 08 and comparative-section sources. No funder logo is used as endorsement.
+Document basis: Ciénaga de Zapata Municipal Development Strategy 2026–2030 v2 (municipal document provided), financing partner and counterpart/permits/budget studies of 18-12-2026, model project 08 and comparative-section sources. No financing partner logo is used as endorsement.

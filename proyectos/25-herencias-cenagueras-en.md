@@ -2,8 +2,8 @@
 
 | Field | Detail |
 |---|---|
-| Status | Fundable concept in preparation (Priority 3). No partner, counterpart, buyer or funder is confirmed; nobody has been contacted for this document. Every institution cited is a proposed route to verify. Cost figures: concept-note budget with flagged assumptions, not a quotation. |
-| Sector | Community-based tourism / historical and cultural heritage / cultural industries (Priority 3) |
+| Status | Fundable concept in preparation (Axis III). No partner, counterpart, buyer or financing partner is confirmed; nobody has been contacted for this document. Every institution cited is a proposed route to verify. Cost figures: concept-note budget with flagged assumptions, not a quotation. |
+| Sector | Community-based tourism / historical and cultural heritage / cultural industries (Axis III) |
 | Duration | 15 months |
 | Grant budget (excluding agency fee) | USD 200,000–450,000 |
 | Low scope | 2 pilot community routes (Playa Girón historical memory and cenaguero life/crafts), 15 ventures/hosts incorporated, 20 guides and artisans trained, light signage and traceable craft sales. No hotel, no fleet, no major works. |
@@ -11,11 +11,11 @@
 | Plausible co-financing, not committed | 20–35% of grant in kind/CUP: USD 40,000–70,000 (low) / USD 90,000–157,500 (high) |
 | Estimated recurrent year 2+ | USD 25,000–60,000/year |
 | Proposed financing routes | GEF Small Grants / UNDP via sustainable tourism and biodiversity · EU cultural/local-development cooperation · cultural philanthropy with no US nexus or with prior OFAC opinion · own revenue from routes and crafts |
-| Date / basis | 18-12-2026 · Ciénaga de Zapata Municipal Development Strategy 2026–2030 v2 · ESTUDIO-FINANCISTAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md · model project 08-mercado-zapata-trazable |
+| Date / basis | 18-12-2026 · Ciénaga de Zapata Municipal Development Strategy 2026–2030 v2 · ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md · model project 08-mercado-zapata-trazable |
 
 ## 1. Executive summary
 
-The Strategy already names a Local Development Project “Herencias Cenagueras” (community-based tourism, in formulation) under Line 2, and its Sustainable Local Tourism Development Programme calls for products based on nature, history and traditions with community participation and respect for carrying capacity. This project turns that formulation into a fundable, auditable pilot: routes designed and guided by residents —Playa Girón memory and its Museum, cenaguero life, crafts and folk art— with price, host/artisan share and per-route cap published before selling, and an express legal gate: no tourism activity with a US nexus (funder, platform, operator or visitor) is marketed without a prior OFAC opinion, given the base study records MINTUR designated SDN by the US on 13-07-2026. Low: USD 200,000, 15 months, 2 routes and 15 ventures. High: USD 450,000, 4 routes and 35 ventures. Current visitation is not verified: no visitor number is promised; baseline is measured in 90 days and scale depends on real paid demand, not projections.
+The Strategy already names a Local Development Project “Herencias Cenagueras” (community-based tourism, in formulation) under Line 2, and its Sustainable Local Tourism Development Programme calls for products based on nature, history and traditions with community participation and respect for carrying capacity. This project turns that formulation into a fundable, auditable pilot: routes designed and guided by residents —Playa Girón memory and its Museum, cenaguero life, crafts and folk art— with price, host/artisan share and per-route cap published before selling, and an express legal gate: no tourism activity with a US nexus (financing partner, platform, operator or visitor) is marketed without a prior OFAC opinion, given the base study records MINTUR designated SDN by the US on 13-07-2026. Low: USD 200,000, 15 months, 2 routes and 15 ventures. High: USD 450,000, 4 routes and 35 ventures. Current visitation is not verified: no visitor number is promised; baseline is measured in 90 days and scale depends on real paid demand, not projections.
 
 ## 2. Context and evidence (with sources)
 
@@ -109,9 +109,9 @@ Verified sum: the nine lines add up exactly to the published range. USD 5,714–
 
 Plausible in-kind/CUP co-financing (already-employed staff, premises, vehicles/boats, existing data, community time valued with a method), with no signed commitment on record. Do not promise counterpart hard-currency cash without a letter.
 
-### 11.1 Every cent: budget by sub-line (low and high scenarios)
+### 11.1 Detailed budget allocation: budget by sub-line (low and high scenarios)
 
-In the Ciénaga, Playa Girón memory, crafts and cenaguero life already have value; what is missing is that value reaching guides, hosts and artisans verifiably without damaging the sites sustaining it. Every cent is broken down here by sub-line with its evidence, to follow a route from visitor to share and an expense from invoice to payment.
+In the Ciénaga, Playa Girón memory, crafts and cenaguero life already have value; what is missing is that value reaching guides, hosts and artisans verifiably without damaging the sites sustaining it. Detailed budget allocation is broken down here by sub-line with its evidence, to follow a route from visitor to share and an expense from invoice to payment.
 
 The table breaks the nine published lines into concrete sub-lines for this project. Amounts, to the cent, add up exactly to each line and to the published low and high totals; not one cent is added to or removed from the budget approved in section 11.
 
@@ -148,7 +148,7 @@ The table breaks the nine published lines into concrete sub-lines for this proje
 | Administration (executing PMC) | Accounting, contracts, payroll and project expense ledger | 3,123.00 | 6,405.75 | Expense ledger and reconciliations |
 | Administration (executing PMC) | Office, communications and project bank charges | 2,671.00 | 5,879.25 | Invoices and bank statements |
 | Administration (executing PMC) | Procurement, quotations and equipment inventory with serial numbers | 2,245.00 | 5,375.25 | Procurement files and signed inventory |
-| Administration (executing PMC) | Funder reports, dashboard and evidence archive | 1,961.00 | 4,839.75 | Sent reports and publication log |
+| Administration (executing PMC) | Financing partner reports, dashboard and evidence archive | 1,961.00 | 4,839.75 | Sent reports and publication log |
 | Contingency | Reserve for costlier transfers between dispersed settlements | 2,847.00 | 7,026.75 | Route sheets and prior written approval |
 | Contingency | Reserve for replacing damaged signage or workshop equipment | 2,613.00 | 6,009.75 | Damage record and written approval |
 | Contingency | Reserve for additional legal/OFAC opinion if US nexus arises | 2,389.00 | 5,051.25 | Opinion and written approval |
@@ -158,13 +158,13 @@ The table breaks the nine published lines into concrete sub-lines for this proje
 Expense-control notes:
 - Concept-note *assumption* figures, not a quotation: before each tranche is disbursed the final quotation per sub-line is presented and, if it differs, scope is adjusted or written approval is requested; never spend above what is approved without that approval.
 - The agency/fiduciary fee sits outside these figures and is added on top per the agreed financing route; it is not hidden in any sub-line.
-- Contingency is not a free pool: it is used only sub-line by sub-line, with prior written funder approval and the evidence shown in the table.
-- Unspent balance at closure is returned to the funder or reallocated only with written approval; it is not absorbed into current spending without a trace.
-- Every expense is recorded with unique code, date, supplier, invoice or receipt, contract where applicable, proof of payment, exchange rate applied if in CUP, serial number and location of purchased assets, and approver name. That record is the complete expense ledger the funder can review.
-- Purchases use competitive quotations per the threshold agreed with the funder before first disbursement [threshold to agree]; above it, quotations received and selection criteria are kept in the procurement file.
+- Contingency is not a free pool: it is used only sub-line by sub-line, with prior written financing partner approval and the evidence shown in the table.
+- Unspent balance at closure is returned to the financing partner or reallocated only with written approval; it is not absorbed into current spending without a trace.
+- Every expense is recorded with unique code, date, supplier, invoice or receipt, contract where applicable, proof of payment, exchange rate applied if in CUP, serial number and location of purchased assets, and approver name. That record is the complete expense ledger the financing partner can review.
+- Purchases use competitive quotations per the threshold agreed with the financing partner before first disbursement [threshold to agree]; above it, quotations received and selection criteria are kept in the procurement file.
 - Counterpart, independent verifier and auditor are always cited as proposed, not confirmed: no partner or commitment is taken as given in these figures.
 
-### 11.2 Milestone disbursements and close funder monitoring
+### 11.2 Milestone disbursements and close financing partner monitoring
 
 Money is not handed over at once or against promises: it is disbursed in five tranches tied to the project's real phases. The first tranche is released against the signed agreement and approved Phase 0 plan; each next tranche is released only when the previous phase milestone is verified with the table evidence, and the last tranche is retained against verified closure. No verified milestone, no next tranche.
 
@@ -177,16 +177,16 @@ Money is not handed over at once or against promises: it is disbursed in five tr
 | Tranche 5 — Closure | Verified closure: final income/sharing evaluation, catalogue/equipment/inventory handover, documented recurrent model and balance returned or reallocated only with written approval. | Final evaluation, handover record and final reconciliation | 10.00 % | 20,000.00 | 45,000.00 |
 | **Total** |  |  | **100.00 %** | **200,000.00** | **450,000.00** |
 
-Close funder-monitoring plan:
+Close financing partner-monitoring plan:
 
 - **Public monitoring dashboard, updated monthly:** budget vs executed per section 11.1 sub-line, five-tranche milestone traffic light, project KPIs (routes operating with cap (2/4), ventures incorporated (15/35), sales with audited sharing (100% in system), net income per venture vs baseline and caps respected per site (100%)) and evidence documents and photos, with privacy protected and sensitive data (host/artisan personal data and sensitive commercial data) off the public dashboard or aggregated.
-- **Brief monthly funder report:** month spend per sub-line, milestones advanced or delayed, period KPIs, risks and decisions needing approval; no report, no next-tranche request.
-- **Quarterly call** with the funder to review dashboard, deviations and next milestones, with brief minutes of agreements.
-- **Six-monthly independent verification and closure audit/evaluation** (proposed, not confirmed; verifier and auditor separate from executor, to agree with funder), with full reports shared with the funder.
+- **Brief monthly financing partner report:** month spend per sub-line, milestones advanced or delayed, period KPIs, risks and decisions needing approval; no report, no next-tranche request.
+- **Quarterly call** with the financing partner to review dashboard, deviations and next milestones, with brief minutes of agreements.
+- **Six-monthly independent verification and closure audit/evaluation** (proposed, not confirmed; verifier and auditor separate from executor, to agree with financing partner), with full reports shared with the financing partner.
 - **Proposed mid-term and closure visits** (a complete route with group, signage, craft sale and sharing receipt), plus a **monthly virtual walkthrough** of the dashboard and month evidence for those who cannot travel.
-- **Complete expense ledger visible to the funder**, redacted only for privacy and security; the public sees sub-line aggregates on the dashboard, without personal or sensitive data.
-- **Deviation alerts with clear thresholds:** deviation over 10% in a sub-line, delay over 30 days on a milestone, KPI below 80% of period target, and safeguard/privacy incident notified to the funder within 72 hours. Each alert arrives with cause, impact and correction proposal, not just the figure.
-- **If a milestone is not met:** automatic pause of the next disbursement, correction plan presented within 15 days, fund reallocation only with written funder approval and, if not corrected, orderly project closure with return of unspent balance and handover of what was bought and documented.
+- **Complete expense ledger visible to the financing partner**, redacted only for privacy and security; the public sees sub-line aggregates on the dashboard, without personal or sensitive data.
+- **Deviation alerts with clear thresholds:** deviation over 10% in a sub-line, delay over 30 days on a milestone, KPI below 80% of period target, and safeguard/privacy incident notified to the financing partner within 72 hours. Each alert arrives with cause, impact and correction proposal, not just the figure.
+- **If a milestone is not met:** automatic pause of the next disbursement, correction plan presented within 15 days, fund reallocation only with written financing partner approval and, if not corrected, orderly project closure with return of unspent balance and handover of what was bought and documented.
 
 ## 12. Sustainability and revenue
 
@@ -202,7 +202,7 @@ Recurrent USD 25,000–60,000/year from route margin, transparent craft commissi
 | Caps/carrying capacity respected | Not on record | 100% of groups | Group registry vs cap | Per group |
 | Net income per venture vs baseline | To baseline (90 days) | Target to set with baseline | Records and evaluation | Quarterly |
 
-Aggregated public dashboard and funder reporting per route; sensitive data by role only. Mid-term evaluation as scale gate and independent final evaluation. No people/visitor KPI is calculated with an unverified denominator.
+Aggregated public dashboard and financing partner reporting per route; sensitive data by role only. Mid-term evaluation as scale gate and independent final evaluation. No people/visitor KPI is calculated with an unverified denominator.
 
 ## 14. Risks and safeguards
 
@@ -232,7 +232,7 @@ This project is guided by the approved/funded projects most similar to this one 
 | Ecovalor, Cuba (GEF/UNDP, base study) | GEF USD 9,580,653 + Government USD 37.8M | Ecosystem-service value in productive sectors, including Zapata | Price value with method before promising host/artisan premium | Valuation and policy, not community routes: do not attribute visitors or income to it | https://www.thegef.org/projects-operations/database |
 | GEF Small Grants Cuba (historical portfolio cited in GEF-8 document) | 166 projects, USD 7,118,294 in grants since 2005 per cited document | Small community pilots with local holder and endorsement | Start with bounded, verifiable pilot before asking for scale; community holder with endorsement and MINCEX | SGP amounts ≤USD 75,000 in OP8 per base study: does not alone fund this full scope | https://www.thegef.org/projects-operations/database |
 
-## 17. Ask to the funder
+## 17. Investment proposition
 
 Fund permits, baseline and 2-route pilot with 15 ventures (USD 200,000), scaling to USD 450,000 only after paid demand, clean sharing audit, respected caps and OFAC/MINTUR gate resolved per channel. Ask to operators: letter with volume, price and accepted sharing before scaling routes.
 
@@ -254,7 +254,7 @@ Decision requested at this stage: interest in due diligence and route (agency/co
 - [Assumption] In-kind/CUP co-financing is valued with an explicit method and declared exchange rate; no commitment is on record.
 - [Assumption] Recurrent year 2+ is signed by whoever is indicated or scope is reduced to pilot.
 - [Assumption] Connectivity/blackouts require offline-first with SMS/radio and paper; continuous internet is not assumed.
-- [Assumption] If there is a US nexus in money, equipment, platform or people, prior OFAC opinion; USD correspondent banks may block even with a non-US funder.
+- [Assumption] If there is a US nexus in money, equipment, platform or people, prior OFAC opinion; USD correspondent banks may block even with a non-US financing partner.
 - [Assumption] Targets marked as target/assumption are not results or baselines; they are measured in the first 90 days.
 - [Limit] Not on record: signed counterpart, legal responsible party, verified current population/visitation, verified current management plan, or applicable next call.
 - [Assumption] MINTUR SDN designation and its scope are confirmed with a current OFAC opinion at submission; base study records it at 13-07-2026.
@@ -272,4 +272,4 @@ Decision requested at this stage: interest in due diligence and route (agency/co
 - [ ] OFAC opinion per US-nexus channel [pending if applicable]
 - [ ] Site permits, caps and validated scripts [pending]
 
-Document basis: Ciénaga de Zapata Municipal Development Strategy 2026–2030 v2 (municipal document provided), funder and counterpart/permits/budget studies of 18-12-2026, model project 08 and comparative-section sources. No funder logo is used as endorsement.
+Document basis: Ciénaga de Zapata Municipal Development Strategy 2026–2030 v2 (municipal document provided), financing partner and counterpart/permits/budget studies of 18-12-2026, model project 08 and comparative-section sources. No financing partner logo is used as endorsement.

@@ -2,7 +2,7 @@
 
 | Campo | Detalle |
 |---|---|
-| Estado | Concepto financiable en preparación. Ningún socio, contraparte, comprador ni financista consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
+| Estado | Concepto financiable en preparación. Ningún socio, contraparte, comprador ni entidad financiadora consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
 | Sector | Incendios / especies invasoras / restauración |
 | Plazo | 18 meses |
 | Presupuesto grant (sin comisión de agencia) | USD 250.000–500.000 |
@@ -11,7 +11,7 @@
 | Cofinanciamiento plausible, no comprometido | 30–45 % del grant en especie/CUP: USD 75.000–112.500 (bajo) / USD 150.000–225.000 (alto) |
 | Recurrente año 2+ estimado | USD 40.000–85.000/año |
 | Rutas de financiamiento propuestas | GEF degradación de tierras/biodiversidad vía agencia acreditada · GCF adaptación vía entidad acreditada · componente en programa de restauración ya financiado |
-| Fecha / base | 18-12-2026 · ESTUDIO-FINANCISTAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md (matriz de permisos y Anexo C) · web/index.html (ficha 06) |
+| Fecha / base | 18-12-2026 · ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md (matriz de permisos y Anexo C) · web/index.html (ficha 06) |
 
 ## 1. Resumen ejecutivo
 
@@ -101,9 +101,9 @@ Suma verificada: las nueve partidas suman exactamente el rango publicado. USD 50
 
 Cofinanciamiento: 30–45 % plausible en especie/CUP (personal ya empleado, locales, vehículos/embarcaciones, datos existentes, tiempo comunitario valorado con método), sin compromiso firmado que conste. No prometer efectivo en divisas de la contraparte sin carta.
 
-### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+### 11.1 Asignación presupuestaria detallada: presupuesto por subpartida (escenarios bajo y alto)
 
-En la Ciénaga de Zapata, un incendio o una hectárea de marabú sin controlar no es un dato abstracto: amenaza herbazales y turberas de un sitio Ramsar y Reserva de la Biosfera, corta rutas de acceso y pone en riesgo a las brigadas que responden sin saber dónde hay agua ni qué camino sigue abierto. Este proyecto financia riesgo mapeado, respuesta bajo mando oficial y hectáreas restauradas verificadas, no promesas de incendios evitados. Cada centavo se desglosa aquí por subpartida con su evidencia, para que el financista pueda comprobar qué se compró, qué hectárea se controló y qué rebrotó, sin tener que creerlo de palabra.
+En la Ciénaga de Zapata, un incendio o una hectárea de marabú sin controlar no es un dato abstracto: amenaza herbazales y turberas de un sitio Ramsar y Reserva de la Biosfera, corta rutas de acceso y pone en riesgo a las brigadas que responden sin saber dónde hay agua ni qué camino sigue abierto. Este proyecto financia riesgo mapeado, respuesta bajo mando oficial y hectáreas restauradas verificadas, no promesas de incendios evitados. Asignación presupuestaria detallada se desglosa aquí por subpartida con su evidencia, para que el entidad financiadora pueda comprobar qué se compró, qué hectárea se controló y qué rebrotó, sin tener que creerlo de palabra.
 
 La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de este proyecto. Los importes, al centavo, suman exactamente cada partida y el total bajo y alto ya publicados; no se añade ni se quita un centavo del presupuesto aprobado en la sección 11.
 
@@ -140,7 +140,7 @@ La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de e
 | Administración (PMC ejecutor) | Contabilidad, nómina de jornales, contratos y libro de gastos | 4.815,00 | 9.117,50 | Libro de gastos y conciliaciones bancarias |
 | Administración (PMC ejecutor) | Oficina, comunicaciones y gastos bancarios del proyecto | 3.045,00 | 5.895,00 | Facturas y estados bancarios |
 | Administración (PMC ejecutor) | Compras, cotizaciones e inventario de EPP, radios y herramientas con n.º de serie | 2.683,75 | 5.660,00 | Expedientes de compra e inventario firmado |
-| Administración (PMC ejecutor) | Informes al financista, tablero de seguimiento y archivo de evidencias | 1.956,25 | 4.327,50 | Informes enviados y registro de publicación |
+| Administración (PMC ejecutor) | Informes al entidad financiadora, tablero de seguimiento y archivo de evidencias | 1.956,25 | 4.327,50 | Informes enviados y registro de publicación |
 | Contingencia | Reserva para temporada de fuego extendida: salidas y combustible extra bajo mando oficial | 3.647,00 | 7.656,00 | Parte de salida oficial y aprobación escrita |
 | Contingencia | Reserva para reposición de EPP y herramientas dañadas en campaña | 2.663,00 | 5.094,00 | Acta de daño y aprobación escrita |
 | Contingencia | Reserva para acceso y clima: rutas cortadas o polígonos repetidos | 2.018,00 | 3.928,00 | Hojas de ruta y aprobación escrita |
@@ -151,13 +151,13 @@ Notas de control del gasto:
 
 - Cifras *supuesto* de nota conceptual, no cotización: antes de desembolsar cada tramo se presenta la cotización final por subpartida y, si difiere, se ajusta el alcance o se pide aprobación escrita; nunca se gasta por encima de lo aprobado sin esa aprobación.
 - La comisión de agencia/fiduciaria queda fuera de estas cifras y se añade encima según la ruta de financiamiento que se acuerde; no está escondida en ninguna subpartida.
-- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del financista y con la evidencia indicada en la tabla.
-- El saldo no gastado al cierre se devuelve al financista o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
-- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el financista puede revisar.
-- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el financista antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
+- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del entidad financiadora y con la evidencia indicada en la tabla.
+- El saldo no gastado al cierre se devuelve al entidad financiadora o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
+- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el entidad financiadora puede revisar.
+- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el entidad financiadora antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
 - Contraparte, verificador independiente y auditor se citan siempre como propuestos, no confirmados: ningún socio ni compromiso se da por hecho en estas cifras.
 
-### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+### 11.2 Desembolsos por hitos y seguimiento cercano del entidad financiadora
 
 El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales del proyecto. El primer tramo se libera contra el acuerdo firmado y el plan de la Fase 0 aprobado; cada tramo siguiente solo se libera cuando el hito de la fase anterior está verificado con la evidencia de la tabla, y el último tramo queda retenido contra el cierre verificado. Sin hito verificado no hay siguiente tramo.
 
@@ -170,16 +170,16 @@ El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tr
 | Tramo 5 — Cierre | Cierre verificado: informe de temporada completo (focos, tiempos, hectáreas, rebrotes, incidentes), traspaso de equipos con inventario firmado y saldo no gastado devuelto o reasignado solo con aprobación escrita. | Informe de temporada, acta de traspaso con inventario y conciliación final | 10,00 % | 25.000,00 | 50.000,00 |
 | **Total** |  |  | **100,00 %** | **250.000,00** | **500.000,00** |
 
-Plan de seguimiento cercano del financista:
+Plan de seguimiento cercano del entidad financiadora:
 
 - **Tablero público de seguimiento, actualizado mensualmente:** presupuesto frente a ejecutado por cada subpartida de la sección 11.1, semáforo de hitos de los cinco tramos, KPIs del proyecto (hectáreas con mapa de riesgo validado (2.500/5.000 ha), hectáreas de marabú controlado verificado (300/800 ha), rebrote a 6–12 meses medido y publicado, tiempo reporte→llegada en simulacro y eventos (meta −50 % [Supuesto]) e incidentes de seguridad/EPP completo (0 graves; 100 % EPP)) y documentos y fotos de evidencia, con la privacidad protegida y los datos sensibles (rutas y zonas sensibles agregadas y datos personales de brigadistas y monitores) fuera del tablero público o agregados.
-- **Informe mensual breve al financista:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
-- **Llamada trimestral** con el financista para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
-- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el financista), con informes compartidos íntegros con el financista.
+- **Informe mensual breve al entidad financiadora:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
+- **Llamada trimestral** con el entidad financiadora para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el entidad financiadora), con informes compartidos íntegros con el entidad financiadora.
 - **Visita de medio término y visita de cierre propuestas** (una visita a un polígono controlado y a una parcela de rebrote con su registro georreferenciado), más un **recorrido virtual mensual** por el tablero y la evidencia del mes para quien no pueda viajar.
-- **Libro completo de gastos visible para el financista**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
-- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al financista en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
-- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
+- **Libro completo de gastos visible para el entidad financiadora**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al entidad financiadora en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del entidad financiadora y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
 
 ## 12. Sostenibilidad e ingresos
 
@@ -195,7 +195,7 @@ Recurrente USD 40.000–85.000/año (cortafuegos, rebrotes años 2–3, EPP, rad
 | Tiempo reporte→llegada (simulacro y eventos) | Por levantar | −50 % meta [Supuesto] | Registro con marcas de tiempo | Por evento |
 | Incidentes de seguridad / EPP completo | No consta | 0 graves; 100 % EPP en salidas | Parte de seguridad | Por salida |
 
-Tablero público agregado trimestral y reporte al financista según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
+Tablero público agregado trimestral y reporte al entidad financiadora según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
 
 ## 14. Riesgos y salvaguardas
 
@@ -225,7 +225,7 @@ Este proyecto se guía en los proyectos aprobados/financiados más parecidos a e
 | BIOMANGLAR, Colombia (GEF/GBFF, estudio base) | GEF/GBFF USD 15.728.485 + cofinanciamiento USD 32.764.615 | Restauración + cadenas de valor con agencia, ejecutor, rectoría y comunidades separados | Separar roles y pagar por resultado restaurado con cadena de valor subordinada, no al revés | Manglar colombiano y escala mayor; marabú/turbera de Zapata exige protocolo propio | https://www.thegef.org/projects-operations/database |
 | Manglar Vivo → Mi Costa, Cuba (Adaptation Fund → GCF) | AF USD 6.067.320 → GCF USD 23,9 M + USD 20,3 M (estudio base) | Piloto cubano evaluado que escala a programa con contraparte AMA/CITMA | Piloto acotado, evaluación independiente y escala condicionada; no pedir 5.000 ha sin probar 2.500 | Ecosistema costero, no fuego/marabú: copiar arquitectura, no indicadores | https://www.adaptation-fund.org/ |
 
-## 17. Pedido al financista
+## 17. Propuesta de participación financiera
 
 Financiar mapa v0, simulacro con 2 brigadas y primeras hectáreas verificadas (escenario bajo USD 250.000), con escala al alto (USD 500.000) condicionada a protocolo de mando, seguridad sin incidentes graves, verificación de hectáreas y presupuesto de rebrote años 2–3. No financiar carbón como producto principal.
 
@@ -248,7 +248,7 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [Supuesto] Cofinanciamiento en especie/CUP se valora con método explícito y tipo de cambio declarado; no consta compromiso.
 - [Supuesto] Recurrente año 2+ lo firma quien se indica o el alcance se reduce a piloto.
 - [Supuesto] Conectividad/apagones obligan a offline-first con SMS/radio; no se asume internet continuo.
-- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con financista no estadounidense.
+- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con entidad financiadora no estadounidense.
 - [Supuesto] Las metas marcadas como meta/supuesto no son resultados ni línea base; se miden en los primeros 90 días.
 - [Límite] No constan: contraparte firmada, responsable legal, población/visitación actuales, plan de manejo vigente verificado, compradores/operadora comprometidos ni próxima convocatoria aplicable.
 
@@ -264,4 +264,4 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [ ] Equipo, CV y responsable legal [por definir]
 - [ ] Q&A de diligencia con respuestas fechadas
 
-Fuentes base del documento: estudios de financistas y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada, ficha web del proyecto y fuentes de la sección comparativa. Ningún logo de financista se usa como respaldo.
+Fuentes base del documento: estudios de entidades financiadoras y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada, ficha web del proyecto y fuentes de la sección comparativa. Ningún logo de entidad financiadora se usa como respaldo.

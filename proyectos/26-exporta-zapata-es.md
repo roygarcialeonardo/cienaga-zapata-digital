@@ -2,8 +2,8 @@
 
 | Campo | Detalle |
 |---|---|
-| Estado | Concepto financiable en preparación (Prioridad 3). Ningún socio, contraparte, comprador ni financista consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
-| Sector | Exportaciones / certificación sanitaria y de origen / cooperación e inversión (Prioridad 3) |
+| Estado | Concepto financiable en preparación (Eje III). Ningún socio, contraparte, comprador ni entidad financiadora consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
+| Sector | Exportaciones / certificación sanitaria y de origen / cooperación e inversión (Eje III) |
 | Plazo | 12 meses |
 | Presupuesto grant (sin comisión de agencia) | USD 150.000–350.000 |
 | Alcance bajo | Diagnóstico exportable y expedientes de certificación para 2 productos citados en la Estrategia (chile habanero y cangrejo rojo), 15 productores incorporados, cartera inicial de 4 fichas de inversión/cooperación. Sin planta, sin flota y sin promesa de venta externa. |
@@ -11,7 +11,7 @@
 | Cofinanciamiento plausible, no comprometido | 20–35 % del grant en especie/CUP: USD 30.000–52.500 (bajo) / USD 70.000–122.500 (alto) |
 | Recurrente año 2+ estimado | USD 20.000–45.000/año |
 | Rutas de financiamiento propuestas | FAO/STDF vía sanitaria y fitosanitaria · UE comercio/desarrollo · PNUD/GEF si hay componente biodiversidad verificable · compradores privados solo con contrato y vía legal |
-| Fecha / base | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 · ESTUDIO-FINANCISTAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md · proyecto modelo 08-mercado-zapata-trazable |
+| Fecha / base | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 · ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md · proyecto modelo 08-mercado-zapata-trazable |
 
 ## 1. Resumen ejecutivo
 
@@ -109,9 +109,9 @@ Suma verificada: las nueve partidas suman exactamente el rango publicado. USD 3.
 
 Cofinanciamiento plausible en especie/CUP (personal ya empleado, locales, vehículos/embarcaciones, datos existentes, tiempo comunitario valorado con método), sin compromiso firmado que conste. No prometer efectivo en divisas de la contraparte sin carta.
 
-### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+### 11.1 Asignación presupuestaria detallada: presupuesto por subpartida (escenarios bajo y alto)
 
-Chile habanero, cangrejo rojo y cobo aparecen en la Estrategia como potencial parcialmente certificado; entre «potencial» y un contenedor aceptado hay sanidad, veda, trazabilidad, coste y cobro. Cada centavo se desglosa aquí por subpartida con su evidencia, para que el financista vea qué expediente compra y qué puerta puede detenerlo.
+Chile habanero, cangrejo rojo y cobo aparecen en la Estrategia como potencial parcialmente certificado; entre «potencial» y un contenedor aceptado hay sanidad, veda, trazabilidad, coste y cobro. Asignación presupuestaria detallada se desglosa aquí por subpartida con su evidencia, para que el entidad financiadora vea qué expediente compra y qué puerta puede detenerlo.
 
 La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de este proyecto. Los importes, al centavo, suman exactamente cada partida y el total bajo y alto ya publicados; no se añade ni se quita un centavo del presupuesto aprobado en la sección 11.
 
@@ -148,7 +148,7 @@ La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de e
 | Administración (PMC ejecutor) | Contabilidad, contratos, nómina y libro de gastos del proyecto | 2.342,25 | 4.982,25 | Libro de gastos y conciliaciones |
 | Administración (PMC ejecutor) | Oficina, comunicaciones y gastos bancarios del proyecto | 2.003,25 | 4.572,75 | Facturas y estados bancarios |
 | Administración (PMC ejecutor) | Compras, cotizaciones e inventario de equipos con n.º de serie | 1.683,75 | 4.180,75 | Expedientes de compra e inventario firmado |
-| Administración (PMC ejecutor) | Informes al financista, tablero y archivo de evidencias | 1.470,75 | 3.764,25 | Informes enviados y registro de publicación |
+| Administración (PMC ejecutor) | Informes al entidad financiadora, tablero y archivo de evidencias | 1.470,75 | 3.764,25 | Informes enviados y registro de publicación |
 | Contingencia | Reserva para análisis de laboratorio extra ante lote dudoso | 2.135,25 | 5.465,25 | Informe de análisis y aprobación escrita |
 | Contingencia | Reserva para corrección sanitaria imprevista costeada | 1.959,75 | 4.674,25 | Plan de corrección y aprobación escrita |
 | Contingencia | Reserva para dictamen legal adicional por producto/mercado | 1.791,75 | 3.928,75 | Dictamen y aprobación escrita |
@@ -158,13 +158,13 @@ La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de e
 Notas de control del gasto:
 - Cifras *supuesto* de nota conceptual, no cotización: antes de desembolsar cada tramo se presenta la cotización final por subpartida y, si difiere, se ajusta el alcance o se pide aprobación escrita; nunca se gasta por encima de lo aprobado sin esa aprobación.
 - La comisión de agencia/fiduciaria queda fuera de estas cifras y se añade encima según la ruta de financiamiento que se acuerde; no está escondida en ninguna subpartida.
-- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del financista y con la evidencia indicada en la tabla.
-- El saldo no gastado al cierre se devuelve al financista o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
-- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el financista puede revisar.
-- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el financista antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
+- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del entidad financiadora y con la evidencia indicada en la tabla.
+- El saldo no gastado al cierre se devuelve al entidad financiadora o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
+- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el entidad financiadora puede revisar.
+- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el entidad financiadora antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
 - Contraparte, verificador independiente y auditor se citan siempre como propuestos, no confirmados: ningún socio ni compromiso se da por hecho en estas cifras.
 
-### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+### 11.2 Desembolsos por hitos y seguimiento cercano del entidad financiadora
 
 El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales del proyecto. El primer tramo se libera contra el acuerdo firmado y el plan de la Fase 0 aprobado; cada tramo siguiente solo se libera cuando el hito de la fase anterior está verificado con la evidencia de la tabla, y el último tramo queda retenido contra el cierre verificado. Sin hito verificado no hay siguiente tramo.
 
@@ -177,16 +177,16 @@ El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tr
 | Tramo 5 — Cierre | Cierre verificado: evaluación final por producto/cartera, traspaso de expedientes, equipos e inventario, modelo de recurrente y saldo devuelto o reasignado solo con aprobación escrita. | Evaluación final, acta de traspaso y conciliación final | 10,00 % | 15.000,00 | 35.000,00 |
 | **Total** |  |  | **100,00 %** | **150.000,00** | **350.000,00** |
 
-Plan de seguimiento cercano del financista:
+Plan de seguimiento cercano del entidad financiadora:
 
 - **Tablero público de seguimiento, actualizado mensualmente:** presupuesto frente a ejecutado por cada subpartida de la sección 11.1, semáforo de hitos de los cinco tramos, KPIs del proyecto (productos con dictamen de puerta legal (2–3), productores en protocolo (15/40), expedientes completos por mercado, fichas de cartera (4/8) y compradores verificados sin promesa de venta) y documentos y fotos de evidencia, con la privacidad protegida y los datos sensibles (precios/condiciones comerciales sensibles y datos personales de productores) fuera del tablero público o agregados.
-- **Informe mensual breve al financista:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
-- **Llamada trimestral** con el financista para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
-- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el financista), con informes compartidos íntegros con el financista.
+- **Informe mensual breve al entidad financiadora:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
+- **Llamada trimestral** con el entidad financiadora para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el entidad financiadora), con informes compartidos íntegros con el entidad financiadora.
 - **Visita de medio término y visita de cierre propuestas** (un expediente completo por producto con muestreo, trazabilidad y ficha de cartera), más un **recorrido virtual mensual** por el tablero y la evidencia del mes para quien no pueda viajar.
-- **Libro completo de gastos visible para el financista**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
-- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al financista en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
-- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
+- **Libro completo de gastos visible para el entidad financiadora**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al entidad financiadora en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del entidad financiadora y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
 
 ## 12. Sostenibilidad e ingresos
 
@@ -202,7 +202,7 @@ Recurrente USD 20.000–45.000/año por servicios de certificación/trazabilidad
 | Fichas de cartera con permisos/riesgos/coste | 0 | 4 / 8 | Cartera y data room | Trimestral |
 | Compradores verificados (sin promesa de venta) | 0 que consten | Meta a fijar en Fase 0 | Fichas de verificación | Mensual |
 
-Tablero público agregado y reporte al financista según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
+Tablero público agregado y reporte al entidad financiadora según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
 
 ## 14. Riesgos y salvaguardas
 
@@ -232,7 +232,7 @@ Este proyecto se guía en los proyectos aprobados/financiados más parecidos a e
 | Exportación agroindustrial República Dominicana CDB/UE | Financiamiento CDB EUR 324.806 citado en aviso | Acceso UE/CARIFORUM, calidad y trazabilidad de pimientos/mangos | Trazabilidad y asistencia de calidad por asociación productora antes de vender acceso a mercado | Préstamo CDB y contexto dominicano no trasladables; copiar método, no instrumento | https://www.developmentaid.org/tenders/view/1032140/strengthening-export-capacity-of-agricultural-and-agro-industrial-producers-in-the-dominican-republi |
 | Ecovalor, Cuba (GEF/PNUD, estudio base) | GEF USD 9.580.653 + Gobierno USD 37,8 M | Valor ecosistémico en sectores productivos, incluido Zapata | Valorar origen/servicio con método antes de prometer prima de exportación | No es certificación exportadora: no atribuirle ventas externas | https://www.thegef.org/projects-operations/database |
 
-## 17. Pedido al financista
+## 17. Propuesta de participación financiera
 
 Financiar puerta legal, diagnóstico y expedientes de 2 productos con cartera inicial (USD 150.000), con escala a USD 350.000 solo tras auditoría previa viable, compradores verificados y decisión escrita por producto. Pedido a compradores/inversionistas: requisitos y precio indicativo por escrito antes de escalar productores.
 
@@ -254,7 +254,7 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [Supuesto] Cofinanciamiento en especie/CUP se valora con método explícito y tipo de cambio declarado; no consta compromiso.
 - [Supuesto] Recurrente año 2+ lo firma quien se indica o el alcance se reduce a piloto.
 - [Supuesto] Conectividad/apagones obligan a offline-first con SMS/radio y papel; no se asume internet continuo.
-- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con financista no estadounidense.
+- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con entidad financiadora no estadounidense.
 - [Supuesto] Las metas marcadas como meta/supuesto no son resultados ni línea base; se miden en los primeros 90 días.
 - [Límite] No constan: contraparte firmada, responsable legal, población/visitación actuales verificadas, plan de manejo vigente verificado ni próxima convocatoria aplicable.
 - [Supuesto] «Parcialmente certificados» en la EDM se verifica documento a documento; no se asume certificación vigente de ningún producto.
@@ -273,4 +273,4 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [ ] Dictámenes de puerta legal por producto, cobo incluido [pendientes]
 - [ ] Expedientes sanitarios y análisis de laboratorio [pendientes]
 
-Fuentes base del documento: Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (documento municipal aportado), estudios de financistas y de contraparte/permisos/presupuesto de 18-12-2026, proyecto modelo 08 y fuentes de la sección comparativa. Ningún logo de financista se usa como respaldo.
+Fuentes base del documento: Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (documento municipal aportado), estudios de entidades financiadoras y de contraparte/permisos/presupuesto de 18-12-2026, proyecto modelo 08 y fuentes de la sección comparativa. Ningún logo de entidad financiadora se usa como respaldo.

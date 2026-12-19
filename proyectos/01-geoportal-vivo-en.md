@@ -2,7 +2,7 @@
 
 ## Digital trust infrastructure: one governed, offline map for deciding on the wetland with evidence
 
-> Proposal in preparation for due diligence. **No partner, counterpart, endorsement, co-financing or funder named in this document is confirmed.** Every institution mentioned is a proposed pathway to be verified and agreed in writing before submission or any movement of funds. Figures marked as *assumption* or *estimate* are orders of magnitude for a concept note, not quotations or commitments.
+> Proposal in preparation for due diligence. **No partner, counterpart, endorsement, co-financing or financing partner named in this document is confirmed.** Every institution mentioned is a proposed pathway to be verified and agreed in writing before submission or any movement of funds. Figures marked as *assumption* or *estimate* are orders of magnitude for a concept note, not quotations or commitments.
 
 ## Cover sheet
 
@@ -19,9 +19,9 @@
 
 ## 1. Executive summary
 
-This is not a proposal to fund a mapping app. It is a proposal to fund the **evidence infrastructure** without which every project in the Ciénaga de Zapata starts from zero: an offline-first geoportal that brings together, under signed data governance, the habitat, mangrove, peat, trail, community and well layers of the Ramsar site and Biosphere Reserve; lets rangers and technicians report from the field without connectivity, with deferred synchronisation; and publishes an aggregate dashboard that any funder, institution or resident can audit without accessing sensitive data. It is the first link in the portfolio's recommended sequence (01 Geoportal → 03 Water-Fire Alert → 12 One-Stop Window) because the other projects — sentinels, early warning, carbon — need exactly this common base for their data to be comparable.
+This is not a proposal to fund a mapping app. It is a proposal to fund the **evidence infrastructure** without which every project in the Ciénaga de Zapata starts from zero: an offline-first geoportal that brings together, under signed data governance, the habitat, mangrove, peat, trail, community and well layers of the Ramsar site and Biosphere Reserve; lets rangers and technicians report from the field without connectivity, with deferred synchronisation; and publishes an aggregate dashboard that any financing partner, institution or resident can audit without accessing sensitive data. It is the first link in the portfolio's recommended sequence (01 Geoportal → 03 Water-Fire Alert → 12 One-Stop Window) because the other projects — sentinels, early warning, carbon — need exactly this common base for their data to be comparable.
 
-The ask is a grant of **USD 180,000–350,000 over 9 months** (*estimate* by scope; see budget), with plausible Cuban in-kind co-financing of 20–35% (*assumption to negotiate, not committed*) and a declared recurrent cost of USD 28,000–55,000/year that an anchor institution must assume with a budget line before scaling: without that line the geoportal dies when the grant closes, and this document prefers to say so on page one rather than discover it in the final evaluation. In return the funder gets, within 90 days, a usable version 0 with the priority layers and, at closure, a public asset with metadata, an API for other projects and a registry of decisions taken with its data.
+Investment proposition is a grant of **USD 180,000–350,000 over 9 months** (*estimate* by scope; see budget), with plausible Cuban in-kind co-financing of 20–35% (*assumption to negotiate, not committed*) and a declared recurrent cost of USD 28,000–55,000/year that an anchor institution must assume with a budget line before scaling: without that line the geoportal dies when the grant closes, and this document prefers to say so on page one rather than discover it in the final evaluation. In return the financing partner gets, within 90 days, a usable version 0 with the priority layers and, at closure, a public asset with metadata, an API for other projects and a registry of decisions taken with its data.
 
 ## 2. Context and evidence
 
@@ -35,7 +35,7 @@ The financing context also imposes honesty about scale. Cuba's GEF-9 allocation 
 
 ## 3. Problem
 
-The problem is not an absence of data but its dispersion without common governance. Official cartography, scientific studies, management plans and the local knowledge of rangers and communities all exist; what is not on record is a single, updated map usable without a connection that joins habitats, trails, communities, wells and alerts with metadata on origin, date and owner. Every new project — conservation, water, tourism or carbon — pays again for the initial survey, produces layers incompatible with the previous project's and leaves its data on a drive nobody maintains. The result is threefold: management decisions taken with old or partial information; inability to demonstrate comparable results across years and funders (the central requirement of modern MRV); and the risk of publishing, through ignorance, sensitive locations of threatened species or infrastructure.
+The problem is not an absence of data but its dispersion without common governance. Official cartography, scientific studies, management plans and the local knowledge of rangers and communities all exist; what is not on record is a single, updated map usable without a connection that joins habitats, trails, communities, wells and alerts with metadata on origin, date and owner. Every new project — conservation, water, tourism or carbon — pays again for the initial survey, produces layers incompatible with the previous project's and leaves its data on a drive nobody maintains. The result is threefold: management decisions taken with old or partial information; inability to demonstrate comparable results across years and financing partners (the central requirement of modern MRV); and the risk of publishing, through ignorance, sensitive locations of threatened species or infrastructure.
 
 Connectivity aggravates the problem and also defines the solution: in dispersed communities, with irregular coverage and blackouts, a platform that demands permanent internet is a platform that goes unused. Hence the offline-first design — capture and query without a connection, deferred synchronisation at connected points — and hence the real cost is not the server (a VPS costs a few euros a month) but administering it, securing it, updating the layers and training those who feed it. Budgeting only for hosting would repeat the classic error of donated platforms: inauguration photo, abandonment within a year.
 
@@ -88,7 +88,7 @@ Documented API for projects 02, 03 and 04; operational handover to the anchor in
 
 ## 9. Governance and proposed counterpart (unconfirmed)
 
-The governance below is a **proposed design, not an agreement**. No legal lead for the project, no signed counterpart and no letter of support is currently on record; naming them is the first due-diligence gate, and no approach to a funder should precede it.
+The governance below is a **proposed design, not an agreement**. No legal lead for the project, no signed counterpart and no letter of support is currently on record; naming them is the first due-diligence gate, and no approach to a financing partner should precede it.
 
 | Role | Who would hold it (proposed, unconfirmed) | What it decides / what it may not do |
 |---|---|---|
@@ -102,7 +102,7 @@ The governance below is a **proposed design, not an agreement**. No legal lead f
 | Verification and audit | Independent evaluator and external auditor, contracted by the fiduciary agency | Verify results and indicators; audit accounts; publish reports |
 | Grievance mechanism | In-person and paper-based channel in the communities plus a digital channel, with registry, response deadlines and a ban on retaliation | Receives grievances from any affected person, including offline |
 
-Three design rules protect both the funder and the communities: **no single actor controls everything** (whoever executes does not verify, whoever verifies does not execute, whoever receives funds does not audit itself); **every commitment is signed before it is announced** (no funder logos or partners on the cover until an agreement exists); and **the exit is designed at the start** (every asset, dataset and recurrent line has a named institutional owner for the day after the grant).
+Three design rules protect both the financing partner and the communities: **no single actor controls everything** (whoever executes does not verify, whoever verifies does not execute, whoever receives funds does not audit itself); **every commitment is signed before it is announced** (no financing partner logos or partners on the cover until an agreement exists); and **the exit is designed at the start** (every asset, dataset and recurrent line has a named institutional owner for the day after the grant).
 
 ## 10. Beneficiaries and participation
 
@@ -135,7 +135,7 @@ Direct beneficiaries: rangers and technicians of the territorial administration,
 
 Budgeting method (assumptions flagged). The low/high range **is not the same project at two prices: it is different scope** — fewer sites, fewer units of equipment, less coverage — with fixed costs spread over fewer units, so the low scenario is usually more expensive per unit of impact, and that is stated openly. Staff at intermediate project scales (*estimate*, to be validated with the agency and counterpart): coordinator USD 1,200–2,000/month, specialist USD 900–1,500, field technician USD 400–800, community stipend USD 100–300, international consultant USD 500–900/day only where local capacity does not exist. Equipment with a **delivered-on-site factor of +35–70%** over list price (*estimate*): freight, insurance, customs, internal transport to dispersed communities, installation in a saline environment, calibration and 10–15% spares. Administration 5–7% and contingency 4–6%. Agency fees are **not included** (GEF 9.5%; GEF Small Grants 4%; Adaptation Fund 8.5% + 9.5%) and are added on top according to the route. Plausible Cuban co-financing is in kind and in CUP (time of already-employed staff, premises, boats, existing data); it must be valued at each institution's real salary scale, declare the exchange rate used — at the official rate it is worth roughly 4.4 times more in USD than at the reported informal rate — and be headlined on the conservative basis. **None of that co-financing is on record as committed**: these are ranges to negotiate, not signed letters.
 
-### 11.1 Every cent: budget by sub-line (low and high scenarios)
+### 11.1 Detailed budget allocation: budget by sub-line (low and high scenarios)
 
 The Ciénaga de Zapata —a Ramsar site and Biosphere Reserve— cannot be managed or financed well with scattered, incompatible layers and no one responsible for updating them: every decision on mangrove, water, trails or communities pays for the initial survey again, and no one can prove what changed. This project turns that repeated cost into a shared, auditable asset: a single offline, governed map on which the portfolio's other projects build their data. The table below opens the budget down to sub-line level so that whoever finances it can check, before committing a cent, exactly what each amount buys and with what evidence it will later be proven.
 
@@ -172,20 +172,20 @@ The Ciénaga de Zapata —a Ramsar site and Biosphere Reserve— cannot be manag
 | Administration | Grant management and accounting: complete expense ledger by sub-line with unique codes | 5,314.68 | 10,334.10 | Expense ledger reconciled with bank and invoices |
 | Administration | Contracting and procurement with competitive quotes under the agreed threshold | 2,932.02 | 5,701.15 | Procurement files with compared quotes |
 | Administration | Project office, communications and bank charges | 2,317.14 | 4,505.55 | Invoices and bank statements |
-| Administration | Funder reports and updated due-diligence data room | 2,036.16 | 3,959.20 | Delivered reports and data-room access log |
-| Contingency | Reserve for price and freight variation on tablets and synchronisation points | 4,774.68 | 7,736.75 | Spent only with the funder's written approval; invoice and compared quote |
+| Administration | Financing partner reports and updated due-diligence data room | 2,036.16 | 3,959.20 | Delivered reports and data-room access log |
+| Contingency | Reserve for price and freight variation on tablets and synchronisation points | 4,774.68 | 7,736.75 | Spent only with the financing partner's written approval; invoice and compared quote |
 | Contingency | Reserve to replace equipment damaged by salinity or power outages | 3,583.44 | 5,806.50 | Damage record, retired and replacement serial numbers |
 | Contingency | Reserve to extend field validation if a layer requires a second visit | 2,441.88 | 3,956.75 | Report justifying the visit and prior written approval |
 | **Total** |  | **180,000.00** | **350,000.00** |  |
 
 - The figures in this table are a concept-note *assumption*, shown to the cent so the sums can be checked, not quotations: before each tranche is disbursed, the final quotation for the sub-lines that tranche finances is presented, and any difference is explained in writing.
-- The fiduciary agency's fee, if the route requires one, sits outside this budget and is declared separately; it is not deducted from any sub-line without the funder's written approval.
-- Contingency is used only with the funder's prior written approval, sub-line by sub-line, with the evidence stated in the table. Any unspent balance is returned to the funder or reallocated only with their written approval; it is never absorbed silently.
+- The fiduciary agency's fee, if the route requires one, sits outside this budget and is declared separately; it is not deducted from any sub-line without the financing partner's written approval.
+- Contingency is used only with the financing partner's prior written approval, sub-line by sub-line, with the evidence stated in the table. Any unspent balance is returned to the financing partner or reallocated only with their written approval; it is never absorbed silently.
 - Every expense is recorded in a single ledger with a unique code, date, supplier, invoice or receipt, contract or order, proof of payment, exchange rate applied if the expense is in CUP or another currency, serial number and location of purchased assets, and the name of who approved it. Without that complete record, the expense is not recognised as executed.
-- Procurement uses competitive quotes under a threshold agreed in writing with the funder before the first disbursement (number of quotes by amount, justified exceptions and publication of awards on the dashboard).
+- Procurement uses competitive quotes under a threshold agreed in writing with the financing partner before the first disbursement (number of quotes by amount, justified exceptions and publication of awards on the dashboard).
 - The counterpart, independent verifier and auditor cited in this document are always 'proposed, not confirmed' until a signed agreement exists; no partner or commitment is taken for granted in this table.
 
-### 11.2 Milestone-based disbursements and close funder follow-up
+### 11.2 Milestone-based disbursements and close financing partner follow-up
 
 The money is not handed over in advance or against promises: it is disbursed in five tranches, each released only when the previous milestone is verified with the stated evidence. No verified milestone, no next tranche.
 
@@ -201,13 +201,13 @@ The money is not handed over in advance or against promises: it is disbursed in 
 **Close follow-up plan.**
 
 - **Monthly public dashboard:** budget versus executed by sub-line (aggregates), traffic-light status of the five tranche milestones, project KPIs (validated layers published with metadata; monthly active institutional/community actors; update latency of validated alerts/reports; management decisions citing geoportal data; and sensitive-data exposure incidents (target: zero)) and progress documents/photographs, with privacy and sensitive data protected: sensitive species and infrastructure locations are never published precisely: the public sees aggregates and blurred coordinates, and access to restricted layers is logged by role.
-- **Brief monthly report to the funder** (maximum two pages plus the month's expense ledger): what was spent by sub-line, which milestone advanced, what deviated and what decision is needed. **Quarterly review call** with minutes and agreements.
-- **Semi-annual independent verification and closing audit/evaluation** (proposed, not confirmed): the proposed, not confirmed, verifier/auditor checks milestones, KPIs and a sample of expenses against invoices, assets and field results, and their report goes to the funder and is published in aggregate form.
-- **Proposed mid-term and closing visits** for the funder or their proposed verifier, plus a **monthly virtual tour** (live or date-stamped recorded video) of the financed sites and equipment, to see progress without relying only on reports.
-- **Full ledger visible:** the funder sees the complete expense ledger with its evidence, with only the necessary privacy and security redactions (personal data, sensitive coordinates); the public sees the same amounts aggregated by sub-line on the monthly dashboard. There is not one accounting for the funder and another for the public: there is a single ledger, at two levels of detail.
+- **Brief monthly report to the financing partner** (maximum two pages plus the month's expense ledger): what was spent by sub-line, which milestone advanced, what deviated and what decision is needed. **Quarterly review call** with minutes and agreements.
+- **Semi-annual independent verification and closing audit/evaluation** (proposed, not confirmed): the proposed, not confirmed, verifier/auditor checks milestones, KPIs and a sample of expenses against invoices, assets and field results, and their report goes to the financing partner and is published in aggregate form.
+- **Proposed mid-term and closing visits** for the financing partner or their proposed verifier, plus a **monthly virtual tour** (live or date-stamped recorded video) of the financed sites and equipment, to see progress without relying only on reports.
+- **Full ledger visible:** the financing partner sees the complete expense ledger with its evidence, with only the necessary privacy and security redactions (personal data, sensitive coordinates); the public sees the same amounts aggregated by sub-line on the monthly dashboard. There is not one accounting for the financing partner and another for the public: there is a single ledger, at two levels of detail.
 
-- **Deviation alerts, with clear thresholds and notice without waiting for the monthly report:** deviation above 10% in a sub-line against the period budget; delay above 30 days on a milestone; KPI below 80% of the period target; and any safeguards or privacy incident, notified to the funder within a maximum of 72 hours of detection.
-- **If a milestone is not met:** the next disbursement pauses automatically —no verified milestone, no next tranche—; within 15 days a correction plan is presented with cause, cost and new date; any reallocation between sub-lines or tranches requires the funder's prior written approval; and if the plan does not correct the failure, an orderly closure follows: assets and data already created are protected, spending is audited and the unspent balance is returned.
+- **Deviation alerts, with clear thresholds and notice without waiting for the monthly report:** deviation above 10% in a sub-line against the period budget; delay above 30 days on a milestone; KPI below 80% of the period target; and any safeguards or privacy incident, notified to the financing partner within a maximum of 72 hours of detection.
+- **If a milestone is not met:** the next disbursement pauses automatically —no verified milestone, no next tranche—; within 15 days a correction plan is presented with cause, cost and new date; any reallocation between sub-lines or tranches requires the financing partner's prior written approval; and if the plan does not correct the failure, an orderly closure follows: assets and data already created are protected, spending is audited and the unspent balance is returned.
 
 ## 12. Sustainability and income
 
@@ -215,7 +215,7 @@ This is public infrastructure and is financed as such: initial grant plus operat
 
 ## 13. Monitoring, evaluation and KPIs
 
-Quarterly monitoring with a public aggregate dashboard, semi-annual reporting to the funder, independent closing evaluation and a decision registry. The targets below are proposal targets, to be fixed definitively with the counterpart after the phase-0 baseline; none is presented as an already-observed result.
+Quarterly monitoring with a public aggregate dashboard, semi-annual reporting to the financing partner, independent closing evaluation and a decision registry. The targets below are proposal targets, to be fixed definitively with the counterpart after the phase-0 baseline; none is presented as an already-observed result.
 
 | Indicator | Baseline | Target (proposal) | Verification |
 |---|---|---|---|
@@ -251,9 +251,9 @@ This project is guided by environmental data platforms that did obtain internati
 | Ecovalor, Cuba (GEF USD 9,580,653 + Government USD 37.8 M) | Economic valuation of ecosystem services, including tourism in Zapata, with municipal environmental planning in the Ciénaga. | Reuse already-funded data and planning instead of re-surveying; phase 0 inventories which Ecovalor/SNAP layers can be reused with credit. | Ecovalor was a national valuation programme; this project is the infrastructure that keeps those data alive. |
 | PROCARIBE+ (regional GEF ~USD 15.43 M) | Caribbean marine protected area management; foresees a blue-carbon inventory in the Ciénaga de Zapata National Park. | Position as the data/MRV component of an already-funded programme, with compatible indicators, instead of competing for Cuba's scarce GEF-9 allocation. | PROCARIBE+ decides its components; the proposal must arrive as a technical offer through the counterpart, not as a rival project. |
 
-## 17. The ask to the funder
+## 17. Investment proposition
 
-The funder is asked for: (1) a grant of USD 180,000 (low scope) to USD 350,000 (high) over 9 months, disbursed by milestones — signed data governance, v0 at 90 days, field validation, evaluated handover —; (2) acceptance that the agency fee is added according to the route; (3) funding of the independent closing evaluation within the grant, not as an extra; and (4) conditioning any scale-up on two proofs: measured real use and recurrent funding signed by the anchor institution. Partial-grant scenarios (on the USD 265,000 midpoint): 50% ≈ USD 132,500 buys a complete v0 with fewer layers — fewer complete things, not everything half-done —; 75% ≈ USD 198,750 covers the low scenario with reinforced field validation; 100% allows a solid low scope or the high scope with API and SMS.
+The financing partner is asked for: (1) a grant of USD 180,000 (low scope) to USD 350,000 (high) over 9 months, disbursed by milestones — signed data governance, v0 at 90 days, field validation, evaluated handover —; (2) acceptance that the agency fee is added according to the route; (3) funding of the independent closing evaluation within the grant, not as an extra; and (4) conditioning any scale-up on two proofs: measured real use and recurrent funding signed by the anchor institution. Partial-grant scenarios (on the USD 265,000 midpoint): 50% ≈ USD 132,500 buys a complete v0 with fewer layers — fewer complete things, not everything half-done —; 75% ≈ USD 198,750 covers the low scenario with reinforced field validation; 100% allows a solid low scope or the high scope with API and SMS.
 
 ## Annexes
 
@@ -272,7 +272,7 @@ The funder is asked for: (1) a grant of USD 180,000 (low scope) to USD 350,000 (
 - Co-financing 20–35% in kind: plausible range to negotiate, with no signed commitment.
 - Unit cost: USD 0.40–0.77 per Ramsar hectare with layers available (order of magnitude only); more defensible: USD 15,000–17,500 per active actor and USD 18,000–25,000 per validated, maintained layer.
 - Recent population and tourism unverified; not used as impact denominators.
-- No cited partner, endorsement, co-financing or funder is confirmed; every institution is a proposed pathway.
+- No cited partner, endorsement, co-financing or financing partner is confirmed; every institution is a proposed pathway.
 
 ### Annex C. Due-diligence data room
 
@@ -287,6 +287,6 @@ Proposed index, to be completed with real documents before submission (none is a
 - GEF project database (Cuba; Ecovalor; PROCARIBE+): https://www.thegef.org/projects-operations/database
 - PROCARIBE+, marine protected areas in Cuba: https://www.procaribeplus.org/es/pages/marine-protected-areas-cuba
 - Vida Manglar (Colombia): https://www.conservation.org/projects/vida-manglar-carbon-project
-- Base study for this portfolio: `ESTUDIO-FINANCISTAS-2026-12-18.md` and the counterpart, permits and budget matrix `CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md` (18 Dec 2026), source of the budgets, permits and routes cited here.
+- Base study for this portfolio: `ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md` and the counterpart, permits and budget matrix `CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md` (18 Dec 2026), source of the budgets, permits and routes cited here.
 
 Declared limits: recent population and tourism unverified; current management plan and carrying capacity not on record in the open sources consulted; current institutional office-holders unverified (offices are cited, not persons); next GEF Small Grants call not on record. All of this must be verified with the counterpart before submission.

@@ -2,8 +2,8 @@
 
 | Campo | Detalle |
 |---|---|
-| Estado | Concepto financiable en preparación. Ningún socio, contraparte, comprador ni financista consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
-| Sector | Biodiversidad / restauración ecológica / especies invasoras (Prioridad 3, Línea 2 biodiversidad) |
+| Estado | Concepto financiable en preparación. Ningún socio, contraparte, comprador ni entidad financiadora consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
+| Sector | Biodiversidad / restauración ecológica / especies invasoras (Eje III, Línea 2 biodiversidad) |
 | Plazo | 24 meses |
 | Presupuesto grant (sin comisión de agencia) | USD 300.000–650.000 |
 | Alcance bajo | 2 viveros de especies nativas y 50 ha de restauración/control de invasoras con supervivencia monitoreada [metas/supuestos; contribución parcial a la meta de 200 ha de la Estrategia]. Sin plantar sin sitio, especie y plan aprobados. |
@@ -11,7 +11,7 @@
 | Cofinanciamiento plausible, no comprometido | 20–35 % del grant en especie/CUP: USD 60.000–105.000 (bajo) / USD 130.000–227.500 (alto) |
 | Recurrente año 2+ estimado | USD 35.000–80.000/año [estimación/supuesto: viveros, reposición, control de rebrote invasor, monitoreo y brigadas; a validar por hectárea y ecosistema] |
 | Rutas de financiamiento propuestas | GEF (biodiversidad/paisajes) vía agencia acreditada · Adaptation Fund/GCF si se vincula a adaptación basada en ecosistemas con endosos · UE · filantropía de conservación con diligencia · no vender créditos de carbono sin derechos, MRV y marco aplicable verificados |
-| Fecha / base | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (archivo aportado por Leonardo, citado en §2) · ESTUDIO-FINANCISTAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md |
+| Fecha / base | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (archivo aportado por Leonardo, citado en §2) · ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md |
 
 ## 1. Resumen ejecutivo
 
@@ -21,7 +21,7 @@ La Estrategia 2026–2030 fija restaurar 200 ha de ecosistemas degradados y reco
 
 La Ciénaga de Zapata es Sitio Ramsar n.º 1062 (452.000 ha, designado el 12-04-2001) y Reserva de la Biosfera UNESCO-MAB (628.171 ha según página UNESCO; designada en enero de 2000). Está en la Lista Tentativa de Patrimonio Mundial (Ref. 6750, presentada en 2024), lo que no equivale a Patrimonio Mundial inscrito. La candidatura de 2024 estima unas 1.350 especies, 164 endémicas de Cuba y 258 aves, y que el 86 % de la población silvestre mundial de cocodrilo cubano reside en la Ciénaga; son estimaciones atribuidas a esa candidatura, no censo propio. La Estrategia municipal describe un municipio de 4.162,40 km², el más extenso y menos poblado de Cuba, con 3 consejos populares, 12 asentamientos rurales y 4 urbanos, y todo su territorio como Área Protegida de Recursos Manejados Península de Zapata. Población y visitación actuales no constan verificadas (la cifra de población del RIS es de 2001 y no se reutiliza como actual). Fuentes: UNESCO-MAB https://www.unesco.org/en/mab/cienaga-de-zapata · Ramsar https://rsis.ramsar.org/RISapp/files/RISrep/CU1062RIS.pdf · Lista Tentativa https://whc.unesco.org/en/tentativelists/6750/
 
-**Alineación explícita con la Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030** (archivo aportado por Leonardo; se cita su texto, no se da por verificada su aprobación formal): **Línea Estratégica 2, Conservación de la Biodiversidad** — Política Local para la Conservación de la Biodiversidad y los Ecosistemas, cuyo objetivo es «fortalecer la conservación, protección y uso sostenible de la biodiversidad y los servicios ecosistémicos… mediante el manejo integrado de los ecosistemas y la participación comunitaria». Este proyecto ejecuta sus **lineamientos 02 «Restauración ecológica de áreas degradadas» y 03 «Control y mitigación de especies exóticas invasoras»**, apoya el 01 (zonificación), el 05 (investigación y monitoreo) y el 06 (corredores biológicos), y su acción principal «Implementación de viveros de especies nativas para restauración». Su meta de mediano plazo (2028–2029) es literal: **«Restauradas 200 ha de ecosistemas degradados»**; el escenario bajo aporta 50 ha y el alto hasta esas 200 ha [supuesto de alcance], sin atribuirse la meta si otros actores también restauran. La Estrategia lista además como debilidad 12 la «proliferación de especies exóticas invasoras que afectan la dinámica funcional de los ecosistemas» y como programa el **Programa 8, manejo sostenible del APRM**. Responsables que nombra: ECOCIENZAP, División de Gestión Ambiental Ciénaga de Zapata del CSAM Matanzas, Gobierno Municipal, Delegación de la Agricultura y sector del turismo — ruta propuesta, no socios confirmados. Control que la Estrategia prevé: Junta Coordinadora del APRM, Consejo Técnico Asesor, informes semestrales y auditorías ambientales anuales; este proyecto se somete a ese ritmo además del seguimiento del financista.
+**Alineación explícita con la Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030** (archivo aportado por Leonardo; se cita su texto, no se da por verificada su aprobación formal): **Línea Estratégica 2, Conservación de la Biodiversidad** — Política Local para la Conservación de la Biodiversidad y los Ecosistemas, cuyo objetivo es «fortalecer la conservación, protección y uso sostenible de la biodiversidad y los servicios ecosistémicos… mediante el manejo integrado de los ecosistemas y la participación comunitaria». Este proyecto ejecuta sus **lineamientos 02 «Restauración ecológica de áreas degradadas» y 03 «Control y mitigación de especies exóticas invasoras»**, apoya el 01 (zonificación), el 05 (investigación y monitoreo) y el 06 (corredores biológicos), y su acción principal «Implementación de viveros de especies nativas para restauración». Su meta de mediano plazo (2028–2029) es literal: **«Restauradas 200 ha de ecosistemas degradados»**; el escenario bajo aporta 50 ha y el alto hasta esas 200 ha [supuesto de alcance], sin atribuirse la meta si otros actores también restauran. La Estrategia lista además como debilidad 12 la «proliferación de especies exóticas invasoras que afectan la dinámica funcional de los ecosistemas» y como programa el **Programa 8, manejo sostenible del APRM**. Responsables que nombra: ECOCIENZAP, División de Gestión Ambiental Ciénaga de Zapata del CSAM Matanzas, Gobierno Municipal, Delegación de la Agricultura y sector del turismo — ruta propuesta, no socios confirmados. Control que la Estrategia prevé: Junta Coordinadora del APRM, Consejo Técnico Asesor, informes semestrales y auditorías ambientales anuales; este proyecto se somete a ese ritmo además del seguimiento del entidad financiadora.
 
 Alineación nacional propuesta, a citar del documento oficial aplicable antes de presentar: Tarea Vida y Decreto 86/2023 de enfrentamiento al cambio climático, Ley 150/2022 del Sistema de los Recursos Naturales y el Medio Ambiente y Decreto-Ley 83/2024 del Sistema Nacional de Áreas Protegidas; la Estrategia cita además el Decreto 174/2026 de gestión estratégica del desarrollo territorial y la Resolución 70/2026 del MEP, cuya vigencia exacta debe verificarse. No consta verificada la vigencia del plan de manejo del área protegida a diciembre de 2026 en los estudios base.
 
@@ -106,9 +106,9 @@ Suma verificada: las nueve partidas suman exactamente el rango publicado. USD 6.
 
 Cofinanciamiento: 20–35 % plausible en especie/CUP (personal ya empleado, locales, vehículos/embarcaciones, datos existentes, tiempo comunitario valorado con método), sin compromiso firmado que conste. No prometer efectivo en divisas de la contraparte sin carta.
 
-### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+### 11.1 Asignación presupuestaria detallada: presupuesto por subpartida (escenarios bajo y alto)
 
-La Estrategia 2026–2030 manda restaurar 200 ha y controlar las invasoras que degradan los ecosistemas de la Ciénaga de Zapata; este proyecto financia la cadena que hace que una hectárea cuente de verdad —vivero de nativas con semilla registrada, brigada con EPP, control del rebrote y supervivencia verificada por polígono— para que el financista siga cada planta del vivero al sitio y cada gasto de la factura al pago.
+La Estrategia 2026–2030 manda restaurar 200 ha y controlar las invasoras que degradan los ecosistemas de la Ciénaga de Zapata; este proyecto financia la cadena que hace que una hectárea cuente de verdad —vivero de nativas con semilla registrada, brigada con EPP, control del rebrote y supervivencia verificada por polígono— para que el entidad financiadora siga cada planta del vivero al sitio y cada gasto de la factura al pago.
 
 La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de este proyecto. Los importes, al centavo, suman exactamente cada partida y el total bajo y alto ya publicados; no se añade ni se quita un centavo del presupuesto aprobado en la sección 11.
 
@@ -145,7 +145,7 @@ La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de e
 | Administración (PMC ejecutor) | Contabilidad, contratos, nómina y libro de gastos | 5.875,50 | 12.730,25 | Libro de gastos, facturas y conciliaciones bancarias |
 | Administración (PMC ejecutor) | Oficina, comunicaciones y gastos bancarios | 3.619,50 | 7.842,25 | Libro de gastos, facturas y conciliaciones bancarias |
 | Administración (PMC ejecutor) | Compras, cotizaciones e inventario con n.º de serie | 3.106,50 | 6.730,75 | Libro de gastos, facturas y conciliaciones bancarias |
-| Administración (PMC ejecutor) | Informes al financista, tablero y archivo de evidencias | 2.398,50 | 5.196,75 | Libro de gastos, facturas y conciliaciones bancarias |
+| Administración (PMC ejecutor) | Informes al entidad financiadora, tablero y archivo de evidencias | 2.398,50 | 5.196,75 | Libro de gastos, facturas y conciliaciones bancarias |
 | Contingencia | Reserva para reposición tras sequía, salinidad o tormenta | 4.376,40 | 11.852,75 | Aprobación escrita previa y evidencia del imprevisto |
 | Contingencia | Reserva para pasadas extra de control de rebrote | 3.075,60 | 8.329,75 | Aprobación escrita previa y evidencia del imprevisto |
 | Contingencia | Reserva para sustrato, envases o riego de vivero | 2.541,60 | 6.883,50 | Aprobación escrita previa y evidencia del imprevisto |
@@ -156,13 +156,13 @@ Notas de control del gasto:
 
 - Cifras *supuesto* de nota conceptual, no cotización: antes de desembolsar cada tramo se presenta la cotización final por subpartida y, si difiere, se ajusta el alcance o se pide aprobación escrita; nunca se gasta por encima de lo aprobado sin esa aprobación.
 - La comisión de agencia/fiduciaria queda fuera de estas cifras y se añade encima según la ruta de financiamiento que se acuerde; no está escondida en ninguna subpartida.
-- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del financista y con la evidencia indicada en la tabla.
-- El saldo no gastado al cierre se devuelve al financista o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
-- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el financista puede revisar.
-- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el financista antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
+- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del entidad financiadora y con la evidencia indicada en la tabla.
+- El saldo no gastado al cierre se devuelve al entidad financiadora o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
+- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el entidad financiadora puede revisar.
+- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el entidad financiadora antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
 - Contraparte, verificador independiente y auditor se citan siempre como propuestos, no confirmados: ningún socio ni compromiso se da por hecho en estas cifras.
 
-### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+### 11.2 Desembolsos por hitos y seguimiento cercano del entidad financiadora
 
 El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales del proyecto. El primer tramo se libera contra el acuerdo firmado y el plan de la Fase 0 aprobado; cada tramo siguiente solo se libera cuando el hito de la fase anterior está verificado con la evidencia de la tabla, y el último tramo queda retenido contra el cierre verificado. Sin hito verificado no hay siguiente tramo.
 
@@ -175,16 +175,16 @@ El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tr
 | Tramo 5 — Cierre | Cierre verificado: verificación a 24 meses, evaluación de hectáreas válidas, traspaso de viveros/equipos/inventario y saldo devuelto o reasignado solo con aprobación escrita. | Verificación final, evaluación, acta de traspaso y conciliación final | 10,00 % | 30.000,00 | 65.000,00 |
 | **Total** |  |  | **100,00 %** | **300.000,00** | **650.000,00** |
 
-Plan de seguimiento cercano del financista:
+Plan de seguimiento cercano del entidad financiadora:
 
 - **Tablero público de seguimiento, actualizado mensualmente:** presupuesto frente a ejecutado por cada subpartida de la sección 11.1, semáforo de hitos de los cinco tramos, KPIs del proyecto (Hectáreas intervenidas por polígono aprobado; Supervivencia de planta nativa a 6/12/24 meses; Cobertura invasora en polígonos intervenidos; Plantas de vivero con semilla registrada; Jornadas de brigada con EPP y pago registrado) y documentos y fotos de evidencia, con la privacidad protegida y los datos sensibles (datos personales, comerciales sensibles y coordenadas sensibles de especies/sitios) fuera del tablero público o agregados.
-- **Informe mensual breve al financista:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
-- **Llamada trimestral** con el financista para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
-- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el financista), con informes compartidos íntegros con el financista.
+- **Informe mensual breve al entidad financiadora:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
+- **Llamada trimestral** con el entidad financiadora para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el entidad financiadora), con informes compartidos íntegros con el entidad financiadora.
 - **Visita de medio término y visita de cierre propuestas**, más un **recorrido virtual mensual** por el tablero y la evidencia del mes para quien no pueda viajar.
-- **Libro completo de gastos visible para el financista**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
-- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al financista en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
-- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
+- **Libro completo de gastos visible para el entidad financiadora**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al entidad financiadora en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del entidad financiadora y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
 
 ## 12. Sostenibilidad e ingresos
 
@@ -200,7 +200,7 @@ Recurrente estimado USD 35.000–80.000/año [supuesto] para viveros, reposició
 | Plantas de vivero con semilla registrada | 0 en el proyecto | 100 % de plantas usadas | Registro semilla→lote→polígono | Por lote |
 | Jornadas de brigada con EPP y pago registrado | 0 en el proyecto | 100 % registradas | Parte de jornada y nómina | Mensual |
 
-Tablero público agregado trimestral y reporte al financista según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
+Tablero público agregado trimestral y reporte al entidad financiadora según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
 
 ## 14. Riesgos y salvaguardas
 
@@ -222,7 +222,7 @@ Esto no es asesoría jurídica. Antes de firmar o mover fondos: dictamen de abog
 
 ## 16. Casos de referencia financiados: sección comparativa
 
-Este proyecto se guía en los proyectos aprobados/financiados más parecidos a este en concreto, adaptando estructura y lecciones sin copiar textos ni atribuir a Zapata resultados ajenos. Los importes se citan del estudio base de financistas de 18-12-2026; donde ese estudio no cita URL, se dice.
+Este proyecto se guía en los proyectos aprobados/financiados más parecidos a este en concreto, adaptando estructura y lecciones sin copiar textos ni atribuir a Zapata resultados ajenos. Los importes se citan del estudio base de entidades financiadoras de 18-12-2026; donde ese estudio no cita URL, se dice.
 
 | Referencia aprobada/financiada | Financiamiento/estado citado | Similitud con este proyecto | Lección adaptada aquí | Qué no se traslada / diferencia | Fuente |
 |---|---|---|---|---|---|
@@ -230,7 +230,7 @@ Este proyecto se guía en los proyectos aprobados/financiados más parecidos a e
 | Manglar Vivo, Cuba (Adaptation Fund, estudio base) | Adaptation Fund USD 6.067.320 | Piloto → evaluación independiente → escalamiento a Mi Costa | Escalar solo tras evaluación/supervivencia del piloto, como aquí de 50 a 200 ha | Manglar y financiamiento distintos; la supervivencia en Zapata se mide en Zapata | Estudio base 18-12-2026 (sin URL citada) |
 | BIOMANGLAR, Colombia (GEF/GBFF, estudio base) | GEF/GBFF USD 15.728.485 + cofinanciamiento USD 32.764.615 | Restauración con cadena de valor y roles separados | Separar agencia, rectoría, ejecutor y comunidades; cofinanciamiento antes que hectáreas | No copiar especies, métodos ni costes de manglar colombiano a ecosistemas de Zapata | https://www.thegef.org/projects-operations/database |
 
-## 17. Pedido al financista
+## 17. Propuesta de participación financiera
 
 Financiar diagnóstico/polígonos, 2 viveros y 50 ha con supervivencia verificada (USD 300.000), con escala a USD 650.000 y hasta 200 ha solo tras supervivencia a 12 meses, viveros que abastecen y permisos para los nuevos polígonos.
 
@@ -253,7 +253,7 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [Supuesto] Cofinanciamiento en especie/CUP se valora con método explícito y tipo de cambio declarado; no consta compromiso.
 - [Supuesto] Recurrente año 2+ lo firma quien se indica o el alcance se reduce a piloto.
 - [Supuesto] Conectividad/apagones obligan a offline-first con SMS/radio; no se asume internet continuo.
-- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con financista no estadounidense.
+- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con entidad financiadora no estadounidense.
 - [Supuesto] Las metas marcadas como meta/supuesto no son resultados ni línea base; se miden en los primeros 90 días.
 - [Límite] No constan: contraparte firmada, responsable legal, población/visitación actuales, plan de manejo vigente verificado, compradores/operadora comprometidos ni próxima convocatoria aplicable.
 
@@ -269,4 +269,4 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [ ] Equipo, CV y responsable legal [por definir]
 - [ ] Q&A de diligencia con respuestas fechadas
 
-Fuentes base del documento: Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (archivo aportado por Leonardo), estudios de financistas y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada y fuentes de la sección comparativa. Ningún logo de financista se usa como respaldo.
+Fuentes base del documento: Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (archivo aportado por Leonardo), estudios de entidades financiadoras y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada y fuentes de la sección comparativa. Ningún logo de entidad financiadora se usa como respaldo.

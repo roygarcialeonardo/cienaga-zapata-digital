@@ -2,7 +2,7 @@
 
 ## Financiar la medición, el registro y los derechos antes que cualquier crédito: línea base verificable de manglar y turba
 
-> Propuesta en preparación para diligencia. **Ningún socio, contraparte, aval, cofinanciamiento ni financista citado en este documento está confirmado.** Toda institución nombrada es una ruta propuesta a verificar y acordar por escrito antes de presentar la propuesta o mover fondos. Las cifras marcadas como *supuesto* o *estimación* son órdenes de magnitud para nota conceptual, no cotizaciones ni compromisos.
+> Propuesta en preparación para diligencia. **Ningún socio, contraparte, aval, cofinanciamiento ni entidad financiadora citado en este documento está confirmado.** Toda institución nombrada es una ruta propuesta a verificar y acordar por escrito antes de presentar la propuesta o mover fondos. Las cifras marcadas como *supuesto* o *estimación* son órdenes de magnitud para nota conceptual, no cotizaciones ni compromisos.
 
 ## Ficha de portada
 
@@ -88,7 +88,7 @@ Pre-verificación independiente (documental en bajo, presencial en alto); recome
 
 ## 9. Gobernanza y contraparte propuesta (no confirmada)
 
-La gobernanza siguiente es un **diseño propuesto, no un acuerdo**. Hoy no consta responsable legal del proyecto, ni contraparte firmada, ni carta de apoyo alguna; nombrarlos es la primera puerta de diligencia y ninguna presentación a un financista debería precederla.
+La gobernanza siguiente es un **diseño propuesto, no un acuerdo**. Hoy no consta responsable legal del proyecto, ni contraparte firmada, ni carta de apoyo alguna; nombrarlos es la primera puerta de diligencia y ninguna presentación a un entidad financiadora debería precederla.
 
 | Rol | Quién lo ocuparía (propuesto, sin confirmar) | Qué decide / qué no puede hacer |
 |---|---|---|
@@ -102,7 +102,7 @@ La gobernanza siguiente es un **diseño propuesto, no un acuerdo**. Hoy no const
 | Verificación y auditoría | Evaluador independiente y auditor externo, contratados por la agencia fiduciaria | Verifican resultados e indicadores; auditan cuentas; publican informes |
 | Mecanismo de quejas | Canal presencial y en papel en las comunidades + canal digital, con registro, plazos de respuesta y prohibición de represalias | Recibe quejas de cualquier persona afectada, también fuera de línea |
 
-Tres reglas de diseño protegen al financista y a las comunidades: **nadie controla todo** (quien ejecuta no verifica, quien verifica no ejecuta, quien recibe fondos no se audita a sí mismo); **todo compromiso se firma antes de anunciarse** (sin logos de fondos ni socios en la portada hasta que exista acuerdo); y **la salida se diseña al inicio** (cada activo, dato y partida recurrente tiene un dueño institucional nombrado para el día después del grant).
+Tres reglas de diseño protegen al entidad financiadora y a las comunidades: **nadie controla todo** (quien ejecuta no verifica, quien verifica no ejecuta, quien recibe fondos no se audita a sí mismo); **todo compromiso se firma antes de anunciarse** (sin logos de fondos ni socios en la portada hasta que exista acuerdo); y **la salida se diseña al inicio** (cada activo, dato y partida recurrente tiene un dueño institucional nombrado para el día después del grant).
 
 ## 10. Beneficiarios y participación
 
@@ -135,9 +135,9 @@ Beneficiarios directos: comunidades participantes en muestreo, formación y —s
 
 Método presupuestario (supuestos marcados). El rango bajo/alto **no es el mismo proyecto con dos precios: es alcance distinto** —menos sitios, menos equipos, menos cobertura— con costes fijos repartidos entre menos unidades, por lo que el escenario bajo suele ser más caro por unidad de impacto y así se declara. Personal a escala intermedia de proyecto (*estimación* a validar con la agencia y la contraparte): coordinador USD 1.200–2.000/mes, especialista USD 900–1.500, técnico de campo USD 400–800, estipendio comunitario USD 100–300, consultor internacional USD 500–900/día solo donde no haya capacidad local. Equipos con **factor de puesta en sitio de +35–70 %** sobre precio de lista (*estimación*): flete, seguro, despacho, transporte interno a comunidades dispersas, instalación en ambiente salino, calibración y 10–15 % de repuestos. Administración 5–7 % y contingencia 4–6 %. **No están incluidas** las comisiones de agencia (GEF 9,5 %; GEF Small Grants 4 %; Adaptation Fund 8,5 % + 9,5 %), que se añaden encima según la ruta. El cofinanciamiento cubano plausible es en especie y en CUP (tiempo de personal ya empleado, locales, embarcaciones, datos existentes); debe valorarse con la escala salarial real de cada institución, declarar el tipo de cambio usado —al oficial vale unas 4,4 veces más en USD que al informal reportado— y titularse con el criterio conservador. **Nada de ese cofinanciamiento consta comprometido**: son rangos para negociar, no cartas firmadas.
 
-### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+### 11.1 Asignación presupuestaria detallada: presupuesto por subpartida (escenarios bajo y alto)
 
-El manglar y la turba de la Ciénaga almacenan carbono de importancia climática, pero hoy no consta línea base con grado de registro, ni derechos aclarados, ni créditos emitidos: financiar «créditos» en ese estado sería comprar una promesa. Este proyecto financia lo contrario y lo verificable —medición, reporte y verificación (MRV): parcelas permanentes, núcleos de suelo y turba con cadena de custodia, modelo satelital calibrado, estudio jurídico de derechos y reparto, y pre-verificación independiente—. Cada centavo de la tabla siguiente compra una pieza de esa prueba; si al final la adicionalidad o la economía no cierran, el financista conserva una línea base científica y de gestión, y lo sabrá por los hitos, no al final.
+El manglar y la turba de la Ciénaga almacenan carbono de importancia climática, pero hoy no consta línea base con grado de registro, ni derechos aclarados, ni créditos emitidos: financiar «créditos» en ese estado sería comprar una promesa. Este proyecto financia lo contrario y lo verificable —medición, reporte y verificación (MRV): parcelas permanentes, núcleos de suelo y turba con cadena de custodia, modelo satelital calibrado, estudio jurídico de derechos y reparto, y pre-verificación independiente—. Asignación presupuestaria detallada de la tabla siguiente compra una pieza de esa prueba; si al final la adicionalidad o la economía no cierran, el entidad financiadora conserva una línea base científica y de gestión, y lo sabrá por los hitos, no al final.
 
 | Partida | Subpartida | Bajo (USD) | Alto (USD) | Evidencia del gasto |
 |---|---|---:|---:|---|
@@ -172,20 +172,20 @@ El manglar y la turba de la Ciénaga almacenan carbono de importancia climática
 | Administración | Gestión del grant y contabilidad: libro completo de gastos por subpartida con código único | 8.236,00 | 18.531,00 | Libro de gastos conciliado con banco y facturas |
 | Administración | Contratación de laboratorio, jurista y verificador con cotizaciones competitivas según el umbral acordado | 5.258,00 | 11.830,50 | Expedientes de contratación con cotizaciones comparadas |
 | Administración | Oficina, comunicaciones, permisos y costes bancarios del proyecto | 3.472,00 | 7.812,00 | Facturas, permisos y extractos bancarios |
-| Administración | Informes al financista y data room de diligencia actualizado | 3.034,00 | 6.826,50 | Informes entregados y registro de acceso al data room |
+| Administración | Informes al entidad financiadora y data room de diligencia actualizado | 3.034,00 | 6.826,50 | Informes entregados y registro de acceso al data room |
 | Contingencia | Reserva de reanálisis de muestras si un lote de laboratorio no supera el control de calidad | 6.753,60 | 15.195,60 | Informe de control de calidad y aprobación escrita previa |
 | Contingencia | Reserva de reposición de equipo de campo y barrenos dañados en manglar/turbera | 5.308,80 | 11.944,80 | Acta de daño, nº de serie retirado y del sustituto; aprobación escrita previa |
 | Contingencia | Reserva para extender la temporada de muestreo si inundación o clima interrumpe las parcelas | 3.937,60 | 8.859,60 | Informe que justifica la extensión y aprobación escrita previa |
 | **Total** |  | **400.000,00** | **900.000,00** |  |
 
 - Las cifras de esta tabla son *supuesto* de nota conceptual, al centavo para que la suma sea comprobable, no cotizaciones: antes de desembolsar cada tramo se presenta la cotización final de las subpartidas que ese tramo financia, y cualquier diferencia se explica por escrito.
-- La comisión de la agencia fiduciaria, si la ruta la exige, va fuera de este presupuesto y se declara aparte; no se descuenta de ninguna subpartida sin aprobación escrita del financista.
-- La contingencia solo se usa con aprobación escrita previa del financista, subpartida a subpartida, con la evidencia indicada en la tabla. El saldo no gastado se devuelve al financista o se reasigna solo con su aprobación escrita; nunca se absorbe en silencio.
+- La comisión de la agencia fiduciaria, si la ruta la exige, va fuera de este presupuesto y se declara aparte; no se descuenta de ninguna subpartida sin aprobación escrita del entidad financiadora.
+- La contingencia solo se usa con aprobación escrita previa del entidad financiadora, subpartida a subpartida, con la evidencia indicada en la tabla. El saldo no gastado se devuelve al entidad financiadora o se reasigna solo con su aprobación escrita; nunca se absorbe en silencio.
 - Cada gasto se registra en un libro único con código único, fecha, proveedor, factura o recibo, contrato u orden, prueba de pago, tipo de cambio aplicado si el gasto es en CUP u otra moneda, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Sin ese registro completo, el gasto no se reconoce como ejecutado.
-- Las compras se hacen con cotizaciones competitivas según un umbral que se acuerda por escrito con el financista antes del primer desembolso (número de cotizaciones por importe, excepciones justificadas y publicación de adjudicaciones en el tablero).
+- Las compras se hacen con cotizaciones competitivas según un umbral que se acuerda por escrito con el entidad financiadora antes del primer desembolso (número de cotizaciones por importe, excepciones justificadas y publicación de adjudicaciones en el tablero).
 - La contraparte, el verificador independiente y el auditor citados en este documento son siempre «propuesto, no confirmado» hasta que exista acuerdo firmado; ningún socio ni compromiso se da por hecho en esta tabla.
 
-### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+### 11.2 Desembolsos por hitos y seguimiento cercano del entidad financiadora
 
 El dinero no se entrega por adelantado ni contra promesas: se desembolsa en cinco tramos, cada uno liberado solo cuando el hito anterior está verificado con la evidencia indicada. Sin hito verificado no hay siguiente tramo.
 
@@ -201,21 +201,21 @@ El dinero no se entrega por adelantado ni contra promesas: se desembolsa en cinc
 **Plan de seguimiento cercano.**
 
 - **Tablero público mensual:** presupuesto frente a ejecutado por subpartida (agregados), semáforo de hitos de los cinco tramos, KPIs del proyecto (hectáreas piloto con línea base medida; parcelas permanentes establecidas y remedidas; incertidumbre de la estimación de reservas por estrato; estudio jurídico y ruta de autorización; y pre-verificación independiente) y documentos/fotografías de avance, con la privacidad y los datos sensibles protegidos: las coordenadas exactas de parcelas y núcleos quedan restringidas por rol; el público ve agregados por estrato y las incertidumbres declaradas.
-- **Informe mensual breve al financista** (máximo dos páginas más el libro de gastos del mes): qué se gastó por subpartida, qué hito avanzó, qué se desvió y qué decisión se necesita. **Llamada trimestral** de revisión con acta y acuerdos.
-- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas): el verificador/auditor propuesto, no confirmado, contrasta hitos, KPIs y una muestra de gastos contra facturas, activos y resultados en campo, y su informe se entrega al financista y se publica en versión agregada.
-- **Visita de medio término y visita de cierre propuestas** para el financista o su verificador propuesto, más un **recorrido virtual mensual** (vídeo en directo o grabado con fecha) por los sitios y equipos financiados, para ver el avance sin depender solo de informes.
-- **Libro completo visible:** el financista ve el libro completo de gastos con sus evidencias, con las únicas redacciones de privacidad y seguridad necesarias (datos personales, coordenadas sensibles); el público ve los mismos importes agregados por subpartida en el tablero mensual. No hay una contabilidad para el financista y otra para el público: hay un solo libro, con dos niveles de detalle.
+- **Informe mensual breve al entidad financiadora** (máximo dos páginas más el libro de gastos del mes): qué se gastó por subpartida, qué hito avanzó, qué se desvió y qué decisión se necesita. **Llamada trimestral** de revisión con acta y acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas): el verificador/auditor propuesto, no confirmado, contrasta hitos, KPIs y una muestra de gastos contra facturas, activos y resultados en campo, y su informe se entrega al entidad financiadora y se publica en versión agregada.
+- **Visita de medio término y visita de cierre propuestas** para el entidad financiadora o su verificador propuesto, más un **recorrido virtual mensual** (vídeo en directo o grabado con fecha) por los sitios y equipos financiados, para ver el avance sin depender solo de informes.
+- **Libro completo visible:** el entidad financiadora ve el libro completo de gastos con sus evidencias, con las únicas redacciones de privacidad y seguridad necesarias (datos personales, coordenadas sensibles); el público ve los mismos importes agregados por subpartida en el tablero mensual. No hay una contabilidad para el entidad financiadora y otra para el público: hay un solo libro, con dos niveles de detalle.
 
-- **Alertas de desviación, con umbrales claros y aviso sin esperar al informe mensual:** desviación superior al 10 % en una subpartida frente a lo presupuestado para el periodo; retraso superior a 30 días en un hito; KPI por debajo del 80 % de la meta del periodo; y cualquier incidente de salvaguardas o privacidad, avisado al financista en un máximo de 72 horas desde su detección.
-- **Si un hito no se cumple:** el siguiente desembolso se pausa automáticamente —sin hito verificado no hay siguiente tramo—; en 15 días se presenta un plan de corrección con causa, coste y nueva fecha; cualquier reasignación entre subpartidas o tramos exige aprobación escrita previa del financista; y si el plan no corrige el incumplimiento, se procede a un cierre ordenado: se protegen los activos y datos ya creados, se audita lo gastado y se devuelve el saldo no gastado.
+- **Alertas de desviación, con umbrales claros y aviso sin esperar al informe mensual:** desviación superior al 10 % en una subpartida frente a lo presupuestado para el periodo; retraso superior a 30 días en un hito; KPI por debajo del 80 % de la meta del periodo; y cualquier incidente de salvaguardas o privacidad, avisado al entidad financiadora en un máximo de 72 horas desde su detección.
+- **Si un hito no se cumple:** el siguiente desembolso se pausa automáticamente —sin hito verificado no hay siguiente tramo—; en 15 días se presenta un plan de corrección con causa, coste y nueva fecha; cualquier reasignación entre subpartidas o tramos exige aprobación escrita previa del entidad financiadora; y si el plan no corrige el incumplimiento, se procede a un cierre ordenado: se protegen los activos y datos ya creados, se audita lo gastado y se devuelve el saldo no gastado.
 
 ## 12. Sostenibilidad e ingresos
 
-Antes de cualquier ingreso, el monitoreo recurrente *estimado* cuesta USD 45.000–95.000/año (remedición de parcelas, satélite, auditoría periódica) y lo paga una subvención de preparación fase 2 o el presupuesto institucional. Solo tras registro, verificación y venta autorizada podrían los ingresos por créditos —con reparto publicado— sostener el MRV, y este documento no los presupuesta como fuente porque hoy no constan ni el registro ni el comprador ni la autorización. Si no hay fase 2, el MRV queda como línea base científica y de gestión: un activo real, aunque no comercial, y el financista debe aceptar esa posibilidad al firmar, no descubrirla después.
+Antes de cualquier ingreso, el monitoreo recurrente *estimado* cuesta USD 45.000–95.000/año (remedición de parcelas, satélite, auditoría periódica) y lo paga una subvención de preparación fase 2 o el presupuesto institucional. Solo tras registro, verificación y venta autorizada podrían los ingresos por créditos —con reparto publicado— sostener el MRV, y este documento no los presupuesta como fuente porque hoy no constan ni el registro ni el comprador ni la autorización. Si no hay fase 2, el MRV queda como línea base científica y de gestión: un activo real, aunque no comercial, y el entidad financiadora debe aceptar esa posibilidad al firmar, no descubrirla después.
 
 ## 13. Monitoreo, evaluación y KPIs
 
-Monitoreo trimestral con tablero público de agregados, informe semestral al financista, evaluación independiente de cierre y registro de decisiones. Las metas siguientes son de propuesta y se fijan definitivamente con la contraparte tras la línea base de la fase 0; ninguna se presenta como resultado ya observado.
+Monitoreo trimestral con tablero público de agregados, informe semestral al entidad financiadora, evaluación independiente de cierre y registro de decisiones. Las metas siguientes son de propuesta y se fijan definitivamente con la contraparte tras la línea base de la fase 0; ninguna se presenta como resultado ya observado.
 
 | Indicador | Línea base | Meta (propuesta) | Verificación |
 |---|---|---|---|
@@ -252,7 +252,7 @@ Este proyecto se guía en proyectos de carbono azul y MRV que sí obtuvieron fin
 | BIOMANGLAR, Colombia (GEF/GBFF USD 15.728.485 + cofinanciamiento USD 32.764.615) | Restauración de manglar con cadenas de valor, separando agencia, ejecutor, rectoría y comunidades. | La separación de roles y el cofinanciamiento que un fondo de biodiversidad exige, y actividades adicionales de restauración que sostienen adicionalidad. | BIOMANGLAR es un programa nacional colombiano; este proyecto es preparación MRV territorial dentro de la arquitectura cubana. |
 | PROCARIBE+ (GEF regional ~USD 15,43 M) y concepto carbono azul Cuba (Adaptation Fund/ONUDI USD 5 M endosado) | Inventario de carbono azul previsto en el Parque Nacional Ciénaga de Zapata y concepto nacional de finanzas innovadoras de carbono azul ya endosado. | Posicionarse como proveedor de MRV/datos de la arquitectura existente, con métodos compatibles, en vez de emisor rival que compite por la autorización. | Ambos deciden sus componentes y alcances; la propuesta debe entrar por la contraparte cubana, no por la puerta de atrás. |
 
-## 17. Pedido al financista
+## 17. Propuesta de participación financiera
 
 Se pide: (1) grant de preparación de USD 400.000 (bajo) a USD 900.000 (alto) en 24 meses, por hitos —consulta CITMA y permisos, línea base de campo, modelo y dictamen jurídico, pre-verificación y decisión de instrumento—; (2) cláusula explícita de que el grant **no** compra ni pre-compra créditos y no autoriza su venta; (3) partida MRV/evaluación protegida y verificador independiente contratado por la agencia fiduciaria; y (4) puerta de fase 2 condicionada a adicionalidad, derechos y economía demostrados, aceptando que la recomendación final puede ser no seguir por la vía de mercado. Escenarios sobre el punto medio de USD 650.000: 50 % ≈ USD 325.000 financia derechos, permisos y línea base reducida en menos hectáreas —menos cosas completas—; 75 % ≈ USD 487.500 cubre el escenario bajo con laboratorio reforzado; 100 % permite el alto con pre-verificación presencial.
 
@@ -273,7 +273,7 @@ Se pide: (1) grant de preparación de USD 400.000 (bajo) a USD 900.000 (alto) en
 - Cofinanciamiento 15–25 % en especie (acceso y personal de áreas protegidas, datos existentes, laboratorio si aplica, embarcaciones): plausible, sin compromiso firmado; efectivo cubano no prometido.
 - Coste por unidad *estimado*: USD 200–450 por ha piloto medida. No se expresa coste por tCO2e ni por crédito: no hay adicionalidad, derechos ni registro demostrados.
 - Población y turismo recientes no verificados; no se usan como denominadores de impacto.
-- Ningún socio, aval, cofinanciamiento ni financista citado está confirmado; toda institución es ruta propuesta.
+- Ningún socio, aval, cofinanciamiento ni entidad financiadora citado está confirmado; toda institución es ruta propuesta.
 
 ### Anexo C. Data room para diligencia
 
@@ -288,6 +288,6 @@ Se pide: (1) grant de preparación de USD 400.000 (bajo) a USD 900.000 (alto) en
 - GEF, base de proyectos (Cuba; Ecovalor; PROCARIBE+): https://www.thegef.org/projects-operations/database
 - PROCARIBE+, áreas marinas protegidas en Cuba: https://www.procaribeplus.org/es/pages/marine-protected-areas-cuba
 - Vida Manglar (Colombia): https://www.conservation.org/projects/vida-manglar-carbon-project
-- Estudio base de esta cartera: `ESTUDIO-FINANCISTAS-2026-12-18.md` y matriz de contraparte, permisos y presupuesto `CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md` (18-12-2026), de donde proceden presupuestos, permisos y rutas citados.
+- Estudio base de esta cartera: `ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md` y matriz de contraparte, permisos y presupuesto `CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md` (18-12-2026), de donde proceden presupuestos, permisos y rutas citados.
 
 Límites declarados: población y turismo recientes no verificados; plan de manejo y capacidad de carga vigentes no constan en fuentes abiertas consultadas; titulares institucionales vigentes no verificados (se citan cargos, no personas); próxima convocatoria GEF Small Grants no consta. Todo ello debe verificarse con la contraparte antes de presentar.

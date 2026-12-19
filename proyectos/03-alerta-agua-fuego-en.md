@@ -2,7 +2,7 @@
 
 ## Water-level and salinity sensors, satellite fire hotspots and SMS/radio warnings integrated into the official system, without depending on the internet
 
-> Proposal in preparation for due diligence. **No partner, counterpart, endorsement, co-financing or funder named in this document is confirmed.** Every institution mentioned is a proposed pathway to be verified and agreed in writing before submission or any movement of funds. Figures marked as *assumption* or *estimate* are orders of magnitude for a concept note, not quotations or commitments.
+> Proposal in preparation for due diligence. **No partner, counterpart, endorsement, co-financing or financing partner named in this document is confirmed.** Every institution mentioned is a proposed pathway to be verified and agreed in writing before submission or any movement of funds. Figures marked as *assumption* or *estimate* are orders of magnitude for a concept note, not quotations or commitments.
 
 ## Cover sheet
 
@@ -21,7 +21,7 @@
 
 In the Ciénaga, water and fire decide the season: a drought that lowers water levels and salinises wells, a flood that cuts roads, a fire in grassland or peat that advances for hours before anyone sees it. Today detection arrives late and warning depends on chains of phone calls. This project installs the missing full chain — water-level and salinity sensors, satellite hotspot detection, thresholds agreed with the competent authorities and dissemination by SMS, radio and geoportal — **integrated into the official warning system**, not as a parallel 'alert app': the proposal does not issue official warnings on its own, and that explicit renunciation is part of its credibility.
 
-The ask is an adaptation grant of **USD 350,000–700,000 over 18 months** (*estimate* by scope): a pilot of 5 water-level/salinity stations plus 5 rain/weather stations in the low scenario, and 15 telemetric stations in the high scenario, with plausible in-kind co-financing of 20–30% (*assumption to negotiate*) and a declared recurrent cost of USD 55,000–110,000/year. The scaling rule is strict: **without a signed recurrent budget line, no more than 5 stations are installed**, because an abandoned sensor network is not neutral — it creates false security and destroys the trust warning systems need. Proposal targets, to be validated against a baseline, are warning within 15 minutes of a threshold-crossing signal and fire detection 30% faster than the baseline measured in the pilot.
+Investment proposition is an adaptation grant of **USD 350,000–700,000 over 18 months** (*estimate* by scope): a pilot of 5 water-level/salinity stations plus 5 rain/weather stations in the low scenario, and 15 telemetric stations in the high scenario, with plausible in-kind co-financing of 20–30% (*assumption to negotiate*) and a declared recurrent cost of USD 55,000–110,000/year. The scaling rule is strict: **without a signed recurrent budget line, no more than 5 stations are installed**, because an abandoned sensor network is not neutral — it creates false security and destroys the trust warning systems need. Proposal targets, to be validated against a baseline, are warning within 15 minutes of a threshold-crossing signal and fire detection 30% faster than the baseline measured in the pilot.
 
 ## 2. Context and evidence
 
@@ -88,7 +88,7 @@ Independent evaluation; if recurrent funding is signed and the protocol works, i
 
 ## 9. Governance and proposed counterpart (unconfirmed)
 
-The governance below is a **proposed design, not an agreement**. No legal lead for the project, no signed counterpart and no letter of support is currently on record; naming them is the first due-diligence gate, and no approach to a funder should precede it.
+The governance below is a **proposed design, not an agreement**. No legal lead for the project, no signed counterpart and no letter of support is currently on record; naming them is the first due-diligence gate, and no approach to a financing partner should precede it.
 
 | Role | Who would hold it (proposed, unconfirmed) | What it decides / what it may not do |
 |---|---|---|
@@ -102,7 +102,7 @@ The governance below is a **proposed design, not an agreement**. No legal lead f
 | Verification and audit | Independent evaluator and external auditor, contracted by the fiduciary agency | Verify results and indicators; audit accounts; publish reports |
 | Grievance mechanism | In-person and paper-based channel in the communities plus a digital channel, with registry, response deadlines and a ban on retaliation | Receives grievances from any affected person, including offline |
 
-Three design rules protect both the funder and the communities: **no single actor controls everything** (whoever executes does not verify, whoever verifies does not execute, whoever receives funds does not audit itself); **every commitment is signed before it is announced** (no funder logos or partners on the cover until an agreement exists); and **the exit is designed at the start** (every asset, dataset and recurrent line has a named institutional owner for the day after the grant).
+Three design rules protect both the financing partner and the communities: **no single actor controls everything** (whoever executes does not verify, whoever verifies does not execute, whoever receives funds does not audit itself); **every commitment is signed before it is announced** (no financing partner logos or partners on the cover until an agreement exists); and **the exit is designed at the start** (every asset, dataset and recurrent line has a named institutional owner for the day after the grant).
 
 ## 10. Beneficiaries and participation
 
@@ -135,9 +135,9 @@ Direct beneficiaries: participating communities receiving actionable warnings �
 
 Budgeting method (assumptions flagged). The low/high range **is not the same project at two prices: it is different scope** — fewer sites, fewer units of equipment, less coverage — with fixed costs spread over fewer units, so the low scenario is usually more expensive per unit of impact, and that is stated openly. Staff at intermediate project scales (*estimate*, to be validated with the agency and counterpart): coordinator USD 1,200–2,000/month, specialist USD 900–1,500, field technician USD 400–800, community stipend USD 100–300, international consultant USD 500–900/day only where local capacity does not exist. Equipment with a **delivered-on-site factor of +35–70%** over list price (*estimate*): freight, insurance, customs, internal transport to dispersed communities, installation in a saline environment, calibration and 10–15% spares. Administration 5–7% and contingency 4–6%. Agency fees are **not included** (GEF 9.5%; GEF Small Grants 4%; Adaptation Fund 8.5% + 9.5%) and are added on top according to the route. Plausible Cuban co-financing is in kind and in CUP (time of already-employed staff, premises, boats, existing data); it must be valued at each institution's real salary scale, declare the exchange rate used — at the official rate it is worth roughly 4.4 times more in USD than at the reported informal rate — and be headlined on the conservative basis. **None of that co-financing is on record as committed**: these are ranges to negotiate, not signed letters.
 
-### 11.1 Every cent: budget by sub-line (low and high scenarios)
+### 11.1 Detailed budget allocation: budget by sub-line (low and high scenarios)
 
-In the Ciénaga, water and fire decide the season: salinised wells, a flood that cuts roads, or a fire in grassland and peatland advancing for hours before anyone sees it affect communities, the Ramsar wetland and the municipality's livelihoods. This project does not buy 'an alerts app': it installs the complete, verifiable chain —calibrated sensors, thresholds signed with the proposed competent authorities, and SMS, radio and geoportal dissemination inside the official system. The table below details what every cent of that chain buys and what evidence will prove it works, station by station and warning by warning.
+In the Ciénaga, water and fire decide the season: salinised wells, a flood that cuts roads, or a fire in grassland and peatland advancing for hours before anyone sees it affect communities, the Ramsar wetland and the municipality's livelihoods. This project does not buy 'an alerts app': it installs the complete, verifiable chain —calibrated sensors, thresholds signed with the proposed competent authorities, and SMS, radio and geoportal dissemination inside the official system. The table below details what every budget line of that chain buys and what evidence will prove it works, station by station and warning by warning.
 
 | Budget line | Sub-line | Low (USD) | High (USD) | Evidence of expenditure |
 |---|---|---:|---:|---|
@@ -172,20 +172,20 @@ In the Ciénaga, water and fire decide the season: salinised wells, a flood that
 | Administration | Grant management and accounting: complete expense ledger by sub-line with unique codes | 7,206.50 | 14,413.00 | Expense ledger reconciled with bank and invoices |
 | Administration | Contracting and sensor procurement with competitive quotes under the agreed threshold | 4,425.75 | 8,851.50 | Procurement files with compared quotes |
 | Administration | Project office, communications, permits and bank charges | 3,213.00 | 6,426.00 | Invoices, permits and bank statements |
-| Administration | Funder reports and updated due-diligence data room | 2,654.75 | 5,309.50 | Delivered reports and data-room access log |
+| Administration | Financing partner reports and updated due-diligence data room | 2,654.75 | 5,309.50 | Delivered reports and data-room access log |
 | Contingency | Reserve to replace a probe or station damaged by storm, flood or salinity | 6,749.40 | 13,498.80 | Damage record, retired and replacement serial numbers; prior written approval |
 | Contingency | Reserve for freight and import of critical telemetry spares | 4,085.20 | 8,170.40 | Compared quotes and prior written approval |
 | Contingency | Reserve for extraordinary corrective visits if a critical station goes out of service | 3,165.40 | 6,330.80 | Failure report and prior written approval |
 | **Total** |  | **350,000.00** | **700,000.00** |  |
 
 - The figures in this table are a concept-note *assumption*, shown to the cent so the sums can be checked, not quotations: before each tranche is disbursed, the final quotation for the sub-lines that tranche finances is presented, and any difference is explained in writing.
-- The fiduciary agency's fee, if the route requires one, sits outside this budget and is declared separately; it is not deducted from any sub-line without the funder's written approval.
-- Contingency is used only with the funder's prior written approval, sub-line by sub-line, with the evidence stated in the table. Any unspent balance is returned to the funder or reallocated only with their written approval; it is never absorbed silently.
+- The fiduciary agency's fee, if the route requires one, sits outside this budget and is declared separately; it is not deducted from any sub-line without the financing partner's written approval.
+- Contingency is used only with the financing partner's prior written approval, sub-line by sub-line, with the evidence stated in the table. Any unspent balance is returned to the financing partner or reallocated only with their written approval; it is never absorbed silently.
 - Every expense is recorded in a single ledger with a unique code, date, supplier, invoice or receipt, contract or order, proof of payment, exchange rate applied if the expense is in CUP or another currency, serial number and location of purchased assets, and the name of who approved it. Without that complete record, the expense is not recognised as executed.
-- Procurement uses competitive quotes under a threshold agreed in writing with the funder before the first disbursement (number of quotes by amount, justified exceptions and publication of awards on the dashboard).
+- Procurement uses competitive quotes under a threshold agreed in writing with the financing partner before the first disbursement (number of quotes by amount, justified exceptions and publication of awards on the dashboard).
 - The counterpart, independent verifier and auditor cited in this document are always 'proposed, not confirmed' until a signed agreement exists; no partner or commitment is taken for granted in this table.
 
-### 11.2 Milestone-based disbursements and close funder follow-up
+### 11.2 Milestone-based disbursements and close financing partner follow-up
 
 The money is not handed over in advance or against promises: it is disbursed in five tranches, each released only when the previous milestone is verified with the stated evidence. No verified milestone, no next tranche.
 
@@ -201,13 +201,13 @@ The money is not handed over in advance or against promises: it is disbursed in 
 **Close follow-up plan.**
 
 - **Monthly public dashboard:** budget versus executed by sub-line (aggregates), traffic-light status of the five tranche milestones, project KPIs (stations operating at ≥90% availability; signal-to-warning dissemination time; fire detection time versus baseline; false alarms / total warnings; and community drills held) and progress documents/photographs, with privacy and sensitive data protected: well, infrastructure and sensitive-location data are published only in aggregate; operational detail remains restricted to authorised authorities and roles.
-- **Brief monthly report to the funder** (maximum two pages plus the month's expense ledger): what was spent by sub-line, which milestone advanced, what deviated and what decision is needed. **Quarterly review call** with minutes and agreements.
-- **Semi-annual independent verification and closing audit/evaluation** (proposed, not confirmed): the proposed, not confirmed, verifier/auditor checks milestones, KPIs and a sample of expenses against invoices, assets and field results, and their report goes to the funder and is published in aggregate form.
-- **Proposed mid-term and closing visits** for the funder or their proposed verifier, plus a **monthly virtual tour** (live or date-stamped recorded video) of the financed sites and equipment, to see progress without relying only on reports.
-- **Full ledger visible:** the funder sees the complete expense ledger with its evidence, with only the necessary privacy and security redactions (personal data, sensitive coordinates); the public sees the same amounts aggregated by sub-line on the monthly dashboard. There is not one accounting for the funder and another for the public: there is a single ledger, at two levels of detail.
+- **Brief monthly report to the financing partner** (maximum two pages plus the month's expense ledger): what was spent by sub-line, which milestone advanced, what deviated and what decision is needed. **Quarterly review call** with minutes and agreements.
+- **Semi-annual independent verification and closing audit/evaluation** (proposed, not confirmed): the proposed, not confirmed, verifier/auditor checks milestones, KPIs and a sample of expenses against invoices, assets and field results, and their report goes to the financing partner and is published in aggregate form.
+- **Proposed mid-term and closing visits** for the financing partner or their proposed verifier, plus a **monthly virtual tour** (live or date-stamped recorded video) of the financed sites and equipment, to see progress without relying only on reports.
+- **Full ledger visible:** the financing partner sees the complete expense ledger with its evidence, with only the necessary privacy and security redactions (personal data, sensitive coordinates); the public sees the same amounts aggregated by sub-line on the monthly dashboard. There is not one accounting for the financing partner and another for the public: there is a single ledger, at two levels of detail.
 
-- **Deviation alerts, with clear thresholds and notice without waiting for the monthly report:** deviation above 10% in a sub-line against the period budget; delay above 30 days on a milestone; KPI below 80% of the period target; and any safeguards or privacy incident, notified to the funder within a maximum of 72 hours of detection.
-- **If a milestone is not met:** the next disbursement pauses automatically —no verified milestone, no next tranche—; within 15 days a correction plan is presented with cause, cost and new date; any reallocation between sub-lines or tranches requires the funder's prior written approval; and if the plan does not correct the failure, an orderly closure follows: assets and data already created are protected, spending is audited and the unspent balance is returned.
+- **Deviation alerts, with clear thresholds and notice without waiting for the monthly report:** deviation above 10% in a sub-line against the period budget; delay above 30 days on a milestone; KPI below 80% of the period target; and any safeguards or privacy incident, notified to the financing partner within a maximum of 72 hours of detection.
+- **If a milestone is not met:** the next disbursement pauses automatically —no verified milestone, no next tranche—; within 15 days a correction plan is presented with cause, cost and new date; any reallocation between sub-lines or tranches requires the financing partner's prior written approval; and if the plan does not correct the failure, an orderly closure follows: assets and data already created are protected, spending is audited and the unspent balance is returned.
 
 ## 12. Sustainability and income
 
@@ -215,7 +215,7 @@ This is public risk-management infrastructure: the institutional budget pays for
 
 ## 13. Monitoring, evaluation and KPIs
 
-Quarterly monitoring with a public aggregate dashboard, semi-annual reporting to the funder, independent closing evaluation and a decision registry. The targets below are proposal targets, to be fixed definitively with the counterpart after the phase-0 baseline; none is presented as an already-observed result.
+Quarterly monitoring with a public aggregate dashboard, semi-annual reporting to the financing partner, independent closing evaluation and a decision registry. The targets below are proposal targets, to be fixed definitively with the counterpart after the phase-0 baseline; none is presented as an already-observed result.
 
 | Indicator | Baseline | Target (proposal) | Verification |
 |---|---|---|---|
@@ -251,9 +251,9 @@ This project is guided by coastal adaptation and warning programmes that did obt
 | Mi Costa, Cuba (GCF USD 23.9 M + USD 20.3 M national) | Large-scale coastal adaptation with CITMA-AMA as executor and UNDP accredited, aligned with Tarea Vida/NDC. | The institutional architecture and Tarea Vida alignment a climate fund requires; position as the monitoring/warning component of such programmes, not as a rival. | Mi Costa is a national coastal programme; this project is a bounded, measurable territorial network. |
 | CABRIC, Caribbean (GCF ~USD 44 M; subprojects up to USD 500,000) | Regional resilience facility with local windows and management criteria. | This grant's size fits subproject windows with public criteria: prepare the profile in that format from the start. | CABRIC operates where its entities are accredited; in Cuba the route remains accredited entity + NDA, with no shortcuts. |
 
-## 17. The ask to the funder
+## 17. Investment proposition
 
-The ask: (1) a grant of USD 350,000 (complete pilot) to USD 700,000 (15-station network) over 18 months, by milestones — signed protocol, operating pilot, drills, evaluation and conditional scale —; (2) calibration, spares and training funded as part of the system, not as cuttable extras; (3) acceptance of the recurrent-funding gate as a scaling condition, which also protects the funder from an abandoned network; and (4) on the GCF/AF route, processing through an accredited entity with the corresponding endorsements, without promising timelines that depend on third parties. Scenarios on the USD 525,000 midpoint: 50% ≈ USD 262,500 funds a reduced five-station pilot with complete protocol and evaluation; 75% ≈ USD 393,750 covers the low scenario with reinforced operation; 100% allows a solid pilot or the high network if recurrent funding is signed.
+Investment proposition: (1) a grant of USD 350,000 (complete pilot) to USD 700,000 (15-station network) over 18 months, by milestones — signed protocol, operating pilot, drills, evaluation and conditional scale —; (2) calibration, spares and training funded as part of the system, not as cuttable extras; (3) acceptance of the recurrent-funding gate as a scaling condition, which also protects the financing partner from an abandoned network; and (4) on the GCF/AF route, processing through an accredited entity with the corresponding endorsements, without promising timelines that depend on third parties. Scenarios on the USD 525,000 midpoint: 50% ≈ USD 262,500 funds a reduced five-station pilot with complete protocol and evaluation; 75% ≈ USD 393,750 covers the low scenario with reinforced operation; 100% allows a solid pilot or the high network if recurrent funding is signed.
 
 ## Annexes
 
@@ -272,7 +272,7 @@ The ask: (1) a grant of USD 350,000 (complete pilot) to USD 700,000 (15-station 
 - Co-financing 20–30% in kind (civil-defence/brigade and hydrology staff, poles, premises, boats, local radio): plausible, with no signed commitment.
 - *Estimated* unit cost: USD 35,000–46,700 per telemetric station installed and operated for 18 months, all-in. No per-person-protected cost is calculated: current population is not verified.
 - Recent population and tourism unverified; not used as impact denominators.
-- No cited partner, endorsement, co-financing or funder is confirmed; every institution is a proposed pathway.
+- No cited partner, endorsement, co-financing or financing partner is confirmed; every institution is a proposed pathway.
 
 ### Annex C. Due-diligence data room
 
@@ -287,6 +287,6 @@ Proposed index, to be completed with real documents before submission (none is a
 - GEF project database (Cuba; Ecovalor; PROCARIBE+): https://www.thegef.org/projects-operations/database
 - PROCARIBE+, marine protected areas in Cuba: https://www.procaribeplus.org/es/pages/marine-protected-areas-cuba
 - Vida Manglar (Colombia): https://www.conservation.org/projects/vida-manglar-carbon-project
-- Base study for this portfolio: `ESTUDIO-FINANCISTAS-2026-12-18.md` and the counterpart, permits and budget matrix `CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md` (18 Dec 2026), source of the budgets, permits and routes cited here.
+- Base study for this portfolio: `ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md` and the counterpart, permits and budget matrix `CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md` (18 Dec 2026), source of the budgets, permits and routes cited here.
 
 Declared limits: recent population and tourism unverified; current management plan and carrying capacity not on record in the open sources consulted; current institutional office-holders unverified (offices are cited, not persons); next GEF Small Grants call not on record. All of this must be verified with the counterpart before submission.

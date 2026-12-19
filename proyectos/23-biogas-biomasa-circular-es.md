@@ -2,7 +2,7 @@
 
 | Campo | Detalle |
 |---|---|
-| Estado | Concepto financiable en preparación (Prioridad 3 de la cartera). Ningún socio, contraparte ni financista consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
+| Estado | Concepto financiable en preparación (Eje III de la cartera). Ningún socio, contraparte ni entidad financiadora consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
 | Sector | Energía renovable / agricultura circular / residuos (Línea 4 EDM, con Línea 1 y 6) |
 | Plazo | 18 meses |
 | Presupuesto grant (sin comisión de agencia) | USD 180.000–420.000 |
@@ -11,7 +11,7 @@
 | Cofinanciamiento plausible, no comprometido | 20–35 % del grant en especie/CUP: USD 36.000–63.000 (bajo) / USD 84.000–147.000 (alto) |
 | Recurrente año 2+ estimado | USD 12.000–30.000/año (operación, mantenimiento, análisis de digestato/compost) |
 | Rutas de financiamiento propuestas | FAO vía técnica en paisajes productivos · GEF (mitigación/bioenergía) vía PNUD/FAO · UE / cooperación bilateral agroecológica · GEF Small Grants (compost comunitario) |
-| Fecha / base | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado; aprobación formal por verificar) · ESTUDIO-FINANCISTAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md |
+| Fecha / base | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado; aprobación formal por verificar) · ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md |
 
 ## 1. Resumen ejecutivo
 
@@ -106,9 +106,9 @@ Suma verificada: las nueve partidas suman exactamente el rango publicado. USD 45
 
 Cofinanciamiento: 20–35 % plausible en especie/CUP (personal ya empleado, locales, vehículos/embarcaciones, datos existentes, tiempo comunitario valorado con método), sin compromiso firmado que conste. No prometer efectivo en divisas de la contraparte sin carta.
 
-### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+### 11.1 Asignación presupuestaria detallada: presupuesto por subpartida (escenarios bajo y alto)
 
-La EDM propone «proyectos piloto de biogás en unidades productivas» y «proyecto de biogás en unidades agropecuarias» (en formulación), con potencial solar, eólico y de biomasa sin política integral. Cada centavo se desglosa aquí por subpartida con su evidencia, para que el financista pueda seguir el gasto de la factura al pago y el resultado de la evidencia al tablero, sin tener que creerlo de palabra.
+La EDM propone «proyectos piloto de biogás en unidades productivas» y «proyecto de biogás en unidades agropecuarias» (en formulación), con potencial solar, eólico y de biomasa sin política integral. Asignación presupuestaria detallada se desglosa aquí por subpartida con su evidencia, para que el entidad financiadora pueda seguir el gasto de la factura al pago y el resultado de la evidencia al tablero, sin tener que creerlo de palabra.
 
 La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de este proyecto. Los importes, al centavo, suman exactamente cada partida y el total bajo y alto ya publicados; no se añade ni se quita un centavo del presupuesto aprobado en la sección 11.
 
@@ -145,7 +145,7 @@ La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de e
 | Administración (PMC ejecutor) | Contabilidad, contratos, nómina y libro de gastos | 3.150,00 | 3.780,00 | Libro de gastos y conciliaciones |
 | Administración (PMC ejecutor) | Oficina, comunicaciones y gastos bancarios | 2.340,00 | 4.410,00 | Facturas y estados bancarios |
 | Administración (PMC ejecutor) | Compras, cotizaciones e inventario con n.º de serie | 1.890,00 | 5.460,00 | Expedientes de compra e inventario firmado |
-| Administración (PMC ejecutor) | Informes al financista, tablero y archivo de evidencias | 1.620,00 | 7.350,00 | Informes enviados y registro de publicación |
+| Administración (PMC ejecutor) | Informes al entidad financiadora, tablero y archivo de evidencias | 1.620,00 | 7.350,00 | Informes enviados y registro de publicación |
 | Contingencia | Reserva para membrana/válvula/quemador de repuesto urgente | 2.880,00 | 3.990,00 | Acta de avería y aprobación escrita previa |
 | Contingencia | Reserva para transporte de biomasa más caro de lo supuesto | 2.430,00 | 4.620,00 | Hojas de ruta y aprobación escrita |
 | Contingencia | Reserva para análisis extra ante lote dudoso | 1.980,00 | 5.670,00 | Informe de análisis y aprobación escrita |
@@ -156,13 +156,13 @@ Notas de control del gasto:
 
 - Cifras *supuesto* de nota conceptual, no cotización: antes de desembolsar cada tramo se presenta la cotización final por subpartida y, si difiere, se ajusta el alcance o se pide aprobación escrita; nunca se gasta por encima de lo aprobado sin esa aprobación.
 - La comisión de agencia/fiduciaria queda fuera de estas cifras y se añade encima según la ruta de financiamiento que se acuerde; no está escondida en ninguna subpartida.
-- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del financista y con la evidencia indicada en la tabla.
-- El saldo no gastado al cierre se devuelve al financista o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
-- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el financista puede revisar.
-- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el financista antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
+- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del entidad financiadora y con la evidencia indicada en la tabla.
+- El saldo no gastado al cierre se devuelve al entidad financiadora o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
+- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el entidad financiadora puede revisar.
+- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el entidad financiadora antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
 - Contraparte, verificador independiente y auditor se citan siempre como propuestos, no confirmados: ningún socio ni compromiso se da por hecho en estas cifras.
 
-### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+### 11.2 Desembolsos por hitos y seguimiento cercano del entidad financiadora
 
 El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales del proyecto. El primer tramo se libera contra el acuerdo firmado y el plan de la Fase 0 aprobado; cada tramo siguiente solo se libera cuando el hito de la fase anterior está verificado con la evidencia de la tabla, y el último tramo queda retenido contra el cierre verificado. Sin hito verificado no hay siguiente tramo.
 
@@ -175,16 +175,16 @@ El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tr
 | Tramo 5 — Cierre | Cierre verificado: evaluación de combustible sustituido con método, inventario firmado y saldo devuelto o reasignado con aprobación escrita. | Evaluación final, acta de traspaso y conciliación final | 10,00 % | 18.000,00 | 42.000,00 |
 | **Total** |  |  | **100,00 %** | **180.000,00** | **420.000,00** |
 
-Plan de seguimiento cercano del financista:
+Plan de seguimiento cercano del entidad financiadora:
 
 - **Tablero público de seguimiento, actualizado mensualmente:** presupuesto frente a ejecutado por cada subpartida de la sección 11.1, semáforo de hitos de los cinco tramos, KPIs del proyecto (biodigestores operando con gas medido (4/10), m³ de biogás, lotes de compost/digestato analizados (100 %), biomasa con origen legal (100 %) y días sin avería mayor (meta ≥80 %)) y documentos y fotos de evidencia, con la privacidad protegida y los datos sensibles (datos personales de trabajadores y datos comerciales sensibles de las unidades) fuera del tablero público o agregados.
-- **Informe mensual breve al financista:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
-- **Llamada trimestral** con el financista para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
-- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el financista), con informes compartidos íntegros con el financista.
+- **Informe mensual breve al entidad financiadora:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
+- **Llamada trimestral** con el entidad financiadora para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el entidad financiadora), con informes compartidos íntegros con el entidad financiadora.
 - **Visita de medio término y visita de cierre propuestas** (una visita a un biodigestor produciendo gas medido y a un sitio de compost con lote analizado), más un **recorrido virtual mensual** por el tablero y la evidencia del mes para quien no pueda viajar.
-- **Libro completo de gastos visible para el financista**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
-- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al financista en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
-- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
+- **Libro completo de gastos visible para el entidad financiadora**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al entidad financiadora en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del entidad financiadora y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
 
 ## 12. Sostenibilidad e ingresos
 
@@ -200,7 +200,7 @@ Recurrente USD 12.000–30.000/año: operador, mantenimiento, repuestos (membran
 | Biomasa de marabú con origen legal por polígono | No consta | 100 % del volumen usado | Registro de polígono/volumen | Por lote |
 | Días de operación sin avería mayor por biodigestor | No consta | ≥80 % de días [Meta] | Registro de operación/averías | Mensual |
 
-Tablero público agregado trimestral y reporte al financista según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
+Tablero público agregado trimestral y reporte al entidad financiadora según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
 
 ## 14. Riesgos y salvaguardas
 
@@ -230,7 +230,7 @@ Este proyecto se guía en los proyectos aprobados/financiados más parecidos a e
 | FORMER, Holguín, Cuba (método) | Global Affairs Canada CAD 7 millones máximo, 2020–2026; sistemas instalados y estudiantes formados contados por separado a marzo de 2025 | Formación ligada a instalación real con conteo separado y meta de género | Operadores formados operando biodigestores reales; contar gas, lotes analizados y operadores por separado | Energía solar en Holguín, no biogás en Zapata: método, no resultado trasladable | https://w05.international.gc.ca/projectbrowser-banqueprojets/project-projet/details/P005464001?Lang=eng |
 | Ecovalor, Cuba | GEF USD 9.580.653 + Gobierno USD 37,8 millones según el estudio base | Valor de servicios ecosistémicos en paisajes productivos, incluido Zapata | Valorar combustible sustituido y suelo con método antes de prometer ingreso; conectar digestato con valor verificable | Valoración y política, no biodigestores: no usar sus cifras como ingreso del proyecto | https://www.unesco.org/en/mab/cienaga-de-zapata |
 
-## 17. Pedido al financista
+## 17. Propuesta de participación financiera
 
 Financiar censo, piloto de 4 biodigestores con gas medido y 2 compost (USD 180.000), con escala a USD 420.000 solo tras gas medido, análisis de digestato/compost limpios y operador/recurrente probados. Pedido a cada unidad: acuerdo escrito de residual, operador y destino del digestato antes de la obra.
 
@@ -253,7 +253,7 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [Supuesto] Cofinanciamiento en especie/CUP se valora con método explícito y tipo de cambio declarado; no consta compromiso.
 - [Supuesto] Recurrente año 2+ lo firma quien se indica o el alcance se reduce a piloto.
 - [Supuesto] Conectividad/apagones obligan a offline-first con SMS/radio; no se asume internet continuo.
-- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con financista no estadounidense.
+- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con entidad financiadora no estadounidense.
 - [Supuesto] Las metas marcadas como meta/supuesto no son resultados ni línea base; se miden en los primeros 90 días.
 - [Límite] No constan: contraparte firmada, responsable legal, población/visitación actuales, aprobación formal de la EDM 2026–2030 v2, plan de manejo vigente verificado ni próxima convocatoria aplicable.
 
@@ -270,4 +270,4 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [ ] Equipo, CV y responsable legal [por definir]
 - [ ] Q&A de diligencia con respuestas fechadas
 
-Fuentes base del documento: Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado), estudios de financistas y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada y fuentes de la sección comparativa. Ningún logo de financista se usa como respaldo.
+Fuentes base del documento: Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado), estudios de entidades financiadoras y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada y fuentes de la sección comparativa. Ningún logo de entidad financiadora se usa como respaldo.

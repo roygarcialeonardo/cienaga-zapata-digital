@@ -2,8 +2,8 @@
 
 | Field | Detail |
 |---|---|
-| Status | Fundable concept in preparation (Priority 3). No partner, counterpart, buyer or funder is confirmed; nobody has been contacted for this document. Every institution cited is a proposed route to verify. Cost figures: concept-note budget with flagged assumptions, not a quotation. |
-| Sector | Water and sanitation / solid waste and circular economy / environmental health (Priority 3) |
+| Status | Fundable concept in preparation (Axis III). No partner, counterpart, buyer or financing partner is confirmed; nobody has been contacted for this document. Every institution cited is a proposed route to verify. Cost figures: concept-note budget with flagged assumptions, not a quotation. |
+| Sector | Water and sanitation / solid waste and circular economy / environmental health (Axis III) |
 | Duration | 18 months |
 | Grant budget (excluding agency fee) | USD 300,000–650,000 |
 | Low scope | 2 pilot “Casa Limpia” communities: safe-water points and storage, prioritised basic sanitation, separation/recycling and community composting with verifiable route and destination. No major treatment plant or complete municipal network. |
@@ -11,7 +11,7 @@
 | Plausible co-financing, not committed | 25–40% of grant in kind/CUP and valued community labour: USD 75,000–120,000 (low) / USD 162,500–260,000 (high) |
 | Estimated recurrent year 2+ | USD 35,000–80,000/year |
 | Proposed financing routes | EU/AFD water and sanitation via INRH · UNICEF/UN via community WASH · EU Zero Waste Caribbean via waste/circularity · UNDP/GEF if verifiable wetland benefit |
-| Date / basis | 18-12-2026 · Ciénaga de Zapata Municipal Development Strategy 2026–2030 v2 · ESTUDIO-FINANCISTAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md · model project 08-mercado-zapata-trazable |
+| Date / basis | 18-12-2026 · Ciénaga de Zapata Municipal Development Strategy 2026–2030 v2 · ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md · model project 08-mercado-zapata-trazable |
 
 ## 1. Executive summary
 
@@ -109,9 +109,9 @@ Verified sum: the nine lines add up exactly to the published range. USD 130,000�
 
 Plausible in-kind/CUP co-financing (already-employed staff, premises, vehicles/boats, existing data, community time valued with a method), with no signed commitment on record. Do not promise counterpart hard-currency cash without a letter.
 
-### 11.1 Every cent: budget by sub-line (low and high scenarios)
+### 11.1 Detailed budget allocation: budget by sub-line (low and high scenarios)
 
-In a Ramsar wetland, unsafe water, deficient sanitation and destinationless waste are not three problems: they are the same circuit returning to house, fishing and visitor. Every cent is broken down here by sub-line with its evidence, to follow a water test, a waste route and an expense from invoice to payment.
+In a Ramsar wetland, unsafe water, deficient sanitation and destinationless waste are not three problems: they are the same circuit returning to house, fishing and visitor. Detailed budget allocation is broken down here by sub-line with its evidence, to follow a water test, a waste route and an expense from invoice to payment.
 
 The table breaks the nine published lines into concrete sub-lines for this project. Amounts, to the cent, add up exactly to each line and to the published low and high totals; not one cent is added to or removed from the budget approved in section 11.
 
@@ -148,7 +148,7 @@ The table breaks the nine published lines into concrete sub-lines for this proje
 | Administration (executing PMC) | Accounting, contracts, payroll and per-community expense ledger | 3,747.60 | 7,402.20 | Expense ledger and reconciliations |
 | Administration (executing PMC) | Office, communications and project bank charges | 3,205.20 | 6,793.80 | Invoices and bank statements |
 | Administration (executing PMC) | Procurement, quotations and equipment inventory with serial numbers | 2,694.00 | 6,211.40 | Procurement files and signed inventory |
-| Administration (executing PMC) | Funder reports, dashboard and evidence archive | 2,353.20 | 5,592.60 | Sent reports and publication log |
+| Administration (executing PMC) | Financing partner reports, dashboard and evidence archive | 2,353.20 | 5,592.60 | Sent reports and publication log |
 | Contingency | Reserve for costlier route from fuel/road or distant destination | 3,416.40 | 8,119.80 | Route sheets and prior written approval |
 | Contingency | Reserve for extra treatment/storage if testing requires | 3,135.60 | 6,944.60 | Testing and written approval |
 | Contingency | Reserve for replacing damaged container/equipment | 2,866.80 | 5,837.00 | Damage record and written approval |
@@ -158,13 +158,13 @@ The table breaks the nine published lines into concrete sub-lines for this proje
 Expense-control notes:
 - Concept-note *assumption* figures, not a quotation: before each tranche is disbursed the final quotation per sub-line is presented and, if it differs, scope is adjusted or written approval is requested; never spend above what is approved without that approval.
 - The agency/fiduciary fee sits outside these figures and is added on top per the agreed financing route; it is not hidden in any sub-line.
-- Contingency is not a free pool: it is used only sub-line by sub-line, with prior written funder approval and the evidence shown in the table.
-- Unspent balance at closure is returned to the funder or reallocated only with written approval; it is not absorbed into current spending without a trace.
-- Every expense is recorded with unique code, date, supplier, invoice or receipt, contract where applicable, proof of payment, exchange rate applied if in CUP, serial number and location of purchased assets, and approver name. That record is the complete expense ledger the funder can review.
-- Purchases use competitive quotations per the threshold agreed with the funder before first disbursement [threshold to agree]; above it, quotations received and selection criteria are kept in the procurement file.
+- Contingency is not a free pool: it is used only sub-line by sub-line, with prior written financing partner approval and the evidence shown in the table.
+- Unspent balance at closure is returned to the financing partner or reallocated only with written approval; it is not absorbed into current spending without a trace.
+- Every expense is recorded with unique code, date, supplier, invoice or receipt, contract where applicable, proof of payment, exchange rate applied if in CUP, serial number and location of purchased assets, and approver name. That record is the complete expense ledger the financing partner can review.
+- Purchases use competitive quotations per the threshold agreed with the financing partner before first disbursement [threshold to agree]; above it, quotations received and selection criteria are kept in the procurement file.
 - Counterpart, independent verifier and auditor are always cited as proposed, not confirmed: no partner or commitment is taken as given in these figures.
 
-### 11.2 Milestone disbursements and close funder monitoring
+### 11.2 Milestone disbursements and close financing partner monitoring
 
 Money is not handed over at once or against promises: it is disbursed in five tranches tied to the project's real phases. The first tranche is released against the signed agreement and approved Phase 0 plan; each next tranche is released only when the previous phase milestone is verified with the table evidence, and the last tranche is retained against verified closure. No verified milestone, no next tranche.
 
@@ -177,16 +177,16 @@ Money is not handed over at once or against promises: it is disbursed in five tr
 | Tranche 5 — Closure | Verified closure: final evaluation, equipment/inventory handover and balance returned or reallocated only with written approval. | Final evaluation, handover record and final reconciliation | 10.00 % | 30,000.00 | 65,000.00 |
 | **Total** |  |  | **100.00 %** | **300,000.00** | **650,000.00** |
 
-Close funder-monitoring plan:
+Close financing partner-monitoring plan:
 
 - **Public monitoring dashboard, updated monthly:** budget vs executed per section 11.1 sub-line, five-tranche milestone traffic light, project KPIs (communities operating (2/5), point-of-use water tests published in aggregate, per-fraction kilos with proven destination, prioritised sanitation delivered and signed recurrent costs) and evidence documents and photos, with privacy protected and sensitive data (health/personal data and exact location of sensitive foci) off the public dashboard or aggregated.
-- **Brief monthly funder report:** month spend per sub-line, milestones advanced or delayed, period KPIs, risks and decisions needing approval; no report, no next-tranche request.
-- **Quarterly call** with the funder to review dashboard, deviations and next milestones, with brief minutes of agreements.
-- **Six-monthly independent verification and closure audit/evaluation** (proposed, not confirmed; verifier and auditor separate from executor, to agree with funder), with full reports shared with the funder.
+- **Brief monthly financing partner report:** month spend per sub-line, milestones advanced or delayed, period KPIs, risks and decisions needing approval; no report, no next-tranche request.
+- **Quarterly call** with the financing partner to review dashboard, deviations and next milestones, with brief minutes of agreements.
+- **Six-monthly independent verification and closure audit/evaluation** (proposed, not confirmed; verifier and auditor separate from executor, to agree with financing partner), with full reports shared with the financing partner.
 - **Proposed mid-term and closure visits** (a complete community: water point with testing, waste route and composting with destination), plus a **monthly virtual walkthrough** of the dashboard and month evidence for those who cannot travel.
-- **Complete expense ledger visible to the funder**, redacted only for privacy and security; the public sees sub-line aggregates on the dashboard, without personal or sensitive data.
-- **Deviation alerts with clear thresholds:** deviation over 10% in a sub-line, delay over 30 days on a milestone, KPI below 80% of period target, and safeguard/privacy incident notified to the funder within 72 hours. Each alert arrives with cause, impact and correction proposal, not just the figure.
-- **If a milestone is not met:** automatic pause of the next disbursement, correction plan presented within 15 days, fund reallocation only with written funder approval and, if not corrected, orderly project closure with return of unspent balance and handover of what was bought and documented.
+- **Complete expense ledger visible to the financing partner**, redacted only for privacy and security; the public sees sub-line aggregates on the dashboard, without personal or sensitive data.
+- **Deviation alerts with clear thresholds:** deviation over 10% in a sub-line, delay over 30 days on a milestone, KPI below 80% of period target, and safeguard/privacy incident notified to the financing partner within 72 hours. Each alert arrives with cause, impact and correction proposal, not just the figure.
+- **If a milestone is not met:** automatic pause of the next disbursement, correction plan presented within 15 days, fund reallocation only with written financing partner approval and, if not corrected, orderly project closure with return of unspent balance and handover of what was bought and documented.
 
 ## 12. Sustainability and revenue
 
@@ -202,7 +202,7 @@ Recurrent USD 35,000–80,000/year for route, operator, testing, PPE and replace
 | Prioritised sanitation improvements delivered | 0 | Per community file | Per-site records and inspection | Monthly |
 | Recurrent costs signed before scaling | Not on record | 100% of scaled communities | Operator/recurrent agreement | Scale gate |
 
-Aggregated public dashboard and funder reporting per route; sensitive data by role only. Mid-term evaluation as scale gate and independent final evaluation. No people/visitor KPI is calculated with an unverified denominator.
+Aggregated public dashboard and financing partner reporting per route; sensitive data by role only. Mid-term evaluation as scale gate and independent final evaluation. No people/visitor KPI is calculated with an unverified denominator.
 
 ## 14. Risks and safeguards
 
@@ -232,7 +232,7 @@ This project is guided by the approved/funded projects most similar to this one 
 | Japan–UNICEF WASH eastern Cuba (2025) | USD 1,000,000, 24 months, 30 schools/communities per UNICEF | Resilient WASH in vulnerable schools/communities | Point of use, storage, rainwater and school/community as operable, measurable unit | East and schools; Zapata needs its own waste destination and wetland rules | https://www.unicef.org/cuba/en/press-releases/japan-unicef-strengthen-wash-maternal-child-health-resilience-eastern-cuba |
 | Zero Waste in the Caribbean EU/CARIFORUM (2022–2026) | EU-funded with German co-financing per UNEP; Cuba among cited CARIFORUM countries | Caribbean solid waste and circular economy | Align local system with circularity and NDC to attract investment, with destination and data | Regional/policy programme, not an already-funded cenaguero community route | https://www.unep.org/zero-waste-caribbean-new-ways-new-waves |
 
-## 17. Ask to the funder
+## 17. Investment proposition
 
 Fund baseline, legal destination and Casa Limpia pilot in 2 communities (USD 300,000), scaling to USD 650,000/5 communities only after water testing, per-fraction proven destination and signed recurrent costs. Ask to operator/counterpart: written destination, route and recurrent costs before buying the system.
 
@@ -254,7 +254,7 @@ Decision requested at this stage: interest in due diligence and route (agency/co
 - [Assumption] In-kind/CUP co-financing is valued with an explicit method and declared exchange rate; no commitment is on record.
 - [Assumption] Recurrent year 2+ is signed by whoever is indicated or scope is reduced to pilot.
 - [Assumption] Connectivity/blackouts require offline-first with SMS/radio and paper; continuous internet is not assumed.
-- [Assumption] If there is a US nexus in money, equipment, platform or people, prior OFAC opinion; USD correspondent banks may block even with a non-US funder.
+- [Assumption] If there is a US nexus in money, equipment, platform or people, prior OFAC opinion; USD correspondent banks may block even with a non-US financing partner.
 - [Assumption] Targets marked as target/assumption are not results or baselines; they are measured in the first 90 days.
 - [Limit] Not on record: signed counterpart, legal responsible party, verified current population/visitation, verified current management plan, or applicable next call.
 
@@ -271,4 +271,4 @@ Decision requested at this stage: interest in due diligence and route (agency/co
 - [ ] Water testing, waste weighing and legal final destination [pending]
 - [ ] Per-community operator and recurrent agreement [pending]
 
-Document basis: Ciénaga de Zapata Municipal Development Strategy 2026–2030 v2 (municipal document provided), funder and counterpart/permits/budget studies of 18-12-2026, model project 08 and comparative-section sources. No funder logo is used as endorsement.
+Document basis: Ciénaga de Zapata Municipal Development Strategy 2026–2030 v2 (municipal document provided), financing partner and counterpart/permits/budget studies of 18-12-2026, model project 08 and comparative-section sources. No financing partner logo is used as endorsement.

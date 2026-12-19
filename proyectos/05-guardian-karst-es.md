@@ -2,7 +2,7 @@
 
 | Campo | Detalle |
 |---|---|
-| Estado | Concepto financiable en preparación. Ningún socio, contraparte, comprador ni financista consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
+| Estado | Concepto financiable en preparación. Ningún socio, contraparte, comprador ni entidad financiadora consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
 | Sector | Agua / adaptación climática / salud ambiental |
 | Plazo | 15 meses |
 | Presupuesto grant (sin comisión de agencia) | USD 200.000–450.000 |
@@ -11,11 +11,11 @@
 | Cofinanciamiento plausible, no comprometido | 25–35 % del grant en especie/CUP: USD 50.000–70.000 (bajo) / USD 112.500–157.500 (alto) |
 | Recurrente año 2+ estimado | USD 25.000–50.000/año |
 | Rutas de financiamiento propuestas | GEF (agencia acreditada) · GCF vía entidad acreditada y no objeción NDA/CITMA · Adaptation Fund vía implementadora acreditada y endoso de Autoridad Designada · componente en programa ya financiado |
-| Fecha / base | 18-12-2026 · ESTUDIO-FINANCISTAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md (matriz de permisos y Anexo C) · web/index.html (ficha 05) |
+| Fecha / base | 18-12-2026 · ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md (matriz de permisos y Anexo C) · web/index.html (ficha 05) |
 
 ## 1. Resumen ejecutivo
 
-La Ciénaga vive sobre un acuífero cársico costero: el agua dulce flota sobre agua salada y una avería, una sequía o una extracción mal gestionada se descubren hoy cuando la fuente ya falla. Guardián del Karst convierte pozos, manantiales y puntos de abasto en una red vigilada: inventario georreferenciado con responsable por fuente, reporte ciudadano offline/SMS, sensores de conductividad en puntos centinela, muestreo de confirmación antes de cualquier decisión sanitaria y un tablero municipal que publica qué se reportó, quién responde y en cuánto tiempo. No promete agua ni repara bombas: promete información verificable y tiempos de respuesta exigibles, que es lo que un financista puede auditar. El escenario bajo (USD 200.000, 15 meses) prueba el sistema en 50 fuentes; el alto (USD 450.000) lo extiende a 150 fuentes con telemetría. Sin partida recurrente firmada para muestreo y calibración, el proyecto debe quedarse en piloto.
+La Ciénaga vive sobre un acuífero cársico costero: el agua dulce flota sobre agua salada y una avería, una sequía o una extracción mal gestionada se descubren hoy cuando la fuente ya falla. Guardián del Karst convierte pozos, manantiales y puntos de abasto en una red vigilada: inventario georreferenciado con responsable por fuente, reporte ciudadano offline/SMS, sensores de conductividad en puntos centinela, muestreo de confirmación antes de cualquier decisión sanitaria y un tablero municipal que publica qué se reportó, quién responde y en cuánto tiempo. No promete agua ni repara bombas: promete información verificable y tiempos de respuesta exigibles, que es lo que un entidad financiadora puede auditar. El escenario bajo (USD 200.000, 15 meses) prueba el sistema en 50 fuentes; el alto (USD 450.000) lo extiende a 150 fuentes con telemetría. Sin partida recurrente firmada para muestreo y calibración, el proyecto debe quedarse en piloto.
 
 ## 2. Contexto y evidencia (con fuentes)
 
@@ -101,9 +101,9 @@ Suma verificada: las nueve partidas suman exactamente el rango publicado. USD 1.
 
 Cofinanciamiento: 25–35 % plausible en especie/CUP (personal ya empleado, locales, vehículos/embarcaciones, datos existentes, tiempo comunitario valorado con método), sin compromiso firmado que conste. No prometer efectivo en divisas de la contraparte sin carta.
 
-### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+### 11.1 Asignación presupuestaria detallada: presupuesto por subpartida (escenarios bajo y alto)
 
-La Ciénaga de Zapata depende de un acuífero cársico costero donde el agua dulce flota sobre el agua salada: cuando una fuente se saliniza o una avería se conoce tarde, el daño ya llegó a los hogares, a las instituciones y a los ecosistemas que dependen de ese agua dulce en un sitio Ramsar y Reserva de la Biosfera. Este proyecto no financia promesas generales, sino una red comprobable de fuentes con responsable, puntos centinela calibrados y tiempos de respuesta publicados. Por eso cada centavo se presenta aquí desglosado por subpartida y con la evidencia que lo respalda: el financista no tiene que creerlo, puede verificarlo fuente a fuente, sensor a sensor y gasto a gasto.
+La Ciénaga de Zapata depende de un acuífero cársico costero donde el agua dulce flota sobre el agua salada: cuando una fuente se saliniza o una avería se conoce tarde, el daño ya llegó a los hogares, a las instituciones y a los ecosistemas que dependen de ese agua dulce en un sitio Ramsar y Reserva de la Biosfera. Este proyecto no financia promesas generales, sino una red comprobable de fuentes con responsable, puntos centinela calibrados y tiempos de respuesta publicados. Por eso cada partida presupuestaria se presenta aquí desglosado por subpartida y con la evidencia que lo respalda: el entidad financiadora no tiene que creerlo, puede verificarlo fuente a fuente, sensor a sensor y gasto a gasto.
 
 La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de este proyecto. Los importes, al centavo, suman exactamente cada partida y el total bajo y alto ya publicados; no se añade ni se quita un centavo del presupuesto aprobado en la sección 11.
 
@@ -140,8 +140,8 @@ La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de e
 | Administración (PMC ejecutor) | Contabilidad, nómina, contratos y archivo del libro de gastos | 3.852,00 | 8.205,75 | Libro de gastos y conciliaciones bancarias |
 | Administración (PMC ejecutor) | Oficina, comunicaciones y gastos bancarios del proyecto | 2.436,00 | 5.305,50 | Facturas y estados bancarios |
 | Administración (PMC ejecutor) | Gestión de compras, cotizaciones e inventario de activos con n.º de serie y ubicación | 2.147,00 | 5.094,00 | Expedientes de compra e inventario firmado |
-| Administración (PMC ejecutor) | Informes al financista, tablero de seguimiento y archivo de evidencias | 1.565,00 | 3.894,75 | Informes enviados y registro de publicación |
-| Contingencia | Reserva para variación de precio o flete de loggers y medidores | 2.757,60 | 6.530,40 | Solo con aprobación escrita previa del financista |
+| Administración (PMC ejecutor) | Informes al entidad financiadora, tablero de seguimiento y archivo de evidencias | 1.565,00 | 3.894,75 | Informes enviados y registro de publicación |
+| Contingencia | Reserva para variación de precio o flete de loggers y medidores | 2.757,60 | 6.530,40 | Solo con aprobación escrita previa del entidad financiadora |
 | Contingencia | Reserva para reposición de un sensor centinela dañado o perdido | 2.210,40 | 5.124,60 | Acta de daño/pérdida y aprobación escrita |
 | Contingencia | Reserva para muestreos de confirmación extra ante una alerta de salinidad | 1.774,40 | 3.715,20 | Cadena de custodia extra y aprobación escrita |
 | Contingencia | Reserva para acceso y clima: rutas cortadas o visitas repetidas a fuentes | 1.257,60 | 2.629,80 | Hojas de ruta y aprobación escrita |
@@ -151,13 +151,13 @@ Notas de control del gasto:
 
 - Cifras *supuesto* de nota conceptual, no cotización: antes de desembolsar cada tramo se presenta la cotización final por subpartida y, si difiere, se ajusta el alcance o se pide aprobación escrita; nunca se gasta por encima de lo aprobado sin esa aprobación.
 - La comisión de agencia/fiduciaria queda fuera de estas cifras y se añade encima según la ruta de financiamiento que se acuerde; no está escondida en ninguna subpartida.
-- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del financista y con la evidencia indicada en la tabla.
-- El saldo no gastado al cierre se devuelve al financista o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
-- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el financista puede revisar.
-- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el financista antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
+- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del entidad financiadora y con la evidencia indicada en la tabla.
+- El saldo no gastado al cierre se devuelve al entidad financiadora o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
+- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el entidad financiadora puede revisar.
+- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el entidad financiadora antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
 - Contraparte, verificador independiente y auditor se citan siempre como propuestos, no confirmados: ningún socio ni compromiso se da por hecho en estas cifras.
 
-### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+### 11.2 Desembolsos por hitos y seguimiento cercano del entidad financiadora
 
 El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales del proyecto. El primer tramo se libera contra el acuerdo firmado y el plan de la Fase 0 aprobado; cada tramo siguiente solo se libera cuando el hito de la fase anterior está verificado con la evidencia de la tabla, y el último tramo queda retenido contra el cierre verificado. Sin hito verificado no hay siguiente tramo.
 
@@ -170,16 +170,16 @@ El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tr
 | Tramo 5 — Cierre | Cierre verificado: evaluación final independiente entregada, traspaso del registro, sensores e inventario firmados, compromiso recurrente de muestreo/calibración firmado o reducción ordenada documentada, y saldo no gastado devuelto o reasignado solo con aprobación escrita. | Evaluación final, acta de traspaso con inventario, compromiso recurrente o plan de reducción y conciliación final | 10,00 % | 20.000,00 | 45.000,00 |
 | **Total** |  |  | **100,00 %** | **200.000,00** | **450.000,00** |
 
-Plan de seguimiento cercano del financista:
+Plan de seguimiento cercano del entidad financiadora:
 
 - **Tablero público de seguimiento, actualizado mensualmente:** presupuesto frente a ejecutado por cada subpartida de la sección 11.1, semáforo de hitos de los cinco tramos, KPIs del proyecto (fuentes inventariadas con responsable (50/150), puntos centinela operativos y calibrados (2/4–6), tiempo medio de respuesta a reporte validado (meta ≤72 h), alertas de salinidad con confirmación analítica (100 %) y semanas con tablero publicado (≥95 %)) y documentos y fotos de evidencia, con la privacidad protegida y los datos sensibles (coordenadas sensibles de fuentes y datos personales de quienes reportan) fuera del tablero público o agregados.
-- **Informe mensual breve al financista:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
-- **Llamada trimestral** con el financista para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
-- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el financista), con informes compartidos íntegros con el financista.
+- **Informe mensual breve al entidad financiadora:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
+- **Llamada trimestral** con el entidad financiadora para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el entidad financiadora), con informes compartidos íntegros con el entidad financiadora.
 - **Visita de medio término y visita de cierre propuestas** (una visita a fuentes piloto y a un punto centinela con su bitácora de calibración), más un **recorrido virtual mensual** por el tablero y la evidencia del mes para quien no pueda viajar.
-- **Libro completo de gastos visible para el financista**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
-- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al financista en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
-- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
+- **Libro completo de gastos visible para el entidad financiadora**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al entidad financiadora en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del entidad financiadora y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
 
 ## 12. Sostenibilidad e ingresos
 
@@ -195,7 +195,7 @@ Es infraestructura pública: el recurrente (USD 25.000–50.000/año: muestreo, 
 | Reportes con confirmación analítica cuando aplica | No consta | 100 % de alertas de salinidad | Cadena de custodia | Por evento |
 | Tablero publicado y actualizado | No existe | ≥95 % de semanas | Registro de publicación | Semanal |
 
-Tablero público agregado trimestral y reporte al financista según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
+Tablero público agregado trimestral y reporte al entidad financiadora según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
 
 ## 14. Riesgos y salvaguardas
 
@@ -225,7 +225,7 @@ Este proyecto se guía en los proyectos aprobados/financiados más parecidos a e
 | Niue IWRM — protección de acuífero cársico insular (GEF) | GEF USD 500.000 + cofinanciamiento USD 2.139.000 (documento de demostración) | Karst insular vulnerable a contaminación e intrusión salina rápida; agua de una población concreta | Tratar intrusión salina y uso del suelo/abasto como un solo sistema; medidas tangibles de reducción de estrés con indicadores de calidad | Isla-atolón con otra tenencia y escala; en Zapata manda INRH/CAM y el área protegida | http://www.pacificwater.org/userfiles/file/NiueDemo.pdf |
 | Mi Costa, Cuba (GCF/PNUD, ejecutor AMA/CITMA) | GCF USD 23,9 M + USD 20,3 M nacionales (estudio base) | Adaptación costera cubana con institución ancla, KPIs de hectáreas/personas y alineación Tarea Vida/NDC | Arquitectura agencia acreditada + contraparte estatal + cofinanciamiento nacional; entrar como componente/piloto evaluable antes de pedir programa mayor | Es programa nacional costero, no red de pozos: no atribuirle resultados de agua potable | https://www.greenclimate.fund/countries/cuba |
 
-## 17. Pedido al financista
+## 17. Propuesta de participación financiera
 
 Financiar el piloto de 50 fuentes (USD 200.000) con puerta de escala al escenario alto (USD 450.000) condicionada a: autorización INRH, protocolo de confirmación con Salud, evaluación intermedia de datos/tiempos y compromiso escrito de recurrente. Alternativa de entrada menor: componente de monitoreo dentro de un programa ya financiado o piloto comunitario acotado, sin prometer cobertura municipal completa.
 
@@ -248,7 +248,7 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [Supuesto] Cofinanciamiento en especie/CUP se valora con método explícito y tipo de cambio declarado; no consta compromiso.
 - [Supuesto] Recurrente año 2+ lo firma quien se indica o el alcance se reduce a piloto.
 - [Supuesto] Conectividad/apagones obligan a offline-first con SMS/radio; no se asume internet continuo.
-- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con financista no estadounidense.
+- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con entidad financiadora no estadounidense.
 - [Supuesto] Las metas marcadas como meta/supuesto no son resultados ni línea base; se miden en los primeros 90 días.
 - [Límite] No constan: contraparte firmada, responsable legal, población/visitación actuales, plan de manejo vigente verificado, compradores/operadora comprometidos ni próxima convocatoria aplicable.
 
@@ -264,4 +264,4 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [ ] Equipo, CV y responsable legal [por definir]
 - [ ] Q&A de diligencia con respuestas fechadas
 
-Fuentes base del documento: estudios de financistas y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada, ficha web del proyecto y fuentes de la sección comparativa. Ningún logo de financista se usa como respaldo.
+Fuentes base del documento: estudios de entidades financiadoras y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada, ficha web del proyecto y fuentes de la sección comparativa. Ningún logo de entidad financiadora se usa como respaldo.

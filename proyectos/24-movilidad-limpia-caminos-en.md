@@ -2,7 +2,7 @@
 
 | Field | Detail |
 |---|---|
-| Status | Fundable concept in preparation (Priority 3 of the portfolio). No partner, counterpart or funder is confirmed; nobody has been contacted for this document. Every institution named is a proposed route to be verified. Cost figures: concept-note budget with flagged assumptions, not a quotation. |
+| Status | Fundable concept in preparation (Axis III of the portfolio). No partner, counterpart or financing partner is confirmed; nobody has been contacted for this document. Every institution named is a proposed route to be verified. Cost figures: concept-note budget with flagged assumptions, not a quotation. |
 | Sector | Sustainable mobility / habitat and access (EDM Lines 4 and 6) |
 | Duration | 18 months |
 | Grant budget (excluding agency fee) | USD 300,000–700,000 |
@@ -11,7 +11,7 @@
 | Plausible co-financing, not committed | 20–35% of the grant in kind/CUP: USD 60,000–105,000 (low) / USD 140,000–245,000 (high) |
 | Estimated year-2+ recurrent | USD 25,000–60,000/year (workshop, spares, route operator, critical-point maintenance) |
 | Proposed financing routes | GEF via UNDP (low-carbon mobility, Neomovilidad precedent) · EU / bilateral mobility and habitat cooperation · GCF via accredited entity (component) · GEF Small Grants (community bicycles) |
-| Date / basis | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado; aprobación formal por verificar) · ESTUDIO-FINANCISTAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md |
+| Date / basis | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado; aprobación formal por verificar) · ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md |
 
 ## 1. Executive summary
 
@@ -106,9 +106,9 @@ Verified sum: the nine lines add up exactly to the published range. USD 2,500 pe
 
 Co-financing: 20–35% plausible in kind/CUP (already-employed staff, premises, vehicles/boats, existing data, community time valued with method), with no signed commitment on record. Do not promise counterpart hard-currency cash without a letter.
 
-### 11.1 Every cent: budget by sub-line (low and high scenarios)
+### 11.1 Detailed budget allocation: budget by sub-line (low and high scenarios)
 
-The EDM diagnoses insufficient public transport and access to sustainable mobility and roads in poor condition, and proposes low-carbon mobility linked to renewables (Line 4), sustainable mobility and accessibility (Line 6) and improvement of roads and public transport. Every cent is broken down here by sub-line with its evidence, so the funder can follow spending from invoice to payment and results from evidence to dashboard, without taking it on faith.
+The EDM diagnoses insufficient public transport and access to sustainable mobility and roads in poor condition, and proposes low-carbon mobility linked to renewables (Line 4), sustainable mobility and accessibility (Line 6) and improvement of roads and public transport. Detailed budget allocation is broken down here by sub-line with its evidence, so the financing partner can follow spending from invoice to payment and results from evidence to dashboard, without taking it on faith.
 
 The table breaks the nine published lines into this project's concrete sub-lines. Amounts, to the cent, add up exactly to each line and to the published low and high totals; not one cent is added to or removed from the budget approved in section 11.
 
@@ -145,7 +145,7 @@ The table breaks the nine published lines into this project's concrete sub-lines
 | Administration (executor PMC) | Accounting, contracts, payroll and expense ledger | 5,250.00 | 6,300.00 | Expense ledger and reconciliations |
 | Administration (executor PMC) | Office, communications and bank charges | 3,900.00 | 7,350.00 | Invoices and bank statements |
 | Administration (executor PMC) | Procurement, quotations and serial-numbered inventory | 3,150.00 | 9,100.00 | Procurement files and signed inventory |
-| Administration (executor PMC) | Funder reports, dashboard and evidence archive | 2,700.00 | 12,250.00 | Reports sent and publication log |
+| Administration (executor PMC) | Financing partner reports, dashboard and evidence archive | 2,700.00 | 12,250.00 | Reports sent and publication log |
 | Contingency | Reserve for high-turnover bicycle spares | 4,800.00 | 6,650.00 | Spares inventory and prior written approval |
 | Contingency | Reserve for a critical point costing more than inspected | 4,050.00 | 7,700.00 | Inspection and written approval |
 | Contingency | Reserve for route energy/operation if demand shifts | 3,300.00 | 9,450.00 | Route log and written approval |
@@ -156,13 +156,13 @@ Spending-control notes:
 
 - *Assumption* concept-note figures, not a quotation: before each tranche is disbursed, the final quotation per sub-line is presented and, if it differs, scope is adjusted or written approval is requested; never spend above the approved amount without that approval.
 - The agency/fiduciary fee sits outside these figures and is added on top per the agreed financing route; it is not hidden in any sub-line.
-- Contingency is not a free pool: it is used sub-line by sub-line only with the funder's prior written approval and the evidence shown in the table.
-- Unspent balance at closure is returned to the funder or reallocated only with written approval; it is not absorbed into running costs without a trace.
-- Every expense is recorded with a unique code, date, supplier, invoice or receipt, contract where applicable, proof of payment, exchange rate applied if spent in CUP, serial number and location of purchased assets, and the name of who approved it. That record is the complete expense ledger the funder can review.
-- Procurement uses competitive quotations above a threshold agreed with the funder before the first disbursement [threshold to be agreed]; above it, quotations received and the selection criterion are kept in the procurement file.
+- Contingency is not a free pool: it is used sub-line by sub-line only with the financing partner's prior written approval and the evidence shown in the table.
+- Unspent balance at closure is returned to the financing partner or reallocated only with written approval; it is not absorbed into running costs without a trace.
+- Every expense is recorded with a unique code, date, supplier, invoice or receipt, contract where applicable, proof of payment, exchange rate applied if spent in CUP, serial number and location of purchased assets, and the name of who approved it. That record is the complete expense ledger the financing partner can review.
+- Procurement uses competitive quotations above a threshold agreed with the financing partner before the first disbursement [threshold to be agreed]; above it, quotations received and the selection criterion are kept in the procurement file.
 - Counterpart, independent verifier and auditor are always cited as proposed, not confirmed: no partner or commitment is taken as given in these figures.
 
-### 11.2 Milestone disbursements and close funder follow-up
+### 11.2 Milestone disbursements and close financing partner follow-up
 
 Money is not handed over at once or against promises: it is disbursed in five tranches tied to the project's real phases. The first tranche is released against the signed agreement and the approved Phase 0 plan; each next tranche is released only when the previous phase milestone is verified with the table's evidence, and the last tranche is retained against verified closure. No verified milestone, no next tranche.
 
@@ -175,16 +175,16 @@ Money is not handed over at once or against promises: it is disbursed in five tr
 | Tranche 5 — Closure | Verified closure: mobility and cost-per-passenger evaluation, signed inventory and balance returned or reallocated with written approval. | Final evaluation, handover record and final reconciliation | 10.00 % | 30,000.00 | 70,000.00 |
 | **Total** |  |  | **100.00 %** | **300,000.00** | **700,000.00** |
 
-Close funder follow-up plan:
+Close financing partner follow-up plan:
 
 - **Public tracking dashboard, updated monthly:** budget versus executed per section 11.1 sub-line, traffic lights for the five tranche milestones, project KPIs (active bicycles (target ≥80% of 120/300), critical points treated (4/10), route passengers and occupancy, cost per passenger with explicit subsidy and incidents at treated points) and evidence documents and photos, with privacy protected and sensitive data (users'/assignees' personal data and incidents with identifiable people) kept off the public dashboard or aggregated.
-- **Short monthly report to the funder:** month's spending by sub-line, milestones advanced or delayed, period KPIs, risks and decisions needing approval; without a report the next tranche is not requested.
-- **Quarterly call** with the funder to review dashboard, deviations and next milestones, with brief minutes of agreements.
-- **Semi-annual independent verification and closure audit/evaluation** (proposed, not confirmed; verifier and auditor separate from the executor and to be agreed with the funder), with reports shared in full with the funder.
+- **Short monthly report to the financing partner:** month's spending by sub-line, milestones advanced or delayed, period KPIs, risks and decisions needing approval; without a report the next tranche is not requested.
+- **Quarterly call** with the financing partner to review dashboard, deviations and next milestones, with brief minutes of agreements.
+- **Semi-annual independent verification and closure audit/evaluation** (proposed, not confirmed; verifier and auditor separate from the executor and to be agreed with the financing partner), with reports shared in full with the financing partner.
 - **Proposed mid-term and closure visits** (a visit to the bicycle workshop and a treated critical point and a ride on the pilot route with the passenger log), plus a **monthly virtual walkthrough** of the dashboard and the month's evidence for those who cannot travel.
-- **Complete expense ledger visible to the funder**, redacted only for privacy and security; the public sees sub-line aggregates on the dashboard, without personal or sensitive data.
-- **Deviation alerts with clear thresholds:** deviation over 10% in a sub-line, delay over 30 days on a milestone, KPI below 80% of the period target, and safeguard or privacy incidents notified to the funder within 72 hours. Each alert arrives with cause, impact and a proposed correction, not just the figure.
-- **If a milestone is not met:** automatic pause of the next disbursement, correction plan presented within 15 days, fund reallocation only with the funder's written approval and, if uncorrected, orderly project closure with return of the unspent balance and handover of what was already bought and documented.
+- **Complete expense ledger visible to the financing partner**, redacted only for privacy and security; the public sees sub-line aggregates on the dashboard, without personal or sensitive data.
+- **Deviation alerts with clear thresholds:** deviation over 10% in a sub-line, delay over 30 days on a milestone, KPI below 80% of the period target, and safeguard or privacy incidents notified to the financing partner within 72 hours. Each alert arrives with cause, impact and a proposed correction, not just the figure.
+- **If a milestone is not met:** automatic pause of the next disbursement, correction plan presented within 15 days, fund reallocation only with the financing partner's written approval and, if uncorrected, orderly project closure with return of the unspent balance and handover of what was already bought and documented.
 
 ## 12. Sustainability and revenue
 
@@ -200,7 +200,7 @@ Recurrent USD 25,000–60,000/year: mechanics and spares, route operator (fare +
 | Cost per passenger and explicit subsidy | Not on record | Published quarterly | Route ledger and fare | Quarterly |
 | Road incidents at treated points | No baseline on record | Logged from Phase 0; target after baseline | Incident log | Quarterly |
 
-Quarterly public aggregate dashboard and funder reporting per route; sensitive data role-restricted only. Mid-term evaluation as the scale gate and independent final evaluation. No people/visitor KPI is computed on an unverified denominator.
+Quarterly public aggregate dashboard and financing partner reporting per route; sensitive data role-restricted only. Mid-term evaluation as the scale gate and independent final evaluation. No people/visitor KPI is computed on an unverified denominator.
 
 ## 14. Risks and safeguards
 
@@ -230,7 +230,7 @@ This project is guided by the approved/funded projects most similar to it specif
 | Electric mobility in Jamaica (GEF 10289, UNDP) | GEF USD 1,784,862 + co-financing USD 11,474,500; UWI Mona campus pilot with electric minibuses, light vehicles, scooters and e-bikes | Policy/standards + measured demonstration pilot + curriculum and technical training | Measured pilot before scaling and mechanic/operator training as part of the pilot, not a loose course | Jamaican university campus and national scale: do not transfer emission or demand figures to Zapata | https://www.thegef.org/sites/default/files/documents/10289_Project_Document.pdf |
 | Electric mobility in Grenada (GEF 10629, UNEP) | GEF USD 1,050,917 + co-financing USD 6,138,793; approved 2022 | Introduction of low-carbon, resilient electric mobility in a small Caribbean island | Resilience (charging, spares, climate) as a design criterion in a vulnerable coastal territory | Island country with a different grid and market; Cuba does not access that project: a model, not a route | http://www.thegef.org/projects-operations/projects/10629 |
 
-## 17. The ask to the funder
+## 17. Investment proposition
 
 Fund the diagnostic, 120 bicycles with workshop, 4 critical points and 1 pilot route (USD 300,000), scaling to USD 700,000 only after verified active use, published occupancy/cost per passenger and signed workshop/operator recurrent funding. Ask of the road/transport authority: authorisation of points and route with explicit fare/subsidy before buying.
 
@@ -253,7 +253,7 @@ Decision requested at this stage: interest in diligence and route (agency/counte
 - [Assumption] In-kind/CUP co-financing is valued with an explicit method and declared exchange rate; no commitment is on record.
 - [Assumption] Year-2+ recurrent cost is signed by the party indicated or scope shrinks to a pilot.
 - [Assumption] Connectivity/blackouts require offline-first with SMS/radio; continuous internet is not assumed.
-- [Assumption] If there is a US nexus in money, equipment, platform or people, prior OFAC advice; USD correspondent banks may block even with a non-US funder.
+- [Assumption] If there is a US nexus in money, equipment, platform or people, prior OFAC advice; USD correspondent banks may block even with a non-US financing partner.
 - [Assumption] Targets flagged as target/assumption are neither results nor baseline; they are measured in the first 90 days.
 - [Limit] Not on record: signed counterpart, legal representative, current population/visitation, formal approval of EDM 2026–2030 v2, verified current management plan, or next applicable call.
 
@@ -270,4 +270,4 @@ Decision requested at this stage: interest in diligence and route (agency/counte
 - [ ] Team, CVs and legal representative [to be defined]
 - [ ] Diligence Q&A with dated answers
 
-Document base sources: Municipal Development Strategy Ciénaga de Zapata 2026–2030 v2 (provided docx), the 18-12-2026 funder and counterpart/permits/budget studies cited on the cover, and comparative-section sources. No funder logo is used as endorsement.
+Document base sources: Municipal Development Strategy Ciénaga de Zapata 2026–2030 v2 (provided docx), the 18-12-2026 financing partner and counterpart/permits/budget studies cited on the cover, and comparative-section sources. No financing partner logo is used as endorsement.

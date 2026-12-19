@@ -2,7 +2,7 @@
 
 ## Finance measurement, registration and rights before any credit: a verifiable mangrove and peat baseline
 
-> Proposal in preparation for due diligence. **No partner, counterpart, endorsement, co-financing or funder named in this document is confirmed.** Every institution mentioned is a proposed pathway to be verified and agreed in writing before submission or any movement of funds. Figures marked as *assumption* or *estimate* are orders of magnitude for a concept note, not quotations or commitments.
+> Proposal in preparation for due diligence. **No partner, counterpart, endorsement, co-financing or financing partner named in this document is confirmed.** Every institution mentioned is a proposed pathway to be verified and agreed in writing before submission or any movement of funds. Figures marked as *assumption* or *estimate* are orders of magnitude for a concept note, not quotations or commitments.
 
 ## Cover sheet
 
@@ -21,7 +21,7 @@
 
 This project asks to finance **measurement, reporting and verification (MRV)**, not to buy carbon credits. The distinction is the entire project. The Ciénaga's mangrove and peat store carbon — initial scientific data on soil stocks exist — but in Cuba **no Zapata carbon project is on record as registered and no credits have been issued**, and since **CITMA Resolution 106/2025** a carbon-market regulation exists with CITMA as National Designated Authority and state sovereignty over captured carbon: no credit may be promised without authorisation, registration, MRV and international certification. Whoever sells 'Ciénaga credits' today is selling an asset they cannot prove exists, is theirs, or is additional.
 
-The ask is a readiness grant of **USD 400,000–900,000 over 24 months** (*estimate* by scope) to produce what is missing: a baseline over ~1,000–2,000 pilot hectares (low) or 2,000 ha measured at higher density (high), georeferenced permanent plots, analysed soil and peat cores, a calibrated satellite model defensible before a registry, a legal study of rights and benefit-sharing, safeguards and independent pre-verification. Plausible in-kind co-financing of 15–25% (*assumption to negotiate*; Cuban cash for MRV is implausible and is not promised) and recurrent monitoring of USD 45,000–95,000/year before any income. If, at the end, additionality, rights or economics do not close, the deliverable still stands as a scientific and management baseline — and this document says so now, not in the final report.
+Investment proposition is a readiness grant of **USD 400,000–900,000 over 24 months** (*estimate* by scope) to produce what is missing: a baseline over ~1,000–2,000 pilot hectares (low) or 2,000 ha measured at higher density (high), georeferenced permanent plots, analysed soil and peat cores, a calibrated satellite model defensible before a registry, a legal study of rights and benefit-sharing, safeguards and independent pre-verification. Plausible in-kind co-financing of 15–25% (*assumption to negotiate*; Cuban cash for MRV is implausible and is not promised) and recurrent monitoring of USD 45,000–95,000/year before any income. If, at the end, additionality, rights or economics do not close, the deliverable still stands as a scientific and management baseline — and this document says so now, not in the final report.
 
 ## 2. Context and evidence
 
@@ -88,7 +88,7 @@ Independent pre-verification (documentary in the low scenario, on-site in the hi
 
 ## 9. Governance and proposed counterpart (unconfirmed)
 
-The governance below is a **proposed design, not an agreement**. No legal lead for the project, no signed counterpart and no letter of support is currently on record; naming them is the first due-diligence gate, and no approach to a funder should precede it.
+The governance below is a **proposed design, not an agreement**. No legal lead for the project, no signed counterpart and no letter of support is currently on record; naming them is the first due-diligence gate, and no approach to a financing partner should precede it.
 
 | Role | Who would hold it (proposed, unconfirmed) | What it decides / what it may not do |
 |---|---|---|
@@ -102,7 +102,7 @@ The governance below is a **proposed design, not an agreement**. No legal lead f
 | Verification and audit | Independent evaluator and external auditor, contracted by the fiduciary agency | Verify results and indicators; audit accounts; publish reports |
 | Grievance mechanism | In-person and paper-based channel in the communities plus a digital channel, with registry, response deadlines and a ban on retaliation | Receives grievances from any affected person, including offline |
 
-Three design rules protect both the funder and the communities: **no single actor controls everything** (whoever executes does not verify, whoever verifies does not execute, whoever receives funds does not audit itself); **every commitment is signed before it is announced** (no funder logos or partners on the cover until an agreement exists); and **the exit is designed at the start** (every asset, dataset and recurrent line has a named institutional owner for the day after the grant).
+Three design rules protect both the financing partner and the communities: **no single actor controls everything** (whoever executes does not verify, whoever verifies does not execute, whoever receives funds does not audit itself); **every commitment is signed before it is announced** (no financing partner logos or partners on the cover until an agreement exists); and **the exit is designed at the start** (every asset, dataset and recurrent line has a named institutional owner for the day after the grant).
 
 ## 10. Beneficiaries and participation
 
@@ -135,9 +135,9 @@ Direct beneficiaries: communities participating in sampling and training and —
 
 Budgeting method (assumptions flagged). The low/high range **is not the same project at two prices: it is different scope** — fewer sites, fewer units of equipment, less coverage — with fixed costs spread over fewer units, so the low scenario is usually more expensive per unit of impact, and that is stated openly. Staff at intermediate project scales (*estimate*, to be validated with the agency and counterpart): coordinator USD 1,200–2,000/month, specialist USD 900–1,500, field technician USD 400–800, community stipend USD 100–300, international consultant USD 500–900/day only where local capacity does not exist. Equipment with a **delivered-on-site factor of +35–70%** over list price (*estimate*): freight, insurance, customs, internal transport to dispersed communities, installation in a saline environment, calibration and 10–15% spares. Administration 5–7% and contingency 4–6%. Agency fees are **not included** (GEF 9.5%; GEF Small Grants 4%; Adaptation Fund 8.5% + 9.5%) and are added on top according to the route. Plausible Cuban co-financing is in kind and in CUP (time of already-employed staff, premises, boats, existing data); it must be valued at each institution's real salary scale, declare the exchange rate used — at the official rate it is worth roughly 4.4 times more in USD than at the reported informal rate — and be headlined on the conservative basis. **None of that co-financing is on record as committed**: these are ranges to negotiate, not signed letters.
 
-### 11.1 Every cent: budget by sub-line (low and high scenarios)
+### 11.1 Detailed budget allocation: budget by sub-line (low and high scenarios)
 
-The Ciénaga's mangrove and peat store carbon of climatic importance, but today there is no registry-grade baseline on record, no clarified rights and no issued credits: financing 'credits' in that state would be buying a promise. This project finances the opposite, and the verifiable —measurement, reporting and verification (MRV): permanent plots, soil and peat cores with chain of custody, a calibrated satellite model, a legal rights and benefit-sharing study, and independent pre-verification. Every cent in the table below buys a piece of that proof; if additionality or economics do not close at the end, the funder keeps a scientific and management baseline, and will know it from the milestones, not at the end.
+The Ciénaga's mangrove and peat store carbon of climatic importance, but today there is no registry-grade baseline on record, no clarified rights and no issued credits: financing 'credits' in that state would be buying a promise. This project finances the opposite, and the verifiable —measurement, reporting and verification (MRV): permanent plots, soil and peat cores with chain of custody, a calibrated satellite model, a legal rights and benefit-sharing study, and independent pre-verification. Detailed budget allocation in the table below buys a piece of that proof; if additionality or economics do not close at the end, the financing partner keeps a scientific and management baseline, and will know it from the milestones, not at the end.
 
 | Budget line | Sub-line | Low (USD) | High (USD) | Evidence of expenditure |
 |---|---|---:|---:|---|
@@ -172,20 +172,20 @@ The Ciénaga's mangrove and peat store carbon of climatic importance, but today 
 | Administration | Grant management and accounting: complete expense ledger by sub-line with unique codes | 8,236.00 | 18,531.00 | Expense ledger reconciled with bank and invoices |
 | Administration | Contracting laboratory, lawyer and verifier with competitive quotes under the agreed threshold | 5,258.00 | 11,830.50 | Contracting files with compared quotes |
 | Administration | Project office, communications, permits and bank charges | 3,472.00 | 7,812.00 | Invoices, permits and bank statements |
-| Administration | Funder reports and updated due-diligence data room | 3,034.00 | 6,826.50 | Delivered reports and data-room access log |
+| Administration | Financing partner reports and updated due-diligence data room | 3,034.00 | 6,826.50 | Delivered reports and data-room access log |
 | Contingency | Reserve for sample re-analysis if a laboratory batch fails quality control | 6,753.60 | 15,195.60 | Quality-control report and prior written approval |
 | Contingency | Reserve to replace field equipment and augers damaged in mangrove/peatland | 5,308.80 | 11,944.80 | Damage record, retired and replacement serial numbers; prior written approval |
 | Contingency | Reserve to extend the sampling season if flooding or weather interrupts plot work | 3,937.60 | 8,859.60 | Report justifying the extension and prior written approval |
 | **Total** |  | **400,000.00** | **900,000.00** |  |
 
 - The figures in this table are a concept-note *assumption*, shown to the cent so the sums can be checked, not quotations: before each tranche is disbursed, the final quotation for the sub-lines that tranche finances is presented, and any difference is explained in writing.
-- The fiduciary agency's fee, if the route requires one, sits outside this budget and is declared separately; it is not deducted from any sub-line without the funder's written approval.
-- Contingency is used only with the funder's prior written approval, sub-line by sub-line, with the evidence stated in the table. Any unspent balance is returned to the funder or reallocated only with their written approval; it is never absorbed silently.
+- The fiduciary agency's fee, if the route requires one, sits outside this budget and is declared separately; it is not deducted from any sub-line without the financing partner's written approval.
+- Contingency is used only with the financing partner's prior written approval, sub-line by sub-line, with the evidence stated in the table. Any unspent balance is returned to the financing partner or reallocated only with their written approval; it is never absorbed silently.
 - Every expense is recorded in a single ledger with a unique code, date, supplier, invoice or receipt, contract or order, proof of payment, exchange rate applied if the expense is in CUP or another currency, serial number and location of purchased assets, and the name of who approved it. Without that complete record, the expense is not recognised as executed.
-- Procurement uses competitive quotes under a threshold agreed in writing with the funder before the first disbursement (number of quotes by amount, justified exceptions and publication of awards on the dashboard).
+- Procurement uses competitive quotes under a threshold agreed in writing with the financing partner before the first disbursement (number of quotes by amount, justified exceptions and publication of awards on the dashboard).
 - The counterpart, independent verifier and auditor cited in this document are always 'proposed, not confirmed' until a signed agreement exists; no partner or commitment is taken for granted in this table.
 
-### 11.2 Milestone-based disbursements and close funder follow-up
+### 11.2 Milestone-based disbursements and close financing partner follow-up
 
 The money is not handed over in advance or against promises: it is disbursed in five tranches, each released only when the previous milestone is verified with the stated evidence. No verified milestone, no next tranche.
 
@@ -201,21 +201,21 @@ The money is not handed over in advance or against promises: it is disbursed in 
 **Close follow-up plan.**
 
 - **Monthly public dashboard:** budget versus executed by sub-line (aggregates), traffic-light status of the five tranche milestones, project KPIs (pilot hectares with a measured baseline; permanent plots established and remeasured; stock-estimate uncertainty by stratum; legal study and authorisation route; and independent pre-verification) and progress documents/photographs, with privacy and sensitive data protected: exact plot and core coordinates remain role-restricted; the public sees aggregates by stratum and the declared uncertainties.
-- **Brief monthly report to the funder** (maximum two pages plus the month's expense ledger): what was spent by sub-line, which milestone advanced, what deviated and what decision is needed. **Quarterly review call** with minutes and agreements.
-- **Semi-annual independent verification and closing audit/evaluation** (proposed, not confirmed): the proposed, not confirmed, verifier/auditor checks milestones, KPIs and a sample of expenses against invoices, assets and field results, and their report goes to the funder and is published in aggregate form.
-- **Proposed mid-term and closing visits** for the funder or their proposed verifier, plus a **monthly virtual tour** (live or date-stamped recorded video) of the financed sites and equipment, to see progress without relying only on reports.
-- **Full ledger visible:** the funder sees the complete expense ledger with its evidence, with only the necessary privacy and security redactions (personal data, sensitive coordinates); the public sees the same amounts aggregated by sub-line on the monthly dashboard. There is not one accounting for the funder and another for the public: there is a single ledger, at two levels of detail.
+- **Brief monthly report to the financing partner** (maximum two pages plus the month's expense ledger): what was spent by sub-line, which milestone advanced, what deviated and what decision is needed. **Quarterly review call** with minutes and agreements.
+- **Semi-annual independent verification and closing audit/evaluation** (proposed, not confirmed): the proposed, not confirmed, verifier/auditor checks milestones, KPIs and a sample of expenses against invoices, assets and field results, and their report goes to the financing partner and is published in aggregate form.
+- **Proposed mid-term and closing visits** for the financing partner or their proposed verifier, plus a **monthly virtual tour** (live or date-stamped recorded video) of the financed sites and equipment, to see progress without relying only on reports.
+- **Full ledger visible:** the financing partner sees the complete expense ledger with its evidence, with only the necessary privacy and security redactions (personal data, sensitive coordinates); the public sees the same amounts aggregated by sub-line on the monthly dashboard. There is not one accounting for the financing partner and another for the public: there is a single ledger, at two levels of detail.
 
-- **Deviation alerts, with clear thresholds and notice without waiting for the monthly report:** deviation above 10% in a sub-line against the period budget; delay above 30 days on a milestone; KPI below 80% of the period target; and any safeguards or privacy incident, notified to the funder within a maximum of 72 hours of detection.
-- **If a milestone is not met:** the next disbursement pauses automatically —no verified milestone, no next tranche—; within 15 days a correction plan is presented with cause, cost and new date; any reallocation between sub-lines or tranches requires the funder's prior written approval; and if the plan does not correct the failure, an orderly closure follows: assets and data already created are protected, spending is audited and the unspent balance is returned.
+- **Deviation alerts, with clear thresholds and notice without waiting for the monthly report:** deviation above 10% in a sub-line against the period budget; delay above 30 days on a milestone; KPI below 80% of the period target; and any safeguards or privacy incident, notified to the financing partner within a maximum of 72 hours of detection.
+- **If a milestone is not met:** the next disbursement pauses automatically —no verified milestone, no next tranche—; within 15 days a correction plan is presented with cause, cost and new date; any reallocation between sub-lines or tranches requires the financing partner's prior written approval; and if the plan does not correct the failure, an orderly closure follows: assets and data already created are protected, spending is audited and the unspent balance is returned.
 
 ## 12. Sustainability and income
 
-Before any income, recurrent monitoring is *estimated* at USD 45,000–95,000/year (plot remeasurement, satellite data, periodic audit) and is paid by a phase-2 readiness grant or the institutional budget. Only after registration, verification and authorised sale could credit income — with published benefit-sharing — sustain the MRV, and this document does not budget it as a source because neither registration, buyer nor authorisation is currently on record. If there is no phase 2, the MRV remains a scientific and management baseline: a real asset, albeit not a commercial one, and the funder must accept that possibility when signing, not discover it afterwards.
+Before any income, recurrent monitoring is *estimated* at USD 45,000–95,000/year (plot remeasurement, satellite data, periodic audit) and is paid by a phase-2 readiness grant or the institutional budget. Only after registration, verification and authorised sale could credit income — with published benefit-sharing — sustain the MRV, and this document does not budget it as a source because neither registration, buyer nor authorisation is currently on record. If there is no phase 2, the MRV remains a scientific and management baseline: a real asset, albeit not a commercial one, and the financing partner must accept that possibility when signing, not discover it afterwards.
 
 ## 13. Monitoring, evaluation and KPIs
 
-Quarterly monitoring with a public aggregate dashboard, semi-annual reporting to the funder, independent closing evaluation and a decision registry. The targets below are proposal targets, to be fixed definitively with the counterpart after the phase-0 baseline; none is presented as an already-observed result.
+Quarterly monitoring with a public aggregate dashboard, semi-annual reporting to the financing partner, independent closing evaluation and a decision registry. The targets below are proposal targets, to be fixed definitively with the counterpart after the phase-0 baseline; none is presented as an already-observed result.
 
 | Indicator | Baseline | Target (proposal) | Verification |
 |---|---|---|---|
@@ -252,9 +252,9 @@ This project is guided by blue-carbon and MRV projects that did obtain financing
 | BIOMANGLAR, Colombia (GEF/GBFF USD 15,728,485 + USD 32,764,615 co-financing) | Mangrove restoration with value chains, separating agency, executor, authority and communities. | The separation of roles and co-financing a biodiversity fund requires, plus additional restoration activities sustaining additionality. | BIOMANGLAR is a Colombian national programme; this project is territorial MRV readiness within Cuba's architecture. |
 | PROCARIBE+ (regional GEF ~USD 15.43 M) and the Cuba blue-carbon concept (Adaptation Fund/UNIDO USD 5 M, endorsed) | Blue-carbon inventory foreseen in the Ciénaga de Zapata National Park and an already-endorsed national innovative blue-carbon finance concept. | Position as the MRV/data provider of the existing architecture, with compatible methods, instead of a rival issuer competing for authorisation. | Both decide their own components and scope; the proposal must enter through the Cuban counterpart, not the back door. |
 
-## 17. The ask to the funder
+## 17. Investment proposition
 
-The ask: (1) a readiness grant of USD 400,000 (low) to USD 900,000 (high) over 24 months, by milestones — CITMA consultation and permits, field baseline, model and legal opinion, pre-verification and instrument decision —; (2) an explicit clause that the grant does **not** buy or pre-buy credits and does not authorise their sale; (3) a protected MRV/evaluation line and an independent verifier contracted by the fiduciary agency; and (4) a phase-2 gate conditional on demonstrated additionality, rights and economics, accepting that the final recommendation may be not to proceed down the market route. Scenarios on the USD 650,000 midpoint: 50% ≈ USD 325,000 funds rights, permits and a reduced baseline over fewer hectares — fewer complete things —; 75% ≈ USD 487,500 covers the low scenario with reinforced laboratory work; 100% allows the high scenario with on-site pre-verification.
+Investment proposition: (1) a readiness grant of USD 400,000 (low) to USD 900,000 (high) over 24 months, by milestones — CITMA consultation and permits, field baseline, model and legal opinion, pre-verification and instrument decision —; (2) an explicit clause that the grant does **not** buy or pre-buy credits and does not authorise their sale; (3) a protected MRV/evaluation line and an independent verifier contracted by the fiduciary agency; and (4) a phase-2 gate conditional on demonstrated additionality, rights and economics, accepting that the final recommendation may be not to proceed down the market route. Scenarios on the USD 650,000 midpoint: 50% ≈ USD 325,000 funds rights, permits and a reduced baseline over fewer hectares — fewer complete things —; 75% ≈ USD 487,500 covers the low scenario with reinforced laboratory work; 100% allows the high scenario with on-site pre-verification.
 
 ## Annexes
 
@@ -273,7 +273,7 @@ The ask: (1) a readiness grant of USD 400,000 (low) to USD 900,000 (high) over 2
 - Co-financing 15–25% in kind (protected-area access and staff, existing data, laboratory if applicable, boats): plausible, with no signed commitment; Cuban cash not promised.
 - *Estimated* unit cost: USD 200–450 per measured pilot hectare. No cost per tCO2e or per credit is expressed: additionality, rights and registration are not demonstrated.
 - Recent population and tourism unverified; not used as impact denominators.
-- No cited partner, endorsement, co-financing or funder is confirmed; every institution is a proposed pathway.
+- No cited partner, endorsement, co-financing or financing partner is confirmed; every institution is a proposed pathway.
 
 ### Annex C. Due-diligence data room
 
@@ -288,6 +288,6 @@ Proposed index, to be completed with real documents before submission (none is a
 - GEF project database (Cuba; Ecovalor; PROCARIBE+): https://www.thegef.org/projects-operations/database
 - PROCARIBE+, marine protected areas in Cuba: https://www.procaribeplus.org/es/pages/marine-protected-areas-cuba
 - Vida Manglar (Colombia): https://www.conservation.org/projects/vida-manglar-carbon-project
-- Base study for this portfolio: `ESTUDIO-FINANCISTAS-2026-12-18.md` and the counterpart, permits and budget matrix `CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md` (18 Dec 2026), source of the budgets, permits and routes cited here.
+- Base study for this portfolio: `ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md` and the counterpart, permits and budget matrix `CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md` (18 Dec 2026), source of the budgets, permits and routes cited here.
 
 Declared limits: recent population and tourism unverified; current management plan and carrying capacity not on record in the open sources consulted; current institutional office-holders unverified (offices are cited, not persons); next GEF Small Grants call not on record. All of this must be verified with the counterpart before submission.

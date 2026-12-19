@@ -2,8 +2,8 @@
 
 | Campo | Detalle |
 |---|---|
-| Estado | Concepto financiable en preparación, Prioridad 2 (producción de alimentos). Ningún socio, contraparte, comprador ni financista consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
-| Sector | Producción de alimentos / pesca sostenible (Prioridad 2, Línea 1) |
+| Estado | Concepto financiable en preparación, Eje II (producción de alimentos). Ningún socio, contraparte, comprador ni entidad financiadora consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
+| Sector | Producción de alimentos / pesca sostenible (Eje II, Línea 1) |
 | Plazo | 18 meses |
 | Presupuesto grant (sin comisión de agencia) | USD 300.000–650.000 |
 | Alcance bajo | Punto de acopio pesquero rehabilitado en Caletón [estado actual por verificar], hielo/cadena de frío ligera con energía eficiente, registro de desembarque por embarcación/especie, inocuidad y calendario de veda que bloquea lotes. Sin flota nueva ni planta industrial. |
@@ -11,7 +11,7 @@
 | Cofinanciamiento plausible, no comprometido | 20–35 % del grant en especie/CUP: USD 60.000–105.000 (bajo) / USD 130.000–227.500 (alto) |
 | Recurrente año 2+ estimado | USD 40.000–85.000/año [Estimado: hielo/energía, mantenimiento de frío, personal de acopio/calidad y monitoreo] |
 | Rutas de financiamiento propuestas | FAO vía técnica en pesca sostenible · GEF/GBFF biodiversidad pesquera · UE · GCF solo dentro de programa mayor de resiliencia costera acreditado |
-| Fecha / base | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026-2030 v2 (agosto de 2026, documento aportado) · ESTUDIO-FINANCISTAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md · formato del proyecto 08 |
+| Fecha / base | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026-2030 v2 (agosto de 2026, documento aportado) · ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md · formato del proyecto 08 |
 
 ## 1. Resumen ejecutivo
 
@@ -116,9 +116,9 @@ Suma verificada: las nueve partidas suman exactamente el rango publicado. Equipo
 
 Cofinanciamiento: 20–35 % plausible en especie/CUP (personal ya empleado, locales, vehículos/embarcaciones, datos existentes, tiempo comunitario valorado con método), sin compromiso firmado que conste. No prometer efectivo en divisas de la contraparte sin carta.
 
-### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+### 11.1 Asignación presupuestaria detallada: presupuesto por subpartida (escenarios bajo y alto)
 
-Un kilo de pescado sin hielo vale la mitad; un lote en veda destruye la confianza de todos. Cada centavo aquí se sigue hasta una caja con hielo, un desembarque registrado o un lote rechazado con motivo, para que el financista compruebe proteína legal y segura, no solo infraestructura.
+Un kilo de pescado sin hielo vale la mitad; un lote en veda destruye la confianza de todos. Asignación presupuestaria detallada aquí se sigue hasta una caja con hielo, un desembarque registrado o un lote rechazado con motivo, para que el entidad financiadora compruebe proteína legal y segura, no solo infraestructura.
 
 La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de este proyecto. Los importes, al centavo, suman exactamente cada partida y el total bajo y alto ya publicados; no se añade ni se quita un centavo del presupuesto aprobado en la sección 11.
 
@@ -155,24 +155,24 @@ La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de e
 | Administración (PMC ejecutor) | Contabilidad, contratos, nómina y libro de gastos del proyecto | 5.550,00 | 11.375,00 | Libro de gastos, conciliaciones y expedientes de compra |
 | Administración (PMC ejecutor) | Oficina, comunicaciones y gastos bancarios del proyecto | 3.900,00 | 8.775,00 | Libro de gastos, conciliaciones y expedientes de compra |
 | Administración (PMC ejecutor) | Compras, cotizaciones e inventario de frío/básculas con n.º de serie | 3.000,00 | 6.825,00 | Libro de gastos, conciliaciones y expedientes de compra |
-| Administración (PMC ejecutor) | Informes al financista, tablero de seguimiento y archivo de evidencias | 2.550,00 | 5.525,00 | Libro de gastos, conciliaciones y expedientes de compra |
-| Contingencia | Reserva para avería de hielo/frío y repuesto urgente | 6.120,00 | 10.400,00 | Acta de necesidad y aprobación escrita previa del financista |
-| Contingencia | Reserva para energía/combustible de respaldo del frío | 4.860,00 | 9.100,00 | Acta de necesidad y aprobación escrita previa del financista |
-| Contingencia | Reserva para análisis de inocuidad extra ante lote dudoso | 3.960,00 | 7.475,00 | Acta de necesidad y aprobación escrita previa del financista |
-| Contingencia | Reserva para reubicación menor del acopio si la verificación lo exige | 3.060,00 | 5.525,00 | Acta de necesidad y aprobación escrita previa del financista |
+| Administración (PMC ejecutor) | Informes al entidad financiadora, tablero de seguimiento y archivo de evidencias | 2.550,00 | 5.525,00 | Libro de gastos, conciliaciones y expedientes de compra |
+| Contingencia | Reserva para avería de hielo/frío y repuesto urgente | 6.120,00 | 10.400,00 | Acta de necesidad y aprobación escrita previa del entidad financiadora |
+| Contingencia | Reserva para energía/combustible de respaldo del frío | 4.860,00 | 9.100,00 | Acta de necesidad y aprobación escrita previa del entidad financiadora |
+| Contingencia | Reserva para análisis de inocuidad extra ante lote dudoso | 3.960,00 | 7.475,00 | Acta de necesidad y aprobación escrita previa del entidad financiadora |
+| Contingencia | Reserva para reubicación menor del acopio si la verificación lo exige | 3.060,00 | 5.525,00 | Acta de necesidad y aprobación escrita previa del entidad financiadora |
 | **Total** |  | **300.000,00** | **650.000,00** |  |
 
 Notas de control del gasto:
 
 - Cifras *supuesto* de nota conceptual, no cotización: antes de desembolsar cada tramo se presenta la cotización final por subpartida y, si difiere, se ajusta el alcance o se pide aprobación escrita; nunca se gasta por encima de lo aprobado sin esa aprobación.
 - La comisión de agencia/fiduciaria queda fuera de estas cifras y se añade encima según la ruta de financiamiento que se acuerde; no está escondida en ninguna subpartida.
-- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del financista y con la evidencia indicada en la tabla.
-- El saldo no gastado al cierre se devuelve al financista o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
-- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el financista puede revisar.
-- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el financista antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
+- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del entidad financiadora y con la evidencia indicada en la tabla.
+- El saldo no gastado al cierre se devuelve al entidad financiadora o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
+- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el entidad financiadora puede revisar.
+- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el entidad financiadora antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
 - Contraparte, verificador independiente y auditor se citan siempre como propuestos, no confirmados: ningún socio ni compromiso se da por hecho en estas cifras.
 
-### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+### 11.2 Desembolsos por hitos y seguimiento cercano del entidad financiadora
 
 El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales del proyecto. El primer tramo se libera contra el acuerdo firmado y el plan de la Fase 0 aprobado; cada tramo siguiente solo se libera cuando el hito de la fase anterior está verificado con la evidencia de la tabla, y el último tramo queda retenido contra el cierre verificado. Sin hito verificado no hay siguiente tramo.
 
@@ -185,16 +185,16 @@ El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tr
 | Tramo 5 — Cierre | Cierre verificado: evaluación final, traspaso de acopio/equipos/inventario firmados, plan de recurrente documentado y saldo no gastado devuelto o reasignado solo con aprobación escrita. | Evaluación final, acta de traspaso con inventario y conciliación final | 10,00 % | 30.000,00 | 65.000,00 |
 | **Total** |  |  | **100,00 %** | **300.000,00** | **650.000,00** |
 
-Plan de seguimiento cercano del financista:
+Plan de seguimiento cercano del entidad financiadora:
 
 - **Tablero público de seguimiento, actualizado mensualmente:** presupuesto frente a ejecutado por cada subpartida de la sección 11.1, semáforo de hitos de los cinco tramos, KPIs del proyecto (Desembarques del proyecto registrados por embarcación/especie (100 % de desembarques del proyecto); Lotes en veda/sin control bloqueados antes de la venta (100 % bloqueados); Pérdidas poscaptura en el acopio del proyecto (Medir y reducir; meta tras línea base); Precio/pago al pescador vs línea base y plazo acordado (Mejora medida [Meta, no resultado]; pago a tiempo); Cadena de frío funcionando (temperatura en rango) (Registro continuo; fallos explicados)) y documentos y fotos de evidencia, con la privacidad protegida y los datos sensibles (datos personales y comerciales sensibles) fuera del tablero público o agregados. El tablero se agrega además al tablero de indicadores de la Línea 1 de la Estrategia y los informes mensuales alimentan a la comisión municipal de soberanía alimentaria.
-- **Informe mensual breve al financista:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
-- **Llamada trimestral** con el financista para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
-- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el financista), con informes compartidos íntegros con el financista.
+- **Informe mensual breve al entidad financiadora:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
+- **Llamada trimestral** con el entidad financiadora para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el entidad financiadora), con informes compartidos íntegros con el entidad financiadora.
 - **Visita de medio término y visita de cierre propuestas**, más un **recorrido virtual mensual** por el tablero y la evidencia del mes para quien no pueda viajar.
-- **Libro completo de gastos visible para el financista**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
-- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al financista en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
-- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
+- **Libro completo de gastos visible para el entidad financiadora**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al entidad financiadora en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del entidad financiadora y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
 
 ## 12. Sostenibilidad e ingresos
 
@@ -210,7 +210,7 @@ Recurrente estimado USD 40.000–85.000/año: hielo/energía, mantenimiento de f
 | Precio/pago al pescador vs línea base y plazo acordado | Por levantar (90 días) | Mejora medida [Meta, no resultado]; pago a tiempo | Acuerdos y registro de pagos | Mensual |
 | Cadena de frío funcionando (temperatura en rango) | 0 en el proyecto | Registro continuo; fallos explicados | Registro de temperatura e inventario | Semanal |
 
-Tablero público agregado mensual (sección 11.2) y reporte al financista según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado; las metas de la Estrategia (20 %, 60 %, 80 %) son metas municipales, y este proyecto reporta su contribución medida, no se atribuye la meta municipal completa.
+Tablero público agregado mensual (sección 11.2) y reporte al entidad financiadora según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado; las metas de la Estrategia (20 %, 60 %, 80 %) son metas municipales, y este proyecto reporta su contribución medida, no se atribuye la meta municipal completa.
 
 ## 14. Riesgos y salvaguardas
 
@@ -240,7 +240,7 @@ Este proyecto se guía en los proyectos aprobados/financiados más parecidos a e
 | Improving management/protection of marine biodiversity, Gulf of Guacanayabo, Cuba (GEF/FAO, ID 10808) | GEF USD 1.319.863 + cofinanciamiento USD 6.983.715; Project Approved según base GEF consultada | Biodiversidad marina y gestión pesquera con centro de investigaciones y empresas pesqueras (Conpescas Guacanayabo según FAO) | Equipamiento y gestión con institución científica y empresas pesqueras, no solo infraestructura de acopio | Golfo y flota distintos; Zapata exige su propia verificación de sitio, especies y vedas | https://www.thegef.org/projects-operations/database |
 | FISH-ADAPT, Saint Lucia (GCF/FAO) | USD 16,7 M (GCF USD 14,75 M); 5 años; incluye 200 acuicultores continentales y mejora de sitios de desembarque según FAO (2025) | Resiliencia climática pesquera: desembarque, cadenas de valor, seguridad y acuicultura | Climatizar desembarque y cadena de valor juntos: seguridad, datos meteorológicos, frío/almacenamiento y diversificación | País, escala e importe distintos; no trasladar beneficiarios ni prometer resiliencia sin obra/estudio local | https://www.fao.org/americas/news/news-detail/saint-lucia-fish-adapt-project/en |
 
-## 17. Pedido al financista
+## 17. Propuesta de participación financiera
 
 Financiar verificación, acopio piloto con frío ligero y registro/veda (USD 300.000), con escala a USD 650.000 solo tras desembarques legales registrados, vedas cumplidas, pérdidas medidas y pagos a tiempo. Obra portuaria mayor, si la verificación la exige, va aparte con estudio y permisos.
 
@@ -263,7 +263,7 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [Supuesto] Cofinanciamiento en especie/CUP se valora con método explícito y tipo de cambio declarado; no consta compromiso.
 - [Supuesto] Recurrente año 2+ lo firma quien se indica o el alcance se reduce a piloto.
 - [Supuesto] Conectividad/apagones obligan a offline-first con SMS/radio; no se asume internet continuo.
-- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con financista no estadounidense.
+- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con entidad financiadora no estadounidense.
 - [Supuesto] Las metas marcadas como meta/supuesto no son resultados ni línea base; se miden en los primeros 90 días.
 - [Límite] No constan: contraparte firmada, responsable legal, población/visitación actuales verificadas, plan de manejo vigente verificado, compradores comprometidos ni próxima convocatoria aplicable.
 - [Límite] La Estrategia 2026-2030 v2 es el documento aportado; su aprobación formal, vigencia y la discrepancia Ley 148/22 vs 154/22 deben verificarse contra fuentes oficiales antes de presentar.
@@ -282,5 +282,5 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [ ] Equipo, CV y responsable legal [por definir]
 - [ ] Q&A de diligencia con respuestas fechadas
 
-Fuentes base del documento: Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026-2030 v2 (documento aportado), estudios de financistas y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada y fuentes de la sección comparativa. Ningún logo de financista se usa como respaldo.
+Fuentes base del documento: Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026-2030 v2 (documento aportado), estudios de entidades financiadoras y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada y fuentes de la sección comparativa. Ningún logo de entidad financiadora se usa como respaldo.
 

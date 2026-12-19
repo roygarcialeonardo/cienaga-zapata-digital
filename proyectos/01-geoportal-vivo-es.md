@@ -2,7 +2,7 @@
 
 ## Infraestructura digital de confianza: un mapa único, offline y gobernado, para decidir sobre el humedal con evidencia
 
-> Propuesta en preparación para diligencia. **Ningún socio, contraparte, aval, cofinanciamiento ni financista citado en este documento está confirmado.** Toda institución nombrada es una ruta propuesta a verificar y acordar por escrito antes de presentar la propuesta o mover fondos. Las cifras marcadas como *supuesto* o *estimación* son órdenes de magnitud para nota conceptual, no cotizaciones ni compromisos.
+> Propuesta en preparación para diligencia. **Ningún socio, contraparte, aval, cofinanciamiento ni entidad financiadora citado en este documento está confirmado.** Toda institución nombrada es una ruta propuesta a verificar y acordar por escrito antes de presentar la propuesta o mover fondos. Las cifras marcadas como *supuesto* o *estimación* son órdenes de magnitud para nota conceptual, no cotizaciones ni compromisos.
 
 ## Ficha de portada
 
@@ -19,9 +19,9 @@
 
 ## 1. Resumen ejecutivo
 
-No se propone financiar una aplicación de mapas. Se propone financiar la **infraestructura de evidencia** sin la cual cada proyecto en la Ciénaga de Zapata empieza de cero: un geoportal offline-first que reúne, con gobernanza de datos firmada, las capas de hábitats, manglar, turba, senderos, comunidades y pozos del sitio Ramsar y la Reserva de Biosfera; permite a guardaparques y técnicos reportar desde el campo sin conectividad, con sincronización diferida; y publica un tablero de agregados que cualquier financista, institución o vecino puede auditar sin acceder a datos sensibles. Es el primer eslabón de la secuencia recomendada de la cartera (01 Geoportal → 03 Alerta Agua-Fuego → 12 Ventanilla) porque los demás proyectos —centinelas, alerta, carbono— necesitan exactamente esta base común para que sus datos sean comparables.
+No se propone financiar una aplicación de mapas. Se propone financiar la **infraestructura de evidencia** sin la cual cada proyecto en la Ciénaga de Zapata empieza de cero: un geoportal offline-first que reúne, con gobernanza de datos firmada, las capas de hábitats, manglar, turba, senderos, comunidades y pozos del sitio Ramsar y la Reserva de Biosfera; permite a guardaparques y técnicos reportar desde el campo sin conectividad, con sincronización diferida; y publica un tablero de agregados que cualquier entidad financiadora, institución o vecino puede auditar sin acceder a datos sensibles. Es el primer eslabón de la secuencia recomendada de la cartera (01 Geoportal → 03 Alerta Agua-Fuego → 12 Ventanilla) porque los demás proyectos —centinelas, alerta, carbono— necesitan exactamente esta base común para que sus datos sean comparables.
 
-El pedido es un grant de **USD 180.000–350.000 en 9 meses** (*estimación* por alcance, ver presupuesto), con cofinanciamiento cubano en especie plausible del 20–35 % (*supuesto a negociar, no comprometido*) y un coste recurrente declarado de USD 28.000–55.000/año que debe asumir una institución ancla con línea presupuestaria antes de escalar: sin esa línea, el geoportal muere al cerrar el grant, y este documento prefiere decirlo en la primera página que descubrirlo en la evaluación final. A cambio, el financista obtiene en 90 días una versión 0 usable con las capas prioritarias, y al cierre un activo público con metadatos, API para otros proyectos y un registro de decisiones tomadas con sus datos.
+El pedido es un grant de **USD 180.000–350.000 en 9 meses** (*estimación* por alcance, ver presupuesto), con cofinanciamiento cubano en especie plausible del 20–35 % (*supuesto a negociar, no comprometido*) y un coste recurrente declarado de USD 28.000–55.000/año que debe asumir una institución ancla con línea presupuestaria antes de escalar: sin esa línea, el geoportal muere al cerrar el grant, y este documento prefiere decirlo en la primera página que descubrirlo en la evaluación final. A cambio, el entidad financiadora obtiene en 90 días una versión 0 usable con las capas prioritarias, y al cierre un activo público con metadatos, API para otros proyectos y un registro de decisiones tomadas con sus datos.
 
 ## 2. Contexto y evidencia
 
@@ -88,7 +88,7 @@ API documentada para proyectos 02, 03 y 04; traspaso operativo a la institución
 
 ## 9. Gobernanza y contraparte propuesta (no confirmada)
 
-La gobernanza siguiente es un **diseño propuesto, no un acuerdo**. Hoy no consta responsable legal del proyecto, ni contraparte firmada, ni carta de apoyo alguna; nombrarlos es la primera puerta de diligencia y ninguna presentación a un financista debería precederla.
+La gobernanza siguiente es un **diseño propuesto, no un acuerdo**. Hoy no consta responsable legal del proyecto, ni contraparte firmada, ni carta de apoyo alguna; nombrarlos es la primera puerta de diligencia y ninguna presentación a un entidad financiadora debería precederla.
 
 | Rol | Quién lo ocuparía (propuesto, sin confirmar) | Qué decide / qué no puede hacer |
 |---|---|---|
@@ -102,7 +102,7 @@ La gobernanza siguiente es un **diseño propuesto, no un acuerdo**. Hoy no const
 | Verificación y auditoría | Evaluador independiente y auditor externo, contratados por la agencia fiduciaria | Verifican resultados e indicadores; auditan cuentas; publican informes |
 | Mecanismo de quejas | Canal presencial y en papel en las comunidades + canal digital, con registro, plazos de respuesta y prohibición de represalias | Recibe quejas de cualquier persona afectada, también fuera de línea |
 
-Tres reglas de diseño protegen al financista y a las comunidades: **nadie controla todo** (quien ejecuta no verifica, quien verifica no ejecuta, quien recibe fondos no se audita a sí mismo); **todo compromiso se firma antes de anunciarse** (sin logos de fondos ni socios en la portada hasta que exista acuerdo); y **la salida se diseña al inicio** (cada activo, dato y partida recurrente tiene un dueño institucional nombrado para el día después del grant).
+Tres reglas de diseño protegen al entidad financiadora y a las comunidades: **nadie controla todo** (quien ejecuta no verifica, quien verifica no ejecuta, quien recibe fondos no se audita a sí mismo); **todo compromiso se firma antes de anunciarse** (sin logos de fondos ni socios en la portada hasta que exista acuerdo); y **la salida se diseña al inicio** (cada activo, dato y partida recurrente tiene un dueño institucional nombrado para el día después del grant).
 
 ## 10. Beneficiarios y participación
 
@@ -135,7 +135,7 @@ Beneficiarios directos: guardaparques y técnicos de la administración territor
 
 Método presupuestario (supuestos marcados). El rango bajo/alto **no es el mismo proyecto con dos precios: es alcance distinto** —menos sitios, menos equipos, menos cobertura— con costes fijos repartidos entre menos unidades, por lo que el escenario bajo suele ser más caro por unidad de impacto y así se declara. Personal a escala intermedia de proyecto (*estimación* a validar con la agencia y la contraparte): coordinador USD 1.200–2.000/mes, especialista USD 900–1.500, técnico de campo USD 400–800, estipendio comunitario USD 100–300, consultor internacional USD 500–900/día solo donde no haya capacidad local. Equipos con **factor de puesta en sitio de +35–70 %** sobre precio de lista (*estimación*): flete, seguro, despacho, transporte interno a comunidades dispersas, instalación en ambiente salino, calibración y 10–15 % de repuestos. Administración 5–7 % y contingencia 4–6 %. **No están incluidas** las comisiones de agencia (GEF 9,5 %; GEF Small Grants 4 %; Adaptation Fund 8,5 % + 9,5 %), que se añaden encima según la ruta. El cofinanciamiento cubano plausible es en especie y en CUP (tiempo de personal ya empleado, locales, embarcaciones, datos existentes); debe valorarse con la escala salarial real de cada institución, declarar el tipo de cambio usado —al oficial vale unas 4,4 veces más en USD que al informal reportado— y titularse con el criterio conservador. **Nada de ese cofinanciamiento consta comprometido**: son rangos para negociar, no cartas firmadas.
 
-### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+### 11.1 Asignación presupuestaria detallada: presupuesto por subpartida (escenarios bajo y alto)
 
 La Ciénaga de Zapata —sitio Ramsar y Reserva de la Biosfera— no puede gestionarse ni financiarse bien con capas dispersas, incompatibles y sin responsable de actualización: cada decisión sobre manglar, agua, senderos o comunidades paga de nuevo el levantamiento inicial y nadie puede demostrar qué cambió. Este proyecto convierte ese gasto repetido en un activo común y auditable: un mapa único, offline y gobernado, sobre el que los demás proyectos de la cartera apoyan sus datos. La tabla siguiente abre el presupuesto hasta la subpartida para que quien financia pueda comprobar, antes de comprometer un centavo, qué compra exactamente cada importe y con qué evidencia se demostrará después.
 
@@ -172,20 +172,20 @@ La Ciénaga de Zapata —sitio Ramsar y Reserva de la Biosfera— no puede gesti
 | Administración | Gestión del grant y contabilidad: libro completo de gastos por subpartida con código único | 5.314,68 | 10.334,10 | Libro de gastos conciliado con banco y facturas |
 | Administración | Contratación y compras con cotizaciones competitivas según el umbral acordado | 2.932,02 | 5.701,15 | Expedientes de compra con cotizaciones comparadas |
 | Administración | Oficina, comunicaciones y costes bancarios del proyecto | 2.317,14 | 4.505,55 | Facturas y extractos bancarios |
-| Administración | Informes al financista y data room de diligencia actualizado | 2.036,16 | 3.959,20 | Informes entregados y registro de acceso al data room |
-| Contingencia | Reserva para variación de precios y flete de tabletas y puntos de sincronización | 4.774,68 | 7.736,75 | Solo se gasta con aprobación escrita del financista; factura y cotización comparada |
+| Administración | Informes al entidad financiadora y data room de diligencia actualizado | 2.036,16 | 3.959,20 | Informes entregados y registro de acceso al data room |
+| Contingencia | Reserva para variación de precios y flete de tabletas y puntos de sincronización | 4.774,68 | 7.736,75 | Solo se gasta con aprobación escrita del entidad financiadora; factura y cotización comparada |
 | Contingencia | Reserva de reposición de equipos dañados por salinidad o apagones | 3.583,44 | 5.806,50 | Acta de daño, nº de serie retirado y del sustituto |
 | Contingencia | Reserva para extender la validación de campo si una capa exige una segunda visita | 2.441,88 | 3.956,75 | Informe que justifica la visita y aprobación escrita previa |
 | **Total** |  | **180.000,00** | **350.000,00** |  |
 
 - Las cifras de esta tabla son *supuesto* de nota conceptual, al centavo para que la suma sea comprobable, no cotizaciones: antes de desembolsar cada tramo se presenta la cotización final de las subpartidas que ese tramo financia, y cualquier diferencia se explica por escrito.
-- La comisión de la agencia fiduciaria, si la ruta la exige, va fuera de este presupuesto y se declara aparte; no se descuenta de ninguna subpartida sin aprobación escrita del financista.
-- La contingencia solo se usa con aprobación escrita previa del financista, subpartida a subpartida, con la evidencia indicada en la tabla. El saldo no gastado se devuelve al financista o se reasigna solo con su aprobación escrita; nunca se absorbe en silencio.
+- La comisión de la agencia fiduciaria, si la ruta la exige, va fuera de este presupuesto y se declara aparte; no se descuenta de ninguna subpartida sin aprobación escrita del entidad financiadora.
+- La contingencia solo se usa con aprobación escrita previa del entidad financiadora, subpartida a subpartida, con la evidencia indicada en la tabla. El saldo no gastado se devuelve al entidad financiadora o se reasigna solo con su aprobación escrita; nunca se absorbe en silencio.
 - Cada gasto se registra en un libro único con código único, fecha, proveedor, factura o recibo, contrato u orden, prueba de pago, tipo de cambio aplicado si el gasto es en CUP u otra moneda, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Sin ese registro completo, el gasto no se reconoce como ejecutado.
-- Las compras se hacen con cotizaciones competitivas según un umbral que se acuerda por escrito con el financista antes del primer desembolso (número de cotizaciones por importe, excepciones justificadas y publicación de adjudicaciones en el tablero).
+- Las compras se hacen con cotizaciones competitivas según un umbral que se acuerda por escrito con el entidad financiadora antes del primer desembolso (número de cotizaciones por importe, excepciones justificadas y publicación de adjudicaciones en el tablero).
 - La contraparte, el verificador independiente y el auditor citados en este documento son siempre «propuesto, no confirmado» hasta que exista acuerdo firmado; ningún socio ni compromiso se da por hecho en esta tabla.
 
-### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+### 11.2 Desembolsos por hitos y seguimiento cercano del entidad financiadora
 
 El dinero no se entrega por adelantado ni contra promesas: se desembolsa en cinco tramos, cada uno liberado solo cuando el hito anterior está verificado con la evidencia indicada. Sin hito verificado no hay siguiente tramo.
 
@@ -201,13 +201,13 @@ El dinero no se entrega por adelantado ni contra promesas: se desembolsa en cinc
 **Plan de seguimiento cercano.**
 
 - **Tablero público mensual:** presupuesto frente a ejecutado por subpartida (agregados), semáforo de hitos de los cinco tramos, KPIs del proyecto (capas validadas y publicadas con metadatos; actores institucionales/comunitarios activos mensuales; latencia de actualización de alertas/reportes validados; decisiones de manejo que citan datos del geoportal; e incidentes de exposición de datos sensibles (meta: cero)) y documentos/fotografías de avance, con la privacidad y los datos sensibles protegidos: las ubicaciones sensibles de especies e infraestructura nunca se publican con precisión: el público ve agregados y coordenadas difusas, y el acceso a capas restringidas queda registrado por rol.
-- **Informe mensual breve al financista** (máximo dos páginas más el libro de gastos del mes): qué se gastó por subpartida, qué hito avanzó, qué se desvió y qué decisión se necesita. **Llamada trimestral** de revisión con acta y acuerdos.
-- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas): el verificador/auditor propuesto, no confirmado, contrasta hitos, KPIs y una muestra de gastos contra facturas, activos y resultados en campo, y su informe se entrega al financista y se publica en versión agregada.
-- **Visita de medio término y visita de cierre propuestas** para el financista o su verificador propuesto, más un **recorrido virtual mensual** (vídeo en directo o grabado con fecha) por los sitios y equipos financiados, para ver el avance sin depender solo de informes.
-- **Libro completo visible:** el financista ve el libro completo de gastos con sus evidencias, con las únicas redacciones de privacidad y seguridad necesarias (datos personales, coordenadas sensibles); el público ve los mismos importes agregados por subpartida en el tablero mensual. No hay una contabilidad para el financista y otra para el público: hay un solo libro, con dos niveles de detalle.
+- **Informe mensual breve al entidad financiadora** (máximo dos páginas más el libro de gastos del mes): qué se gastó por subpartida, qué hito avanzó, qué se desvió y qué decisión se necesita. **Llamada trimestral** de revisión con acta y acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas): el verificador/auditor propuesto, no confirmado, contrasta hitos, KPIs y una muestra de gastos contra facturas, activos y resultados en campo, y su informe se entrega al entidad financiadora y se publica en versión agregada.
+- **Visita de medio término y visita de cierre propuestas** para el entidad financiadora o su verificador propuesto, más un **recorrido virtual mensual** (vídeo en directo o grabado con fecha) por los sitios y equipos financiados, para ver el avance sin depender solo de informes.
+- **Libro completo visible:** el entidad financiadora ve el libro completo de gastos con sus evidencias, con las únicas redacciones de privacidad y seguridad necesarias (datos personales, coordenadas sensibles); el público ve los mismos importes agregados por subpartida en el tablero mensual. No hay una contabilidad para el entidad financiadora y otra para el público: hay un solo libro, con dos niveles de detalle.
 
-- **Alertas de desviación, con umbrales claros y aviso sin esperar al informe mensual:** desviación superior al 10 % en una subpartida frente a lo presupuestado para el periodo; retraso superior a 30 días en un hito; KPI por debajo del 80 % de la meta del periodo; y cualquier incidente de salvaguardas o privacidad, avisado al financista en un máximo de 72 horas desde su detección.
-- **Si un hito no se cumple:** el siguiente desembolso se pausa automáticamente —sin hito verificado no hay siguiente tramo—; en 15 días se presenta un plan de corrección con causa, coste y nueva fecha; cualquier reasignación entre subpartidas o tramos exige aprobación escrita previa del financista; y si el plan no corrige el incumplimiento, se procede a un cierre ordenado: se protegen los activos y datos ya creados, se audita lo gastado y se devuelve el saldo no gastado.
+- **Alertas de desviación, con umbrales claros y aviso sin esperar al informe mensual:** desviación superior al 10 % en una subpartida frente a lo presupuestado para el periodo; retraso superior a 30 días en un hito; KPI por debajo del 80 % de la meta del periodo; y cualquier incidente de salvaguardas o privacidad, avisado al entidad financiadora en un máximo de 72 horas desde su detección.
+- **Si un hito no se cumple:** el siguiente desembolso se pausa automáticamente —sin hito verificado no hay siguiente tramo—; en 15 días se presenta un plan de corrección con causa, coste y nueva fecha; cualquier reasignación entre subpartidas o tramos exige aprobación escrita previa del entidad financiadora; y si el plan no corrige el incumplimiento, se procede a un cierre ordenado: se protegen los activos y datos ya creados, se audita lo gastado y se devuelve el saldo no gastado.
 
 ## 12. Sostenibilidad e ingresos
 
@@ -215,7 +215,7 @@ Es infraestructura pública y se financia como tal: grant inicial y operación p
 
 ## 13. Monitoreo, evaluación y KPIs
 
-Monitoreo trimestral con tablero público de agregados, informe semestral al financista, evaluación independiente de cierre y registro de decisiones. Las metas siguientes son de propuesta y se fijan definitivamente con la contraparte tras la línea base de la fase 0; ninguna se presenta como resultado ya observado.
+Monitoreo trimestral con tablero público de agregados, informe semestral al entidad financiadora, evaluación independiente de cierre y registro de decisiones. Las metas siguientes son de propuesta y se fijan definitivamente con la contraparte tras la línea base de la fase 0; ninguna se presenta como resultado ya observado.
 
 | Indicador | Línea base | Meta (propuesta) | Verificación |
 |---|---|---|---|
@@ -251,9 +251,9 @@ Este proyecto se guía en plataformas de datos ambientales que sí obtuvieron fi
 | Ecovalor, Cuba (GEF USD 9.580.653 + Gobierno USD 37,8 M) | Valoración económica de servicios ecosistémicos, incluido turismo en Zapata, con ordenamiento ambiental municipal en la Ciénaga. | Aprovechar datos y ordenamiento ya financiados en vez de re-levantarlos; la fase 0 inventaría qué capas de Ecovalor/SNAP pueden reutilizarse con crédito. | Ecovalor fue un programa nacional de valoración; este proyecto es la infraestructura que mantiene vivos esos datos. |
 | PROCARIBE+ (GEF regional ~USD 15,43 M) | Gestión de áreas marinas protegidas del Caribe; prevé inventario de carbono azul en el Parque Nacional Ciénaga de Zapata. | Posicionarse como componente de datos/MRV de un programa ya financiado, con indicadores compatibles, en vez de competir por la escasa asignación nacional GEF-9. | PROCARIBE+ decide sus componentes; la propuesta debe llegar como oferta técnica a través de la contraparte, no como proyecto rival. |
 
-## 17. Pedido al financista
+## 17. Propuesta de participación financiera
 
-Se pide al financista: (1) grant de USD 180.000 (alcance bajo) a USD 350.000 (alto) en 9 meses, con desembolso por hitos —gobernanza de datos firmada, v0 a 90 días, validación de campo, traspaso evaluado—; (2) aceptar que la comisión de agencia se añade según la ruta; (3) financiar la evaluación independiente de cierre como parte del grant, no como extra; y (4) condicionar cualquier escala a dos pruebas: uso real medido y recurrente firmado por la institución ancla. Escenarios si el grant es parcial (sobre el punto medio de USD 265.000): 50 % ≈ USD 132.500 compra la v0 completa en menos capas —menos cosas completas, no todo a medias—; 75 % ≈ USD 198.750 cubre el escenario bajo con validación de campo reforzada; 100 % permite elegir alcance bajo sólido o alto con API y SMS.
+Se pide al entidad financiadora: (1) grant de USD 180.000 (alcance bajo) a USD 350.000 (alto) en 9 meses, con desembolso por hitos —gobernanza de datos firmada, v0 a 90 días, validación de campo, traspaso evaluado—; (2) aceptar que la comisión de agencia se añade según la ruta; (3) financiar la evaluación independiente de cierre como parte del grant, no como extra; y (4) condicionar cualquier escala a dos pruebas: uso real medido y recurrente firmado por la institución ancla. Escenarios si el grant es parcial (sobre el punto medio de USD 265.000): 50 % ≈ USD 132.500 compra la v0 completa en menos capas —menos cosas completas, no todo a medias—; 75 % ≈ USD 198.750 cubre el escenario bajo con validación de campo reforzada; 100 % permite elegir alcance bajo sólido o alto con API y SMS.
 
 ## Anexos
 
@@ -272,7 +272,7 @@ Se pide al financista: (1) grant de USD 180.000 (alcance bajo) a USD 350.000 (al
 - Cofinanciamiento 20–35 % en especie: rango plausible para negociar, sin compromiso firmado.
 - Coste por unidad: USD 0,40–0,77 por ha Ramsar con capas disponibles (solo orden de magnitud); más defendible: USD 15.000–17.500 por actor activo y USD 18.000–25.000 por capa validada y mantenida.
 - Población y turismo recientes no verificados; no se usan como denominadores de impacto.
-- Ningún socio, aval, cofinanciamiento ni financista citado está confirmado; toda institución es ruta propuesta.
+- Ningún socio, aval, cofinanciamiento ni entidad financiadora citado está confirmado; toda institución es ruta propuesta.
 
 ### Anexo C. Data room para diligencia
 
@@ -287,6 +287,6 @@ Se pide al financista: (1) grant de USD 180.000 (alcance bajo) a USD 350.000 (al
 - GEF, base de proyectos (Cuba; Ecovalor; PROCARIBE+): https://www.thegef.org/projects-operations/database
 - PROCARIBE+, áreas marinas protegidas en Cuba: https://www.procaribeplus.org/es/pages/marine-protected-areas-cuba
 - Vida Manglar (Colombia): https://www.conservation.org/projects/vida-manglar-carbon-project
-- Estudio base de esta cartera: `ESTUDIO-FINANCISTAS-2026-12-18.md` y matriz de contraparte, permisos y presupuesto `CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md` (18-12-2026), de donde proceden presupuestos, permisos y rutas citados.
+- Estudio base de esta cartera: `ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md` y matriz de contraparte, permisos y presupuesto `CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md` (18-12-2026), de donde proceden presupuestos, permisos y rutas citados.
 
 Límites declarados: población y turismo recientes no verificados; plan de manejo y capacidad de carga vigentes no constan en fuentes abiertas consultadas; titulares institucionales vigentes no verificados (se citan cargos, no personas); próxima convocatoria GEF Small Grants no consta. Todo ello debe verificarse con la contraparte antes de presentar.

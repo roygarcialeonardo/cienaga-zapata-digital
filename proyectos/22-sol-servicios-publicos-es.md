@@ -2,7 +2,7 @@
 
 | Campo | Detalle |
 |---|---|
-| Estado | Concepto financiable en preparación (Prioridad 3 de la cartera). Ningún socio, contraparte ni financista consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
+| Estado | Concepto financiable en preparación (Eje III de la cartera). Ningún socio, contraparte ni entidad financiadora consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
 | Sector | Energía renovable / servicios públicos / agua (Línea 4 EDM) |
 | Plazo | 15 meses |
 | Presupuesto grant (sin comisión de agencia) | USD 250.000–550.000 |
@@ -11,7 +11,7 @@
 | Cofinanciamiento plausible, no comprometido | 20–35 % del grant en especie/CUP: USD 50.000–87.500 (bajo) / USD 110.000–192.500 (alto) |
 | Recurrente año 2+ estimado | USD 15.000–35.000/año (mantenimiento, fondo de baterías e inversores, monitoreo) |
 | Rutas de financiamiento propuestas | UE / cooperación bilateral en energía · GCF vía entidad acreditada (componente de resiliencia) · GEF Small Grants (instalaciones comunitarias) · FORMER-type bilateral de formación+instalación |
-| Fecha / base | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado; aprobación formal por verificar) · ESTUDIO-FINANCISTAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md |
+| Fecha / base | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado; aprobación formal por verificar) · ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md |
 
 ## 1. Resumen ejecutivo
 
@@ -106,9 +106,9 @@ Suma verificada: las nueve partidas suman exactamente el rango publicado. USD 41
 
 Cofinanciamiento: 20–35 % plausible en especie/CUP (personal ya empleado, locales, vehículos/embarcaciones, datos existentes, tiempo comunitario valorado con método), sin compromiso firmado que conste. No prometer efectivo en divisas de la contraparte sin carta.
 
-### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+### 11.1 Asignación presupuestaria detallada: presupuesto por subpartida (escenarios bajo y alto)
 
-La EDM constata experiencias aisladas de paneles en comunidades remotas sin política integral que articule energía, vivienda, producción y movilidad, y se propone instalar fotovoltaica en 10 instalaciones públicas a corto plazo y paneles en escuelas, consultorios y centros comunitarios. Cada centavo se desglosa aquí por subpartida con su evidencia, para que el financista pueda seguir el gasto de la factura al pago y el resultado de la evidencia al tablero, sin tener que creerlo de palabra.
+La EDM constata experiencias aisladas de paneles en comunidades remotas sin política integral que articule energía, vivienda, producción y movilidad, y se propone instalar fotovoltaica en 10 instalaciones públicas a corto plazo y paneles en escuelas, consultorios y centros comunitarios. Asignación presupuestaria detallada se desglosa aquí por subpartida con su evidencia, para que el entidad financiadora pueda seguir el gasto de la factura al pago y el resultado de la evidencia al tablero, sin tener que creerlo de palabra.
 
 La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de este proyecto. Los importes, al centavo, suman exactamente cada partida y el total bajo y alto ya publicados; no se añade ni se quita un centavo del presupuesto aprobado en la sección 11.
 
@@ -145,7 +145,7 @@ La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de e
 | Administración (PMC ejecutor) | Contabilidad, contratos, nómina y libro de gastos | 4.375,00 | 4.950,00 | Libro de gastos y conciliaciones |
 | Administración (PMC ejecutor) | Oficina, comunicaciones y gastos bancarios | 3.250,00 | 5.775,00 | Facturas y estados bancarios |
 | Administración (PMC ejecutor) | Compras, cotizaciones e inventario con n.º de serie | 2.625,00 | 7.150,00 | Expedientes de compra e inventario firmado |
-| Administración (PMC ejecutor) | Informes al financista, tablero y archivo de evidencias | 2.250,00 | 9.625,00 | Informes enviados y registro de publicación |
+| Administración (PMC ejecutor) | Informes al entidad financiadora, tablero y archivo de evidencias | 2.250,00 | 9.625,00 | Informes enviados y registro de publicación |
 | Contingencia | Reserva para repuesto crítico no previsto (inversor/controlador) | 3.200,00 | 4.180,00 | Acta de avería y aprobación escrita previa |
 | Contingencia | Reserva para transporte de equipos más caro de lo supuesto | 2.700,00 | 4.840,00 | Hojas de ruta y aprobación escrita |
 | Contingencia | Reserva para batería dañada en garantía no cubierta | 2.200,00 | 5.940,00 | Informe técnico y aprobación escrita |
@@ -156,13 +156,13 @@ Notas de control del gasto:
 
 - Cifras *supuesto* de nota conceptual, no cotización: antes de desembolsar cada tramo se presenta la cotización final por subpartida y, si difiere, se ajusta el alcance o se pide aprobación escrita; nunca se gasta por encima de lo aprobado sin esa aprobación.
 - La comisión de agencia/fiduciaria queda fuera de estas cifras y se añade encima según la ruta de financiamiento que se acuerde; no está escondida en ninguna subpartida.
-- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del financista y con la evidencia indicada en la tabla.
-- El saldo no gastado al cierre se devuelve al financista o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
-- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el financista puede revisar.
-- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el financista antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
+- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del entidad financiadora y con la evidencia indicada en la tabla.
+- El saldo no gastado al cierre se devuelve al entidad financiadora o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
+- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el entidad financiadora puede revisar.
+- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el entidad financiadora antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
 - Contraparte, verificador independiente y auditor se citan siempre como propuestos, no confirmados: ningún socio ni compromiso se da por hecho en estas cifras.
 
-### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+### 11.2 Desembolsos por hitos y seguimiento cercano del entidad financiadora
 
 El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales del proyecto. El primer tramo se libera contra el acuerdo firmado y el plan de la Fase 0 aprobado; cada tramo siguiente solo se libera cuando el hito de la fase anterior está verificado con la evidencia de la tabla, y el último tramo queda retenido contra el cierre verificado. Sin hito verificado no hay siguiente tramo.
 
@@ -175,16 +175,16 @@ El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tr
 | Tramo 5 — Cierre | Cierre verificado: evaluación de autonomía real y averías, plan de reposición de baterías, inventario firmado y saldo devuelto o reasignado con aprobación escrita. | Evaluación final, acta de traspaso y conciliación final | 10,00 % | 25.000,00 | 55.000,00 |
 | **Total** |  |  | **100,00 %** | **250.000,00** | **550.000,00** |
 
-Plan de seguimiento cercano del financista:
+Plan de seguimiento cercano del entidad financiadora:
 
 - **Tablero público de seguimiento, actualizado mensualmente:** presupuesto frente a ejecutado por cada subpartida de la sección 11.1, semáforo de hitos de los cinco tramos, KPIs del proyecto (instalaciones recepcionadas (6/12), kWh generados por instalación, horas de respaldo reales, técnicos formados (12/30) y averías resueltas en ≤15 días (meta ≥80 %)) y documentos y fotos de evidencia, con la privacidad protegida y los datos sensibles (datos personales de alumnado/pacientes y detalles de seguridad de instalaciones) fuera del tablero público o agregados.
-- **Informe mensual breve al financista:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
-- **Llamada trimestral** con el financista para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
-- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el financista), con informes compartidos íntegros con el financista.
+- **Informe mensual breve al entidad financiadora:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
+- **Llamada trimestral** con el entidad financiadora para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el entidad financiadora), con informes compartidos íntegros con el entidad financiadora.
 - **Visita de medio término y visita de cierre propuestas** (una visita a una escuela/consultorio con sistema operando y al bombeo solar, con medición de autonomía en vivo), más un **recorrido virtual mensual** por el tablero y la evidencia del mes para quien no pueda viajar.
-- **Libro completo de gastos visible para el financista**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
-- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al financista en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
-- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
+- **Libro completo de gastos visible para el entidad financiadora**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al entidad financiadora en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del entidad financiadora y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
 
 ## 12. Sostenibilidad e ingresos
 
@@ -200,7 +200,7 @@ Recurrente USD 15.000–35.000/año: mantenimiento preventivo/correctivo, fondo 
 | Técnicos locales formados y con mantenimiento contratado | No consta | 12 / 30, desagregado por sexo | Registro de formación y contratos | Trimestral |
 | Averías resueltas en ≤15 días con repuesto disponible | No consta | ≥80 % [Meta] | Registro de averías | Trimestral |
 
-Tablero público agregado trimestral y reporte al financista según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
+Tablero público agregado trimestral y reporte al entidad financiadora según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
 
 ## 14. Riesgos y salvaguardas
 
@@ -227,10 +227,10 @@ Este proyecto se guía en los proyectos aprobados/financiados más parecidos a e
 | Referencia aprobada/financiada | Financiamiento/estado citado | Similitud con este proyecto | Lección adaptada aquí | Qué no se traslada / diferencia | Fuente |
 |---|---|---|---|---|---|
 | FORMER / Liderazgo de mujeres en energía renovable, Holguín, Cuba | Global Affairs Canada, contribución máxima CAD 7 millones, 2020–2026; a marzo de 2025: 72 sistemas solares en 13 comunidades, 87 calentadores solares en instalaciones médicas/cuidado y 155 estudiantes formados (100 mujeres), según perfil oficial | Instalación + formación vocacional + género con conteo separado de sistemas, hogares e instalaciones | Contar por separado instalaciones, kWh, técnicos y mujeres; formar instalando sistemas reales de este proyecto | Es Holguín: precedente de método en Cuba, no compromiso para Zapata ni escala trasladable | https://w05.international.gc.ca/projectbrowser-banqueprojets/project-projet/details/P005464001?Lang=eng |
-| Campamento 7, Cienfuegos, Cuba (fase inicial) | Fondo Canadiense para Iniciativas Locales C$100.000 para primera fase según fuente secundaria; 4 sistemas para 24 familias, diseño para 23 edificios/138 familias | Propiedad de residentes, formación en mantenimiento y autonomía honesta de ~4 horas para necesidades básicas | Publicar horas reales de respaldo por instalación y formar al titular/residentes en gestión básica | Fuente secundaria y proyecto en curso: verificar antes de citar ante un financista; no consta resultado final | https://www.redimin.com/resources/cuba-s-campamento-7-solar-microgrids-face-a-48-hour-outage-test/ |
+| Campamento 7, Cienfuegos, Cuba (fase inicial) | Fondo Canadiense para Iniciativas Locales C$100.000 para primera fase según fuente secundaria; 4 sistemas para 24 familias, diseño para 23 edificios/138 familias | Propiedad de residentes, formación en mantenimiento y autonomía honesta de ~4 horas para necesidades básicas | Publicar horas reales de respaldo por instalación y formar al titular/residentes en gestión básica | Fuente secundaria y proyecto en curso: verificar antes de citar ante un entidad financiadora; no consta resultado final | https://www.redimin.com/resources/cuba-s-campamento-7-solar-microgrids-face-a-48-hour-outage-test/ |
 | Mi Costa, Cuba (arquitectura de financiamiento) | GCF USD 23,9 millones + USD 20,3 millones nacionales; AMA/CITMA ejecutor, PNUD agencia | Cofinanciamiento nacional grande y recurrente institucional como condición de resultados | Sin recurrente firmado (fondo de baterías) no escalar instalaciones, aunque haya paneles donados | Adaptación costera, no energía: referencia de gobernanza/recurrente, no de tecnología | https://www.greenclimate.fund/portfolio/projects/fp157 |
 
-## 17. Pedido al financista
+## 17. Propuesta de participación financiera
 
 Financiar auditoría, 6 instalaciones y 12 técnicos (USD 250.000), con escala a USD 550.000 y 12 instalaciones solo tras autonomía real publicada, averías resueltas con repuestos y fondo de baterías firmado. Pedido al titular de cada instalación: autorización, cargas críticas firmadas y compromiso de recurrente antes del montaje.
 
@@ -253,7 +253,7 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [Supuesto] Cofinanciamiento en especie/CUP se valora con método explícito y tipo de cambio declarado; no consta compromiso.
 - [Supuesto] Recurrente año 2+ lo firma quien se indica o el alcance se reduce a piloto.
 - [Supuesto] Conectividad/apagones obligan a offline-first con SMS/radio; no se asume internet continuo.
-- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con financista no estadounidense.
+- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con entidad financiadora no estadounidense.
 - [Supuesto] Las metas marcadas como meta/supuesto no son resultados ni línea base; se miden en los primeros 90 días.
 - [Límite] No constan: contraparte firmada, responsable legal, población/visitación actuales, aprobación formal de la EDM 2026–2030 v2, plan de manejo vigente verificado ni próxima convocatoria aplicable.
 
@@ -270,4 +270,4 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [ ] Equipo, CV y responsable legal [por definir]
 - [ ] Q&A de diligencia con respuestas fechadas
 
-Fuentes base del documento: Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado), estudios de financistas y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada y fuentes de la sección comparativa. Ningún logo de financista se usa como respaldo.
+Fuentes base del documento: Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado), estudios de entidades financiadoras y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada y fuentes de la sección comparativa. Ningún logo de entidad financiadora se usa como respaldo.

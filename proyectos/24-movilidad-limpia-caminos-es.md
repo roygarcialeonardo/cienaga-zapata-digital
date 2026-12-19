@@ -2,7 +2,7 @@
 
 | Campo | Detalle |
 |---|---|
-| Estado | Concepto financiable en preparación (Prioridad 3 de la cartera). Ningún socio, contraparte ni financista consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
+| Estado | Concepto financiable en preparación (Eje III de la cartera). Ningún socio, contraparte ni entidad financiadora consta confirmado; no se ha contactado a nadie para este documento. Toda institución citada es ruta propuesta a verificar. Cifras de coste: presupuesto de nota conceptual con supuestos marcados, no cotización. |
 | Sector | Movilidad sostenible / hábitat y acceso (Líneas 4 y 6 EDM) |
 | Plazo | 18 meses |
 | Presupuesto grant (sin comisión de agencia) | USD 300.000–700.000 |
@@ -11,7 +11,7 @@
 | Cofinanciamiento plausible, no comprometido | 20–35 % del grant en especie/CUP: USD 60.000–105.000 (bajo) / USD 140.000–245.000 (alto) |
 | Recurrente año 2+ estimado | USD 25.000–60.000/año (taller, repuestos, operador de ruta, mantenimiento de puntos críticos) |
 | Rutas de financiamiento propuestas | GEF vía PNUD (movilidad baja en carbono, precedente Neomovilidad) · UE / cooperación bilateral en movilidad y hábitat · GCF vía entidad acreditada (componente) · GEF Small Grants (bicicletas comunitarias) |
-| Fecha / base | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado; aprobación formal por verificar) · ESTUDIO-FINANCISTAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md |
+| Fecha / base | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado; aprobación formal por verificar) · ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md |
 
 ## 1. Resumen ejecutivo
 
@@ -106,9 +106,9 @@ Suma verificada: las nueve partidas suman exactamente el rango publicado. USD 2.
 
 Cofinanciamiento: 20–35 % plausible en especie/CUP (personal ya empleado, locales, vehículos/embarcaciones, datos existentes, tiempo comunitario valorado con método), sin compromiso firmado que conste. No prometer efectivo en divisas de la contraparte sin carta.
 
-### 11.1 Cada centavo: presupuesto por subpartida (escenarios bajo y alto)
+### 11.1 Asignación presupuestaria detallada: presupuesto por subpartida (escenarios bajo y alto)
 
-La EDM diagnostica insuficiente transporte público y acceso a la movilidad sostenible y viales en mal estado, y propone movilidad baja en carbono articulada con renovables (Línea 4), movilidad sostenible y accesibilidad (Línea 6) y mejora de viales y transporte público. Cada centavo se desglosa aquí por subpartida con su evidencia, para que el financista pueda seguir el gasto de la factura al pago y el resultado de la evidencia al tablero, sin tener que creerlo de palabra.
+La EDM diagnostica insuficiente transporte público y acceso a la movilidad sostenible y viales en mal estado, y propone movilidad baja en carbono articulada con renovables (Línea 4), movilidad sostenible y accesibilidad (Línea 6) y mejora de viales y transporte público. Asignación presupuestaria detallada se desglosa aquí por subpartida con su evidencia, para que el entidad financiadora pueda seguir el gasto de la factura al pago y el resultado de la evidencia al tablero, sin tener que creerlo de palabra.
 
 La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de este proyecto. Los importes, al centavo, suman exactamente cada partida y el total bajo y alto ya publicados; no se añade ni se quita un centavo del presupuesto aprobado en la sección 11.
 
@@ -145,7 +145,7 @@ La tabla desglosa las nueve partidas ya publicadas en subpartidas concretas de e
 | Administración (PMC ejecutor) | Contabilidad, contratos, nómina y libro de gastos | 5.250,00 | 6.300,00 | Libro de gastos y conciliaciones |
 | Administración (PMC ejecutor) | Oficina, comunicaciones y gastos bancarios | 3.900,00 | 7.350,00 | Facturas y estados bancarios |
 | Administración (PMC ejecutor) | Compras, cotizaciones e inventario con n.º de serie | 3.150,00 | 9.100,00 | Expedientes de compra e inventario firmado |
-| Administración (PMC ejecutor) | Informes al financista, tablero y archivo de evidencias | 2.700,00 | 12.250,00 | Informes enviados y registro de publicación |
+| Administración (PMC ejecutor) | Informes al entidad financiadora, tablero y archivo de evidencias | 2.700,00 | 12.250,00 | Informes enviados y registro de publicación |
 | Contingencia | Reserva para repuestos de bicicleta de alta rotación | 4.800,00 | 6.650,00 | Inventario de repuestos y aprobación escrita previa |
 | Contingencia | Reserva para punto crítico más caro de lo inspeccionado | 4.050,00 | 7.700,00 | Inspección y aprobación escrita |
 | Contingencia | Reserva para energía/operación de ruta ante desvío de demanda | 3.300,00 | 9.450,00 | Registro de ruta y aprobación escrita |
@@ -156,13 +156,13 @@ Notas de control del gasto:
 
 - Cifras *supuesto* de nota conceptual, no cotización: antes de desembolsar cada tramo se presenta la cotización final por subpartida y, si difiere, se ajusta el alcance o se pide aprobación escrita; nunca se gasta por encima de lo aprobado sin esa aprobación.
 - La comisión de agencia/fiduciaria queda fuera de estas cifras y se añade encima según la ruta de financiamiento que se acuerde; no está escondida en ninguna subpartida.
-- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del financista y con la evidencia indicada en la tabla.
-- El saldo no gastado al cierre se devuelve al financista o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
-- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el financista puede revisar.
-- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el financista antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
+- La contingencia no es una bolsa libre: solo se usa, subpartida a subpartida, con aprobación escrita previa del entidad financiadora y con la evidencia indicada en la tabla.
+- El saldo no gastado al cierre se devuelve al entidad financiadora o se reasigna únicamente con su aprobación escrita; no se absorbe en gasto corriente sin dejar rastro.
+- Cada gasto se registra con código único, fecha, proveedor, factura o recibo, contrato cuando aplique, prueba de pago, tipo de cambio aplicado si el gasto es en CUP, número de serie y ubicación de los activos comprados, y nombre de quién lo aprobó. Ese registro es el libro completo de gastos que el entidad financiadora puede revisar.
+- Las compras se hacen con cotizaciones competitivas según el umbral que se acuerde con el entidad financiadora antes del primer desembolso [umbral por acordar]; por encima de ese umbral se guardan las cotizaciones recibidas y el criterio de elección en el expediente de compra.
 - Contraparte, verificador independiente y auditor se citan siempre como propuestos, no confirmados: ningún socio ni compromiso se da por hecho en estas cifras.
 
-### 11.2 Desembolsos por hitos y seguimiento cercano del financista
+### 11.2 Desembolsos por hitos y seguimiento cercano del entidad financiadora
 
 El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tramos ligados a las fases reales del proyecto. El primer tramo se libera contra el acuerdo firmado y el plan de la Fase 0 aprobado; cada tramo siguiente solo se libera cuando el hito de la fase anterior está verificado con la evidencia de la tabla, y el último tramo queda retenido contra el cierre verificado. Sin hito verificado no hay siguiente tramo.
 
@@ -175,16 +175,16 @@ El dinero no se entrega de una vez ni contra promesas: se desembolsa en cinco tr
 | Tramo 5 — Cierre | Cierre verificado: evaluación de movilidad y coste por pasajero, inventario firmado y saldo devuelto o reasignado con aprobación escrita. | Evaluación final, acta de traspaso y conciliación final | 10,00 % | 30.000,00 | 70.000,00 |
 | **Total** |  |  | **100,00 %** | **300.000,00** | **700.000,00** |
 
-Plan de seguimiento cercano del financista:
+Plan de seguimiento cercano del entidad financiadora:
 
 - **Tablero público de seguimiento, actualizado mensualmente:** presupuesto frente a ejecutado por cada subpartida de la sección 11.1, semáforo de hitos de los cinco tramos, KPIs del proyecto (bicicletas activas (meta ≥80 % de 120/300), puntos críticos tratados (4/10), pasajeros y ocupación de ruta, coste por pasajero con subsidio explícito e incidentes en puntos tratados) y documentos y fotos de evidencia, con la privacidad protegida y los datos sensibles (datos personales de usuarios/asignatarios e incidentes con personas identificables) fuera del tablero público o agregados.
-- **Informe mensual breve al financista:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
-- **Llamada trimestral** con el financista para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
-- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el financista), con informes compartidos íntegros con el financista.
+- **Informe mensual breve al entidad financiadora:** gasto del mes por subpartida, hitos avanzados o retrasados, KPIs del periodo, riesgos y decisiones que necesitan su aprobación; sin informe no se pide el siguiente tramo.
+- **Llamada trimestral** con el entidad financiadora para revisar tablero, desviaciones y próximos hitos, con acta breve de acuerdos.
+- **Verificación independiente semestral y auditoría/evaluación de cierre** (propuestas, no confirmadas; verificador y auditor separados del ejecutor y por acordar con el entidad financiadora), con informes compartidos íntegros con el entidad financiadora.
 - **Visita de medio término y visita de cierre propuestas** (una visita al taller de bicicletas, a un punto crítico tratado y un viaje en la ruta piloto con el registro de pasajeros), más un **recorrido virtual mensual** por el tablero y la evidencia del mes para quien no pueda viajar.
-- **Libro completo de gastos visible para el financista**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
-- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al financista en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
-- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del financista y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
+- **Libro completo de gastos visible para el entidad financiadora**, con redacciones solo de privacidad y seguridad; el público ve los agregados por subpartida en el tablero, sin datos personales ni sensibles.
+- **Alertas de desviación con umbrales claros:** desviación mayor del 10 % en una subpartida, retraso mayor de 30 días en un hito, KPI por debajo del 80 % de la meta del periodo, e incidente de salvaguardas o privacidad avisado al entidad financiadora en 72 horas. Cada alerta llega con causa, impacto y propuesta de corrección, no solo con el dato.
+- **Si un hito no se cumple:** pausa automática del siguiente desembolso, plan de corrección presentado en 15 días, reasignación de fondos solo con aprobación escrita del entidad financiadora y, si no se corrige, cierre ordenado del proyecto con devolución del saldo no gastado y traspaso de lo ya comprado y documentado.
 
 ## 12. Sostenibilidad e ingresos
 
@@ -200,7 +200,7 @@ Recurrente USD 25.000–60.000/año: mecánicos y repuestos, operador de ruta (t
 | Coste por pasajero y subsidio explícito | No consta | Publicado trimestralmente | Libro de ruta y tarifa | Trimestral |
 | Incidentes viales en puntos tratados | No consta línea base | Registro desde Fase 0; meta tras línea base | Registro de incidentes | Trimestral |
 
-Tablero público agregado trimestral y reporte al financista según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
+Tablero público agregado trimestral y reporte al entidad financiadora según ruta; datos sensibles solo por rol. Evaluación intermedia como puerta de escala y evaluación final independiente. Ningún KPI de personas/visitantes se calcula con denominador no verificado.
 
 ## 14. Riesgos y salvaguardas
 
@@ -230,7 +230,7 @@ Este proyecto se guía en los proyectos aprobados/financiados más parecidos a e
 | Movilidad eléctrica en Jamaica (GEF 10289, PNUD) | GEF USD 1.784.862 + cofinanciamiento USD 11.474.500; piloto en campus UWI Mona con minibuses eléctricos, vehículos ligeros, scooters y bicicletas eléctricas | Política/normas + piloto demostrativo medido + currículo y formación técnica | Piloto medido antes de escalar y formación de mecánicos/operadores como parte del piloto, no como curso suelto | Campus universitario jamaicano y escala nacional: no trasladar cifras de emisión ni de demanda a Zapata | https://www.thegef.org/sites/default/files/documents/10289_Project_Document.pdf |
 | Movilidad eléctrica en Granada (GEF 10629, PNUMA) | GEF USD 1.050.917 + cofinanciamiento USD 6.138.793; aprobado 2022 | Introducción de movilidad eléctrica baja en carbono y resiliente en isla caribeña pequeña | Resiliencia (carga, repuestos, clima) como criterio de diseño en territorio costero vulnerable | País insular con red y mercado distintos; Cuba no accede a ese proyecto: es modelo, no vía | http://www.thegef.org/projects-operations/projects/10629 |
 
-## 17. Pedido al financista
+## 17. Propuesta de participación financiera
 
 Financiar diagnóstico, 120 bicicletas con taller, 4 puntos críticos y 1 ruta piloto (USD 300.000), con escala a USD 700.000 solo tras uso activo verificado, ocupación/coste por pasajero publicados y recurrente de taller/operador firmado. Pedido a la autoridad vial/transporte: autorización de puntos y ruta con tarifa/subsidio explícitos antes de comprar.
 
@@ -253,7 +253,7 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [Supuesto] Cofinanciamiento en especie/CUP se valora con método explícito y tipo de cambio declarado; no consta compromiso.
 - [Supuesto] Recurrente año 2+ lo firma quien se indica o el alcance se reduce a piloto.
 - [Supuesto] Conectividad/apagones obligan a offline-first con SMS/radio; no se asume internet continuo.
-- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con financista no estadounidense.
+- [Supuesto] Si hay nexo con EE. UU. en dinero, equipos, plataforma o personas, dictamen OFAC previo; bancos corresponsales en USD pueden bloquear aun con entidad financiadora no estadounidense.
 - [Supuesto] Las metas marcadas como meta/supuesto no son resultados ni línea base; se miden en los primeros 90 días.
 - [Límite] No constan: contraparte firmada, responsable legal, población/visitación actuales, aprobación formal de la EDM 2026–2030 v2, plan de manejo vigente verificado ni próxima convocatoria aplicable.
 
@@ -270,4 +270,4 @@ Decisión solicitada en esta etapa: interés en diligencia y ruta (agencia/contr
 - [ ] Equipo, CV y responsable legal [por definir]
 - [ ] Q&A de diligencia con respuestas fechadas
 
-Fuentes base del documento: Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado), estudios de financistas y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada y fuentes de la sección comparativa. Ningún logo de financista se usa como respaldo.
+Fuentes base del documento: Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado), estudios de entidades financiadoras y de contraparte/permisos/presupuesto de 18-12-2026 citados en portada y fuentes de la sección comparativa. Ningún logo de entidad financiadora se usa como respaldo.

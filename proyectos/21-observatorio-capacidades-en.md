@@ -2,7 +2,7 @@
 
 | Field | Detail |
 |---|---|
-| Status | Fundable concept in preparation (Priority 3 of the portfolio). No partner, counterpart or funder is confirmed; nobody has been contacted for this document. Every institution named is a proposed route to be verified. Cost figures: concept-note budget with flagged assumptions, not a quotation. |
+| Status | Fundable concept in preparation (Axis III of the portfolio). No partner, counterpart or financing partner is confirmed; nobody has been contacted for this document. Every institution named is a proposed route to be verified. Cost figures: concept-note budget with flagged assumptions, not a quotation. |
 | Sector | Local governance / capacities / data for development (EDM Line 3) |
 | Duration | 15 months |
 | Grant budget (excluding agency fee) | USD 120,000–300,000 |
@@ -11,7 +11,7 @@
 | Plausible co-financing, not committed | 20–35% of the grant in kind/CUP: USD 24,000–42,000 (low) / USD 60,000–105,000 (high) |
 | Estimated year-2+ recurrent | USD 18,000–40,000/year (observatory team, dashboard, continuing training) |
 | Proposed financing routes | GCF Readiness via NDA CITMA and an accredited delivery partner · GEF Small Grants (community component) · EU / bilateral cooperation in local governance · UNDP technical route |
-| Date / basis | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado; aprobación formal por verificar) · ESTUDIO-FINANCISTAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md |
+| Date / basis | 18-12-2026 · Estrategia de Desarrollo Municipal Ciénaga de Zapata 2026–2030 v2 (docx aportado; aprobación formal por verificar) · ESTUDIO-ENTIDADES FINANCIADORAS-2026-12-18.md · CONTRAPARTE-PERMISOS-PRESUPUESTO-2026-12-18.md |
 
 ## 1. Executive summary
 
@@ -45,7 +45,7 @@ If the observatory builds a verifiable 2026 baseline and publishes the dashboard
 - Operational offline-first observatory: 2026 baseline, dashboard by line/programme and update protocol with an owner per indicator.
 - Capacity diagnostic and actor map by people's council, with gaps and a continuing-training plan.
 - Mendive programme with curriculum, graduated cohort(s) with applied projects and 6-month impact evaluation.
-- Project-management desk: prioritised portfolio, ES/EN notes and a log of submissions/funder responses.
+- Project-management desk: prioritised portfolio, ES/EN notes and a log of submissions/financing partner responses.
 - EDM-style annual report to CAM/AMPP with progress by line, deviations and decisions requiring approval.
 
 ## 7. Activities by phase
@@ -106,9 +106,9 @@ Verified sum: the nine lines add up exactly to the published range. USD 3,000 pe
 
 Co-financing: 20–35% plausible in kind/CUP (already-employed staff, premises, vehicles/boats, existing data, community time valued with method), with no signed commitment on record. Do not promise counterpart hard-currency cash without a letter.
 
-### 11.1 Every cent: budget by sub-line (low and high scenarios)
+### 11.1 Detailed budget allocation: budget by sub-line (low and high scenarios)
 
-The EDM 2026–2030 promises an indicator dashboard, annual evaluations and a municipal observatory 'in formulation', but today there is no published 2026 baseline, no capacity diagnostic by people's council and no team turning the six lines into fundable projects. Every cent is broken down here by sub-line with its evidence, so the funder can follow spending from invoice to payment and results from evidence to dashboard, without taking it on faith.
+The EDM 2026–2030 promises an indicator dashboard, annual evaluations and a municipal observatory 'in formulation', but today there is no published 2026 baseline, no capacity diagnostic by people's council and no team turning the six lines into fundable projects. Detailed budget allocation is broken down here by sub-line with its evidence, so the financing partner can follow spending from invoice to payment and results from evidence to dashboard, without taking it on faith.
 
 The table breaks the nine published lines into this project's concrete sub-lines. Amounts, to the cent, add up exactly to each line and to the published low and high totals; not one cent is added to or removed from the budget approved in section 11.
 
@@ -117,7 +117,7 @@ The table breaks the nine published lines into this project's concrete sub-lines
 | Personnel | Observatory and project-desk coordination | 11,904.00 | 17,100.00 | Contract and monthly report |
 | Personnel | EDM data/indicator specialist and update protocol | 10,368.00 | 20,700.00 | Contract, signed protocol and payroll |
 | Personnel | Mendive trainers and applied-project mentors | 8,832.00 | 24,300.00 | Contracts, cohort lists and payroll |
-| Personnel | Portfolio and funder-submission manager | 7,296.00 | 27,900.00 | Contract and submission log |
+| Personnel | Portfolio and financing partner-submission manager | 7,296.00 | 27,900.00 | Contract and submission log |
 | Equipment / sensors | Observatory equipment: workstations, backup and light power backup | 3,672.00 | 5,940.00 | Invoices, serial numbers and inventory |
 | Equipment / sensors | Tablets/survey kits per people's council | 2,808.00 | 7,260.00 | Invoices and inventory per council |
 | Equipment / sensors | Community innovation classroom equipment (high only, with recurrent funding) | 2,376.00 | 8,580.00 | Invoices, handover record and inventory per classroom |
@@ -145,7 +145,7 @@ The table breaks the nine published lines into this project's concrete sub-lines
 | Administration (executor PMC) | Accounting, contracts, payroll and expense ledger | 2,520.00 | 2,700.00 | Expense ledger and reconciliations |
 | Administration (executor PMC) | Office, communications and bank charges | 1,872.00 | 3,150.00 | Invoices and bank statements |
 | Administration (executor PMC) | Procurement, quotations and serial-numbered inventory | 1,512.00 | 3,900.00 | Procurement files and signed inventory |
-| Administration (executor PMC) | Funder reports, tracking dashboard and archive | 1,296.00 | 5,250.00 | Reports sent and publication log |
+| Administration (executor PMC) | Financing partner reports, tracking dashboard and archive | 1,296.00 | 5,250.00 | Reports sent and publication log |
 | Contingency | Reserve for extra survey if the counterpart confirms more councils/actors | 1,536.00 | 2,280.00 | Counterpart agreement and prior written approval |
 | Contingency | Reserve for observatory/classroom equipment replacement | 1,296.00 | 2,640.00 | Damage record and written approval |
 | Contingency | Reserve for urgent translation/submission to a real call | 1,056.00 | 3,240.00 | Verified call and written approval |
@@ -156,13 +156,13 @@ Spending-control notes:
 
 - *Assumption* concept-note figures, not a quotation: before each tranche is disbursed, the final quotation per sub-line is presented and, if it differs, scope is adjusted or written approval is requested; never spend above the approved amount without that approval.
 - The agency/fiduciary fee sits outside these figures and is added on top per the agreed financing route; it is not hidden in any sub-line.
-- Contingency is not a free pool: it is used sub-line by sub-line only with the funder's prior written approval and the evidence shown in the table.
-- Unspent balance at closure is returned to the funder or reallocated only with written approval; it is not absorbed into running costs without a trace.
-- Every expense is recorded with a unique code, date, supplier, invoice or receipt, contract where applicable, proof of payment, exchange rate applied if spent in CUP, serial number and location of purchased assets, and the name of who approved it. That record is the complete expense ledger the funder can review.
-- Procurement uses competitive quotations above a threshold agreed with the funder before the first disbursement [threshold to be agreed]; above it, quotations received and the selection criterion are kept in the procurement file.
+- Contingency is not a free pool: it is used sub-line by sub-line only with the financing partner's prior written approval and the evidence shown in the table.
+- Unspent balance at closure is returned to the financing partner or reallocated only with written approval; it is not absorbed into running costs without a trace.
+- Every expense is recorded with a unique code, date, supplier, invoice or receipt, contract where applicable, proof of payment, exchange rate applied if spent in CUP, serial number and location of purchased assets, and the name of who approved it. That record is the complete expense ledger the financing partner can review.
+- Procurement uses competitive quotations above a threshold agreed with the financing partner before the first disbursement [threshold to be agreed]; above it, quotations received and the selection criterion are kept in the procurement file.
 - Counterpart, independent verifier and auditor are always cited as proposed, not confirmed: no partner or commitment is taken as given in these figures.
 
-### 11.2 Milestone disbursements and close funder follow-up
+### 11.2 Milestone disbursements and close financing partner follow-up
 
 Money is not handed over at once or against promises: it is disbursed in five tranches tied to the project's real phases. The first tranche is released against the signed agreement and the approved Phase 0 plan; each next tranche is released only when the previous phase milestone is verified with the table's evidence, and the last tranche is retained against verified closure. No verified milestone, no next tranche.
 
@@ -175,16 +175,16 @@ Money is not handed over at once or against promises: it is disbursed in five tr
 | Tranche 5 — Closure | Verified closure: EDM annual report and final evaluation delivered, inventory signed and unspent balance returned or reallocated only with written approval. | Final evaluation, handover record and final reconciliation | 10.00 % | 12,000.00 | 30,000.00 |
 | **Total** |  |  | **100.00 %** | **120,000.00** | **300,000.00** |
 
-Close funder follow-up plan:
+Close financing partner follow-up plan:
 
 - **Public tracking dashboard, updated monthly:** budget versus executed per section 11.1 sub-line, traffic lights for the five tranche milestones, project KPIs (indicators with baseline and owner (100%), on-time dashboard updates (4/year), Mendive graduates with applied project (40/120), diligence-ready notes (6/15) and CAM/AMPP decisions citing the dashboard (≥4/year)) and evidence documents and photos, with privacy protected and sensitive data (participants' personal data and sensitive administrative data) kept off the public dashboard or aggregated.
-- **Short monthly report to the funder:** month's spending by sub-line, milestones advanced or delayed, period KPIs, risks and decisions needing approval; without a report the next tranche is not requested.
-- **Quarterly call** with the funder to review dashboard, deviations and next milestones, with brief minutes of agreements.
-- **Semi-annual independent verification and closure audit/evaluation** (proposed, not confirmed; verifier and auditor separate from the executor and to be agreed with the funder), with reports shared in full with the funder.
+- **Short monthly report to the financing partner:** month's spending by sub-line, milestones advanced or delayed, period KPIs, risks and decisions needing approval; without a report the next tranche is not requested.
+- **Quarterly call** with the financing partner to review dashboard, deviations and next milestones, with brief minutes of agreements.
+- **Semi-annual independent verification and closure audit/evaluation** (proposed, not confirmed; verifier and auditor separate from the executor and to be agreed with the financing partner), with reports shared in full with the financing partner.
 - **Proposed mid-term and closure visits** (a visit to the observatory and a Mendive session with an applied project, plus a live dashboard review), plus a **monthly virtual walkthrough** of the dashboard and the month's evidence for those who cannot travel.
-- **Complete expense ledger visible to the funder**, redacted only for privacy and security; the public sees sub-line aggregates on the dashboard, without personal or sensitive data.
-- **Deviation alerts with clear thresholds:** deviation over 10% in a sub-line, delay over 30 days on a milestone, KPI below 80% of the period target, and safeguard or privacy incidents notified to the funder within 72 hours. Each alert arrives with cause, impact and a proposed correction, not just the figure.
-- **If a milestone is not met:** automatic pause of the next disbursement, correction plan presented within 15 days, fund reallocation only with the funder's written approval and, if uncorrected, orderly project closure with return of the unspent balance and handover of what was already bought and documented.
+- **Complete expense ledger visible to the financing partner**, redacted only for privacy and security; the public sees sub-line aggregates on the dashboard, without personal or sensitive data.
+- **Deviation alerts with clear thresholds:** deviation over 10% in a sub-line, delay over 30 days on a milestone, KPI below 80% of the period target, and safeguard or privacy incidents notified to the financing partner within 72 hours. Each alert arrives with cause, impact and a proposed correction, not just the figure.
+- **If a milestone is not met:** automatic pause of the next disbursement, correction plan presented within 15 days, fund reallocation only with the financing partner's written approval and, if uncorrected, orderly project closure with return of the unspent balance and handover of what was already bought and documented.
 
 ## 12. Sustainability and revenue
 
@@ -200,7 +200,7 @@ Recurrent USD 18,000–40,000/year: minimum observatory team (2–3 people), das
 | Diligence-ready notes delivered | Portfolio 01–12 and 21–24 in preparation | 6 / 15 new or updated | ES/EN notes + submission log | Quarterly |
 | CAM/AMPP decisions citing the dashboard | Not on record | ≥4/year minuted | Minutes | Annual |
 
-Quarterly public aggregate dashboard and funder reporting per route; sensitive data role-restricted only. Mid-term evaluation as the scale gate and independent final evaluation. No people/visitor KPI is computed on an unverified denominator.
+Quarterly public aggregate dashboard and financing partner reporting per route; sensitive data role-restricted only. Mid-term evaluation as the scale gate and independent final evaluation. No people/visitor KPI is computed on an unverified denominator.
 
 ## 14. Risks and safeguards
 
@@ -231,7 +231,7 @@ This project is guided by the approved/funded projects most similar to it specif
 | CABRIC, Caribbean (GCF FP325) | GCF ~USD 44 million approved in 2026; USD 25 million locally led grant facility, up to USD 500,000 per sub-project, at least 118 sub-projects per GCF/CCCCC | Windows by capacity and technical assistance so local organisations can manage funds | Prepare organisations and notes by capacity level for such a facility, without replacing it | Cuba is not among CABRIC's five countries: do not promise sub-projects from that programme | https://www.greenclimate.fund/sites/default/files/documents/2026-09/gcf-b46-02-add18-funding-proposal-package-fp325.pdf |
 | Ecovalor, Cuba | GEF USD 9,580,653 + Government USD 37.8 million per the base study | Ecosystem-service valuation and municipal environmental planning in the Ciénaga | Reuse already-funded data/planning with credit instead of re-collecting; the observatory keeps them alive | National valuation programme: do not attribute observatory results to it or use its figures as income | https://www.unesco.org/en/mab/cienaga-de-zapata |
 
-## 17. The ask to the funder
+## 17. Investment proposition
 
 Fund the diagnostic, baseline/dashboard, 40-person Mendive pilot and 6 notes (USD 120,000), scaling to USD 300,000 only after the dashboard has published for two quarters, first-cohort impact is evaluated and recurrent funding is signed. This is the layer that makes the other lines fundable: without it, every project pays for its own baseline.
 
@@ -254,7 +254,7 @@ Decision requested at this stage: interest in diligence and route (agency/counte
 - [Assumption] In-kind/CUP co-financing is valued with an explicit method and declared exchange rate; no commitment is on record.
 - [Assumption] Year-2+ recurrent cost is signed by the party indicated or scope shrinks to a pilot.
 - [Assumption] Connectivity/blackouts require offline-first with SMS/radio; continuous internet is not assumed.
-- [Assumption] If there is a US nexus in money, equipment, platform or people, prior OFAC advice; USD correspondent banks may block even with a non-US funder.
+- [Assumption] If there is a US nexus in money, equipment, platform or people, prior OFAC advice; USD correspondent banks may block even with a non-US financing partner.
 - [Assumption] Targets flagged as target/assumption are neither results nor baseline; they are measured in the first 90 days.
 - [Limit] Not on record: signed counterpart, legal representative, current population/visitation, formal approval of EDM 2026–2030 v2, verified current management plan, or next applicable call.
 
@@ -271,4 +271,4 @@ Decision requested at this stage: interest in diligence and route (agency/counte
 - [ ] Team, CVs and legal representative [to be defined]
 - [ ] Diligence Q&A with dated answers
 
-Document base sources: Municipal Development Strategy Ciénaga de Zapata 2026–2030 v2 (provided docx), the 18-12-2026 funder and counterpart/permits/budget studies cited on the cover, and comparative-section sources. No funder logo is used as endorsement.
+Document base sources: Municipal Development Strategy Ciénaga de Zapata 2026–2030 v2 (provided docx), the 18-12-2026 financing partner and counterpart/permits/budget studies cited on the cover, and comparative-section sources. No financing partner logo is used as endorsement.
